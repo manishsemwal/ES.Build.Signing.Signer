@@ -1,0 +1,138 @@
+{
+    "name": "Microsoft.ES.Build.Signing.Prod",
+    "version": "0.0.5",
+    "configuration": {
+        "promotion": {
+          "manual": true,
+          "timeout": "P3D",
+          "validation": {
+            "waitDuration": "PT12H"
+          }
+        }
+    },
+    "rings": [
+        {
+            "name": "IngestPME",
+            "rolloutInfra": "Prod",
+            "tenantId": "975f013f-7f24-47e8-a7d3-abc4752bf346",
+            "stageMap": "Microsoft.Azure.SDP.Standard/*"
+        },
+        {
+            "name": "PrimeRing1PME",
+            "rolloutInfra": "Prod",
+            "tenantId": "975f013f-7f24-47e8-a7d3-abc4752bf346",
+            "stageMap": "Microsoft.Azure.SDP.Standard/*"
+        },
+        {
+            "name": "PrimeRing2PME",
+            "rolloutInfra": "Prod",
+            "tenantId": "975f013f-7f24-47e8-a7d3-abc4752bf346",
+            "stageMap": "Microsoft.Azure.SDP.Standard/*"
+        },
+        {
+            "name": "FastRing1PME",
+            "rolloutInfra": "Prod",
+            "tenantId": "975f013f-7f24-47e8-a7d3-abc4752bf346",
+            "stageMap": "Microsoft.Azure.SDP.Standard/*"
+        },
+        {
+            "name": "FastRing2PME",
+            "rolloutInfra": "Prod",
+            "tenantId": "975f013f-7f24-47e8-a7d3-abc4752bf346",
+            "stageMap": "Microsoft.Azure.SDP.Standard/*"
+        },
+        {
+            "name": "IMRing1PME",
+            "rolloutInfra": "Prod",
+            "tenantId": "975f013f-7f24-47e8-a7d3-abc4752bf346",
+            "stageMap": "Microsoft.Azure.SDP.Standard/*"
+        },
+        {
+            "name": "IMRing2PME",
+            "rolloutInfra": "Prod",
+            "tenantId": "975f013f-7f24-47e8-a7d3-abc4752bf346",
+            "stageMap": "Microsoft.Azure.SDP.Standard/*"
+        },
+        {
+            "name": "RSRing1PME",
+            "rolloutInfra": "Prod",
+            "tenantId": "975f013f-7f24-47e8-a7d3-abc4752bf346",
+            "stageMap": "Microsoft.Azure.SDP.Standard/*"
+        },
+        {
+            "name": "RSRing2PME",
+            "rolloutInfra": "Prod",
+            "tenantId": "975f013f-7f24-47e8-a7d3-abc4752bf346",
+            "stageMap": "Microsoft.Azure.SDP.Standard/*"
+        },
+        {
+            "name": "SCaaSRing1PME",
+            "rolloutInfra": "Prod",
+            "tenantId": "975f013f-7f24-47e8-a7d3-abc4752bf346",
+            "stageMap": "Microsoft.Azure.SDP.Standard/*"
+        },
+        {
+            "name": "SCaaSRing2PME",
+            "rolloutInfra": "Prod",
+            "tenantId": "975f013f-7f24-47e8-a7d3-abc4752bf346",
+            "stageMap": "Microsoft.Azure.SDP.Standard/*"
+        }
+    ],
+    "stages": [
+        {
+            "Sequence": 1,
+            "name": "Dogfood",
+            "rings": [ "IngestPME" ]
+        },
+        {
+            "Sequence": 2,
+            "name": "Prime-Ring1-PME",
+            "rings": [ "PrimeRing1PME" ]
+        },
+        {
+            "Sequence": 3,
+            "name": "Prime-Ring2-PME",
+            "rings": [ "PrimeRing2PME" ]
+        },
+        {
+            "Sequence": 4,
+            "name": "Fast-Ring1-PME",
+            "rings": [ "FastRing1PME" ]
+        },
+        {
+            "Sequence": 5,
+            "name": "Fast-Ring2-PME",
+            "rings": [ "FastRing2PME" ]
+        },
+        {
+            "Sequence": 6,
+            "name": "IM-Ring1-PME",
+            "rings": [ "IMRing1PME" ]
+        },
+        {
+            "Sequence": 7,
+            "name": "IM-Ring2-PME",
+            "rings": [ "IMRing2PME" ]
+        },
+        {
+            "Sequence": 8,
+            "name": "RS-Ring1-PME",
+            "rings": [ "RSRing1PME" ]
+        },
+        {
+            "Sequence": 9,
+            "name": "RS-Ring2-PME",
+            "rings": [ "RSRing2PME" ]
+        },
+        {
+            "Sequence": 10,
+            "name": "SCaaS-Ring1-PME",
+            "rings": [ "SCaaSRing1PME" ]
+        },
+        {
+            "Sequence": 11,
+            "name": "SCaaS-Ring2-PME",
+            "rings": [ "SCaaSRing2PME" ]
+        }
+    ]
+}

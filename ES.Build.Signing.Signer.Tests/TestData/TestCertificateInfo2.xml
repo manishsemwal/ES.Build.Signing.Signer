@@ -1,0 +1,23 @@
+﻿<CertificateInfo xmlns:i="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.datacontract.org/2004/07/ES.Build.Signing.Library">
+  <AlgorithmType>Sha1</AlgorithmType>
+  <Architecture>any</Architecture>
+  <Description>Microsoft Corp (SHA1)</Description>
+  <EkuType>Cs</EkuType>
+  <Ekus>
+    <EnhancedKeyUsage>
+      <Type>Cs</Type>
+    </EnhancedKeyUsage>
+  </Ekus>
+  <FlightCertificateDetails>
+    <SignToolCommandArguments>/a /dlib "%RazzleToolPath%\x86\FssLib.dll" /fd SHA256 /du "http://microsoft.com/windows" /d "Microsoft Windows"</SignToolCommandArguments>
+  </FlightCertificateDetails>
+  <HashAlgorithm>Sha1</HashAlgorithm>
+  <Subject>
+    <CommonName>Microsoft Corporation</CommonName>
+    <CountryOrRegion>US</CountryOrRegion>
+    <Location>Redmond</Location>
+    <Origin>Microsoft Corporation</Origin>
+    <State>Washington</State>
+  </Subject>
+  <TemplateName>MSITTestCodeSigningSha1-CS</TemplateName>
+</CertificateInfo>

@@ -1,0 +1,15 @@
+[
+  {
+    "KeyCode": "CP-231229",
+    "OperationCode": "SigntoolSignNoVerify",
+    "Parameters": {
+      "FileDigest": "/fd \"SHA256\"",
+      "PageHash": "/PH",
+      "OpusInfo": "http://www.microsoft.com/windows",
+      "OpusName": "Microsoft Windows",
+      "SkipDigestSignSourceFileHash": "true",
+      "SkipDigestSignDestinationFileHash": "true",
+      "SkipDigestSignTempFileCopy": "true",
+    }
+  }
+]

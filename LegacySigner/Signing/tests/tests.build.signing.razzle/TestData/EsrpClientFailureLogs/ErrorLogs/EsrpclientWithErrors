@@ -1,0 +1,80 @@
+﻿******************************************************************************
+Machine Information
+Machine Name: xxxx
+Machine Ip: xxxx
+Operating System: Microsoft Windows NT 10.0.22000.0
+User Name: xxxx
+Processor Count: 8
+Process Name: EsrpClient
+Process Id: 34520
+Caller Program: EsrpClient.exe
+Identity: xxxx
+Process Version: 1.2.76+Branch.master.Sha.19287260ccc4c8cd0d6fca7dd68777d7150cf963
+Process Bitness: 32 bit
+******************************************************************************
+Commandline received: Sign | -a | c:\repos\os.2020\src\build\config\signing\esrp\authwincbld.json | -c | c:\repos\os.2020\src\build\config\signing\esrp\config.json | -p | c:\repos\os.2020\src\build\config\signing\esrp\Policy_DigestOnly.json | -i | c:\repos\os.2020\out\Temp\amd64fre\DESKTOP-2ERDQ01\v1sjicru.lql | -o | STDOUT | -f | c:\repos\os.2020\out\Temp\amd64fre\DESKTOP-2ERDQ01\dqicqs5q.fa3 | -l | Verbose ESRP session Id is: dcfb3a8c-c136-45a3-8849-72baee6b30f5
+2022-04-07T14:20:52.0355219Z:Command you are trying to use is: Sign
+2022-04-07T14:20:52.0516210Z:Warning: Correlation Vector for this run is empty
+2022-04-07T14:20:52.0526316Z:Warning: Created new Correlation Vector: oD4VYX108k+BhkVreOs4Zw.0
+2022-04-07T14:20:52.0526316Z:GroupId for this run is: 00000000-0000-0000-0000-000000000000
+2022-04-06T04:03:44.4130066Z:GetDownloadFileBlock failed, Operation duration: 10604145.9731 ms,  exception is: System.Threading.Tasks.TaskCanceledException: A task was canceled.
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at MS.Ess.EsrpClient.Common.Operation.RetryOperation`4.<ExecuteWithRetryAsync>d__7.MoveNext() in C:\AdoAgent\_work\2042\s\src\EsrpClient.Common\Operation\RetryOperation.cs:line 106
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at MS.Ess.EsrpClient.Common.Operation.RetryOperation`4.<InvokeAsync>d__5.MoveNext() in C:\AdoAgent\_work\2042\s\src\EsrpClient.Common\Operation\RetryOperation.cs:line 31
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.ValidateEnd(Task task)
+   at MS.Ess.EsrpClient.Sign.SignProcessTPLBlock.<>c__DisplayClass11_0.<<GetDownloadFileBlock>b__0>d.MoveNext() in C:\AdoAgent\_work\2042\s\src\EsrpClient.Sign\Workflow\SignProcessTPLBlocks.cs:line 771
+2022-04-06T04:03:44.4285937Z:Error: Only 492 out of 493 were succeeded!. Overall status : FAILED
+2022-04-07T14:20:52.0896553Z:Error: Error message is: MS.Ess.EsrpClient.Common.ExceptionClasses.ArgumentNotValidException: Unable to find certificate with subject name: 'f7a49c1c-0ce0-46d0-b8ba-7f6ec7ceec76' Store name:My, Store location:CurrentUser
+   at MS.Ess.EsrpClient.Common.CertificateHelper.ThrowCertInputNotValidException(String message) in C:\vsts-agent\_work\1540\s\src\EsrpClient.Common\CertificateHelper.cs:line 192
+   at MS.Ess.EsrpClient.Common.CertificateHelper.GetCertificateBySubjectName(String subjectName, String storeName, StoreLocation location, Boolean purposeAuth) in C:\vsts-agent\_work\1540\s\src\EsrpClient.Common\CertificateHelper.cs:line 81
+   at MS.Ess.EsrpClient.Common.CertificateHelper.GetRequestSigningCertificate(IAuthInfo input) in C:\vsts-agent\_work\1540\s\src\EsrpClient.Common\CertificateHelper.cs:line 24
+   at MS.Ess.EsrpClient.EsrpClient.ValidateCertificatesForSigningAndAuthN(IAuthInfo authInformation, IChannelLogger channelLogger)
+   at MS.Ess.EsrpClient.EsrpClient.ExecuteCommand(String[] args)
+   at MS.Ess.EsrpClient.Program.Main(String[] args)
+2022-03-19T02:37:53.0172081Z:Error: MSAL logging: False MSAL 4.40.0.0 MSAL.Desktop 4.8 or later Windows Server 2022 Datacenter [2022-03-19 02:37:53Z - 2b0d9db6-8b35-4286-ad43-112c1eb48db2] Exception type: Microsoft.Identity.Client.MsalClientException
+, ErrorCode: crypto_net45
+---> Inner Exception Details
+Exception type: System.Security.Cryptography.CryptographicException
+
+   at System.Security.Cryptography.Utils.CreateProvHandle(CspParameters parameters, Boolean randomKeyContainer)
+   at System.Security.Cryptography.Utils.GetKeyPairHelper(CspAlgorithmType keyType, CspParameters parameters, Boolean randomKeyContainer, Int32 dwKeySize, SafeProvHandle& safeProvHandle, SafeKeyHandle& safeKeyHandle)
+   at System.Security.Cryptography.RSACryptoServiceProvider.GetKeyPair()
+   at System.Security.Cryptography.RSACryptoServiceProvider..ctor(Int32 dwKeySize, CspParameters parameters, Boolean useDefaultKeySize)
+   at System.Security.Cryptography.X509Certificates.X509Certificate2.get_PrivateKey()
+   at Microsoft.Identity.Client.Platforms.net45.NetDesktopCryptographyManager.GetCryptoProviderForSha256_Net45(X509Certificate2 certificate)
+=== End of inner exception stack trace ===
+
+   at Microsoft.Identity.Client.Platforms.net45.NetDesktopCryptographyManager.GetCryptoProviderForSha256_Net45(X509Certificate2 certificate)
+   at Microsoft.Identity.Client.Platforms.net45.NetDesktopCryptographyManager.SignWithCertificate(String message, X509Certificate2 certificate)
+   at Microsoft.Identity.Client.Internal.JsonWebToken.Sign(ClientCredentialWrapper credential, Boolean sendX5C)
+   at Microsoft.Identity.Client.Internal.ClientCredentialWrapper.<AddConfidentialClientParametersAsync>d__30.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Identity.Client.OAuth2.TokenClient.<AddBodyParamsAndHeadersAsync>d__7.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Identity.Client.OAuth2.TokenClient.<SendTokenRequestAsync>d__5.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Identity.Client.Internal.Requests.ClientCredentialRequest.<FetchNewAccessTokenAsync>d__3.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.ValidateEnd(Task task)
+   at Microsoft.Identity.Client.Internal.Requests.ClientCredentialRequest.<ExecuteAsync>d__2.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Identity.Client.Internal.Requests.RequestBase.<RunAsync>d__12.MoveNext()
+2022-03-19T02:37:53.0172081Z:Warning: Warning: auth cache token retrying (1) - Retrying in 500 ms - Exception is MSAL.Desktop.4.40.0.0.MsalClientException: 
+ErrorCode: crypto_net45

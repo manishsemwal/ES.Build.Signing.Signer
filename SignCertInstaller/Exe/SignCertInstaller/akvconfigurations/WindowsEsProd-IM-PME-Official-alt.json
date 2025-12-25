@@ -1,0 +1,70 @@
+{
+    "Version": "1.0.1",
+    "Owner": "ft_signing_hot",
+    "AreaPath": "OS\\Core\\ES\\BLD-Build\\IDEAS\\Signing",
+    "IncidentTeam": "Windows Build Signing",
+    "InstallScenarios": [
+        {
+            "Name": "Test-IM-PME",
+            "SetCertificateType": "Test",
+            "KeyVaultURLs": [
+                "https://pmees-im-test-kv1.vault.azure.net/",
+                "https://pmees-im-test-kv2.vault.azure.net/",
+                "https://pmees-im-test-kv3.vault.azure.net/"
+            ],
+            "StoreName": "ES_Test",
+            "StoreLocation": "CurrentUser",
+            "LastUpdateUri": "https://public-lastupdate.azurewebsites.net/certificatelastupdate/estest-im.txt",
+            "AuthenticationSettings": {
+                "AllowInteractive": "False",
+                "AuthCertStoreName": "My",
+                "AuthCertStoreLocation": "LocalMachine",
+                "AuthCertSubjectName": "BFSignCertInstaller-ProdId.BuildClient.microsoft.com",
+                "ClientID": "dacd284c-f132-4c01-b718-d218cc42fc55",
+                "TenantName": "pme",
+                "Type": "Certificate"
+            },
+            "InstallDynamicCertChains": "True"
+        },
+        {
+            "Name": "Flight-ESRP-IM-PME",
+            "KeyVaultURLs": [
+                "https://pmees-im-flight-kv1.vault.azure.net/",
+                "https://pmees-im-flight-kv2.vault.azure.net/"
+            ],
+            "StoreName": "My",
+            "StoreLocation": "CurrentUser",
+            "LastUpdateUri": "https://public-lastupdate.azurewebsites.net/certificatelastupdate/esflight-im.txt",
+            "AuthenticationSettings": {
+                "AllowInteractive": "False",
+                "AuthCertStoreName": "My",
+                "AuthCertStoreLocation": "CurrentUser",
+                "AuthCertSubjectName": "BFSignCertInstaller-ProdId.BuildClient.microsoft.com",
+                "ClientID": "dacd284c-f132-4c01-b718-d218cc42fc55",
+                "TenantName": "pme",
+                "Type": "Certificate"
+            },
+            "InstallDynamicCertChains": "True"
+        },
+        {
+            "Name": "Prod-ESRP-IM-PME",
+            "KeyVaultURLs": [
+                "https://pmees-im-prod-kv1.vault.azure.net/",
+                "https://pmees-im-prod-kv2.vault.azure.net/"
+            ],
+            "StoreName": "My",
+            "StoreLocation": "CurrentUser",
+            "LastUpdateUri": "https://public-lastupdate.azurewebsites.net/certificatelastupdate/esprod-im.txt",
+            "AuthenticationSettings": {
+                "AllowInteractive": "False",
+                "AuthCertStoreName": "My",
+                "AuthCertStoreLocation": "CurrentUser",
+                "AuthCertSubjectName": "BFSignCertInstaller-ProdId.BuildClient.microsoft.com",
+                "ClientID": "dacd284c-f132-4c01-b718-d218cc42fc55",
+                "TenantName": "pme",
+                "Type": "Certificate"
+            },
+            "InstallDynamicCertChains": "True"
+        }
+    ]
+}

@@ -1,0 +1,261 @@
+{
+  "tool": "Credential Scanner",
+  "suppressions": [
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/3rdParty.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/AmpplArmSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/AmpplSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/AppStoreSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/AppStoreSkypeSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/UefiBootApp2011Sha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/UefiBootApp2023Sha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/ClrNgenSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/CsArmSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/CsSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/CsWp2Sha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/DrtmEcc.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/ElamSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/HalSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/HalWpSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/IumppArmSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/iumppsha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/iumtcbppsha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/KitSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/NugetSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/OpcVsixSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/PlatformManifest.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/PPISha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/PplWpSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/SBOMSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/SlsArmSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/SlsSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/TcbppArmSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/TcbppCsWpSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/TcbpplArmSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/TcbpplSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/TcbpplWpSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/TcbppSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/TrustedAppPrivilegedSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/TrustedAppSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/TrustedAppSKExtensionSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/TrustedAppUnsecuredSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/UapFirstPplSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/UapFirstSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/UapSecondPplSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/UapSecondSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/UapThirdPplSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/UapThirdSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/WhdvKitSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/SCaaS/WinESTdBuildClient.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/WpOEMSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/WppArmSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/WpplArmSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/WpplSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/WppSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/WpStore1CsSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/WpStore2CsSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/WpStore3CsSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/WscvAppstore.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/WscvArmSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/WscvDevToolSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/WscvMSCorpSysAppSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/WscvOobSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/WscvSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/WscvSha2p7.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/WscvSocDriverArmSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/WscvSocDriverSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/WscvWpSha2.pfx"
+    },
+    {
+      "_justification": "Including password-protected test certificates for offline installation purposes, intended solely for controlled, non-production use.",
+      "file": "PackageCertificates/WtpacSha2.pfx"
+    }
+  ]
+}

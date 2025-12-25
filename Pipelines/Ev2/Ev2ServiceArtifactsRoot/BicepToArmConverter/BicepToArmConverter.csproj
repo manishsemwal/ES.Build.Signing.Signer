@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <TargetFramework>net8.0</TargetFramework>
+        <ManagePackageVersionsCentrally>false</ManagePackageVersionsCentrally>
+    </PropertyGroup>
+    <ItemGroup>
+    <PackageReference Include="Azure.Bicep.CommandLine.win-x64" Version="0.30.3" />
+    <PackageReference Include="Azure.Bicep.MSBuild" Version="0.30.3" />
+    </ItemGroup>
+    <ItemGroup>
+        <Bicep Include="../Templates/*.bicep" OutputFile="../CompiledBicep/Templates/%(RecursiveDir)/%(FileName).template.json" />
+        <BicepParam Include="../Parameters/*.bicepparam" OutputFile="../CompiledBicep/Parameters/%(RecursiveDir)/%(FileName).parameters.json" />
+    </ItemGroup>
+
+    <Target Name="CustomClean" BeforeTargets="CoreClean">
+        <Message Text="Cleaning Compiled ARM Files" Importance="high"/>
+        <ItemGroup>
+            <_BicepFilesToDelete Include="../CompiledBicep/Templates/*.template.json"/>
+            <_BicepParamFilesToDelete Include="../CompiledBicep/Parameters/*.parameters.json"/>
+        </ItemGroup>
+        <Delete Files='@(_BicepFilesToDelete)'/>
+        <Delete Files='@(_BicepParamFilesToDelete)'/>
+    </Target>
+</Project>

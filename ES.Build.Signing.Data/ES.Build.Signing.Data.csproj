@@ -1,0 +1,84 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+    </PropertyGroup>
+
+    <!-- Enforce code style and Roslyn rules-->
+    <PropertyGroup>
+        <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+        <CodeAnalysisTreatWarningsAsErrors>true</CodeAnalysisTreatWarningsAsErrors>
+        <EnableNETAnalyzers>true</EnableNETAnalyzers>
+        <AnalysisLevel>latest</AnalysisLevel>
+        <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Microsoft.EsrpClient.Contract" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <None Remove="ESRPConfig\**\*" />
+        <None Remove="Policy\**\*" />
+        <None Remove="Scenarios\**\*" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <EmbeddedResource Include="..\SignCertInstaller\Exe\SignCertInstaller\akvconfigurations\*.json">
+            <Link>Keyvaults\%(FileName).json</Link>
+        </EmbeddedResource>
+        <EmbeddedResource Include="..\SignCertInstaller\Exe\SignCertInstaller\SCaaS\*.json">
+            <Link>SCaaS\%(FileName).json</Link>
+        </EmbeddedResource>
+
+        <EmbeddedResource Include="ESRPConfig\authcerts\*.list" />
+        <EmbeddedResource Include="ESRPConfig\cops\**\*" />
+        <EmbeddedResource Include="Scenarios\**\*" />
+        <EmbeddedResource Include="Policy\**\*" />
+        
+        <Content Include="ESRPConfig\authcerts\*.json">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </Content>
+        
+        <Content Include="ESRPConfig\ConfigScan.json">
+          <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </Content>
+        <Content Include="ESRPConfig\Config.json">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </Content>
+        <Content Include="ESRPConfig\Policy.json">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </Content>
+        <Content Include="ESRPConfig\Policy_DigestLazyScan.json">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </Content>
+        <Content Include="ESRPConfig\Policy_DigestOnly.json">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </Content>
+        <Content Include="ESRPConfig\Policy_DigestSign.json">
+          <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </Content>
+        <Content Include="ESRPConfig\PolicyR3Digest.json">
+          <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </Content>
+        <Content Include="ESRPConfig\PolicyScanOnly.json">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </Content>
+    </ItemGroup>
+
+    <ItemGroup>
+      <None Include="..\.editorconfig" Link=".editorconfig" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\ES.Build.Signing.Extensions\ES.Build.Signing.Extensions.csproj" />
+        <ProjectReference Include="..\ES.Build.Signing.Utilities\ES.Build.Signing.Utilities.csproj" />
+    </ItemGroup>
+
+    <ProjectExtensions>
+        <VisualStudio>
+            <UserProperties esrpconfig_4cops_4742424242_1json__JsonSchema="https://citation-file-format.github.io/1.2.0/schema.json" />
+        </VisualStudio>
+    </ProjectExtensions>
+
+</Project>

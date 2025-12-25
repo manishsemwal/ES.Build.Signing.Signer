@@ -1,0 +1,107 @@
+{
+    "settings": {
+        "subscription": {
+            "name": "Core-ES-Signing-Dev",
+            "id": "3f01c831-e426-4e17-99dd-de39d98c4ead"
+        },
+        "accessMode": "Learning"
+    },
+    "Geographies": [
+        {
+            "Name": "Brazil",
+            "Regions": [
+                {
+                    "Name": "brazilsouth",
+                    "Settings": {
+                        "resources": [
+                            {
+                                // https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-IC-B/providers/Microsoft.KeyVault/vaults/es-ic-kv4b/properties
+                                "id": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-IC-B/providers/Microsoft.KeyVault/vaults/es-ic-kv4b"
+                            },
+                            {
+                                // https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/keyvault-ic-brasilsouth/providers/Microsoft.KeyVault/vaults/es-ic-kv4/properties
+                                "id": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/keyvault-ic-brasilsouth/providers/Microsoft.KeyVault/vaults/es-ic-kv4"
+                            },
+                            {
+                                // https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/TouchdownBuildVaults/providers/Microsoft.KeyVault/vaults/tb-ic-kv4/properties
+                                "id": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/TouchdownBuildVaults/providers/Microsoft.KeyVault/vaults/tb-ic-kv4"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "Name": "South Africa",
+            "Regions": [
+                {
+                    "Name": "southafricanorth",
+                    "Settings": {
+                        "resources": [
+                            {
+                                // https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-IC-B/providers/Microsoft.KeyVault/vaults/es-ic-kv5b/properties
+                                "id": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-IC-B/providers/Microsoft.KeyVault/vaults/es-ic-kv5b"
+                            },
+                            {
+                                // https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/keyvault-ic-southafricanorth/providers/Microsoft.KeyVault/vaults/es-ic-kv5/properties
+                                "id": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/keyvault-ic-southafricanorth/providers/Microsoft.KeyVault/vaults/es-ic-kv5"
+                            },
+                            {
+                                // https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/TouchdownBuildVaults/providers/Microsoft.KeyVault/vaults/tb-ic-kv5/properties
+                                "id": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/TouchdownBuildVaults/providers/Microsoft.KeyVault/vaults/tb-ic-kv5"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "Name": "Korea",
+            "Regions": [
+                {
+                    "Name": "koreacentral",
+                    "Settings": {
+                        "resources": [
+                            {
+                                // https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-IC-B/providers/Microsoft.KeyVault/vaults/es-ic-kv7b/properties
+                                "id": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-IC-B/providers/Microsoft.KeyVault/vaults/es-ic-kv7b"
+                            },
+                            {
+                                // https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/keyvault-ic-koreacentral/providers/Microsoft.KeyVault/vaults/es-ic-kv7/properties
+                                "id": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/keyvault-ic-koreacentral/providers/Microsoft.KeyVault/vaults/es-ic-kv7"
+                            },
+                            {
+                                // https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/TouchdownBuildVaults/providers/Microsoft.KeyVault/vaults/tb-ic-kv7/properties
+                                "id": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/TouchdownBuildVaults/providers/Microsoft.KeyVault/vaults/tb-ic-kv7"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "Name": "Australia",
+            "Regions": [
+                {
+                    "Name": "australiacentral",
+                    "Settings": {
+                        "resources": [
+                            {
+                                // https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-IC-B/providers/Microsoft.KeyVault/vaults/es-ic-kv8b/properties
+                                "id": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-IC-B/providers/Microsoft.KeyVault/vaults/es-ic-kv8b"
+                            },
+                            {
+                                // https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/keyvault-ic-australiacentral/providers/Microsoft.KeyVault/vaults/es-ic-kv8/properties
+                                "id": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/keyvault-ic-australiacentral/providers/Microsoft.KeyVault/vaults/es-ic-kv8"
+                            },
+                            {
+                                // https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/TouchdownBuildVaults/providers/Microsoft.KeyVault/vaults/tb-ic-kv8/properties
+                                "id": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/TouchdownBuildVaults/providers/Microsoft.KeyVault/vaults/tb-ic-kv8"
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    ]
+}

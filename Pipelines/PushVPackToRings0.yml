@@ -1,0 +1,71 @@
+jobs:
+- job: PushTheWaysVpackIntoRing0
+  displayName: Push ES.Build.TheWays vpack into Ring0
+  cancelTimeoutInMinutes: 2
+  condition: or(eq(variables['Build.Reason'], 'IndividualCI'), and(eq(variables['Build.SourceBranch'], 'refs/heads/main'), eq(variables['Build.Reason'], 'Manual')))
+  pool:
+    type: windows
+
+  variables:
+    ob_outputDirectory: $(Build.ArtifactStagingDirectory)\Rings
+    manifestDirectory: $(Build.ArtifactStagingDirectory)\Manifest
+    manifestFile: 'ES.Build.TheWays.man'
+    downloadDirectory: $(Build.ArtifactStagingDirectory)\DownloadedArtifacts
+    ob_updateOSManifest_enabled: true
+    ob_updateOSManifest_osbranch: main
+    ob_updateOSManifest_source: 'rings/signingTools/0/ES.Build.TheWays.manifest'
+    ob_updateOSManifest_destination: $(manifestDirectory)
+    ob_updateOSManifest_gitcheckinConfigPath: '$(ob_outputDirectory)\GitCheckin.json'
+    ob_updateOSManifest_skipFetch: true
+
+  steps:
+  - task: DownloadPipelineArtifact@2
+    displayName: 'Download artifacts'
+    inputs:
+      source: current
+      artifact: 'drop_build_Build_VpackManifestFiles'
+      path: $(downloadDirectory)
+
+  - task: PowerShell@2
+    displayName: 'Match args in manifest file'
+    inputs:
+      targetType: 'inline'
+      script: |
+        $sourceFilePath = Join-Path $(downloadDirectory) $(manifestFile)
+        try {
+            $fileContents = Get-Content -Path $sourceFilePath -Raw
+            Write-Host "Original manifest contents"
+            Write-Host $fileContents
+        }
+        catch {
+            Write-Host "Error reading file: $_"
+            exit 1
+        }
+
+        $updatedContents = $fileContents -replace ([regex]::Escape('$(TargetPath)')), '$(OSBuildToolsRoot)\Ringed\TheWays'
+        $updatedContents = $updatedContents -replace "https://microsoft.artifacts.visualstudio.com/DefaultCollection/", '$(MSASURI)'
+
+        try {
+            Set-Content -Path $sourceFilePath -Value $updatedContents -Force
+            Write-Host "Updated manifest contents"
+            Write-Host $updatedContents
+        }
+        catch {
+            Write-Host "Error writing to file: $_"
+            exit 1 
+        }
+
+  - task: PowerShell@2
+    displayName: 'Cleanup old PRs'
+    inputs:
+      targetType: 'filePath'
+      filePath: '$(Build.SourcesDirectory)\Pipelines\CleanupOldPRs.ps1'
+      arguments: '-KeepCount 3 -CollectionUri "$(System.CollectionUri)"'
+    env:
+      SYSTEM_ACCESSTOKEN: $(System.AccessToken)
+
+  - template: UpdateRing0Manifest.yml
+    parameters:
+      GitCheckinDestinationDirectory: $(ob_outputDirectory)
+      FinalManifestDestinationDirectory: $(manifestDirectory)
+      ManifestToMerge: '$(downloadDirectory)\$(manifestFile)'

@@ -1,0 +1,20 @@
+{
+  "Owner": "buildsign",
+  "AreaPath": "OS\\Core\\ES\\BLD-Build\\IDEAS\\Signing",
+  "FileWriteScenarios": [
+    {
+      "KeyVaultURLs": [
+        "https://es-signing-test-kv1.vault.azure.net/",
+        "https://es-signing-test-kv2.vault.azure.net/",
+        "https://es-signing-test-kv3.vault.azure.net/"
+      ],
+      "Secrets": [
+        {
+          "Name": "3rdParty",
+          "RestorePath": "d:\\",
+          "FileName": "3rdParty.pfx"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+﻿{
+  "Version": "1.0.0",
+  "Owner": "buildsign",
+  "AreaPath": "My_Area_Path",
+  "IncidentTeam": "ICM_Team_Path",
+  "FileWriteScenarios": [
+    {
+      "Name": "KeyVaultScenario",
+      "KeyVaultURLs": [
+        "https://es-signing-test-kv1.vault.azure.net/",
+        "https://es-signing-test-kv2.vault.azure.net/",
+        "https://es-signing-test-kv3.vault.azure.net/"
+      ],
+      "Secrets": [
+        {
+          "Name": "CsSha2",
+          "Type": "Secret",
+          "RestorePath": "d:\\demo\\",
+          "FileName": "CsSha2.pfx"
+        }
+      ]
+    },
+    {
+      "Name": "IdScenario",
+      "Secrets": [
+        {
+          "Ids": [
+            "https://es-signing-test-kv1.vault.azure.net/secrets/WscvSha2/"
+          ],
+          "RestorePath": "d:\\demo\\",
+          "FileName": "WscvSha2.pfx"
+        }
+      ]
+    }
+  ]
+}

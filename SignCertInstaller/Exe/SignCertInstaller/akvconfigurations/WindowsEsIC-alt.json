@@ -1,0 +1,26 @@
+{
+    "Version": "1.0.1",
+    "Owner": "ft_signing_hot",
+    "AreaPath": "OS\\Core\\ES\\BLD-Build\\IDEAS\\Signing",
+    "IncidentTeam": "Windows Build Signing",
+    "InstallScenarios": [
+        {
+            "Name": "IC",
+            "SetCertificateType": "Test",
+            "KeyVaultURLs": [
+                "https://es-ic-kv1.vault.azure.net/",
+                "https://es-ic-kv2.vault.azure.net/",
+                "https://es-ic-kv3.vault.azure.net/",
+                "https://es-ic-kv4.vault.azure.net/",
+                "https://es-ic-kv5.vault.azure.net/",
+                "https://es-ic-kv6.vault.azure.net/",
+                "https://es-ic-kv7.vault.azure.net/",
+                "https://es-ic-kv8.vault.azure.net/"
+            ],
+            "StoreName": "ES_Test",
+            "StoreLocation": "CurrentUser",
+            "LastUpdateUri": "https://public-lastupdate.azurewebsites.net/certificatelastupdate/esic.txt",
+            "InstallDynamicCertChains": "True"
+        }
+    ]
+}

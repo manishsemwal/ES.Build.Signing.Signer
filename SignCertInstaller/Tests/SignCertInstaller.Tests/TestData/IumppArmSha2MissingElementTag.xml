@@ -1,0 +1,363 @@
+<CertificateInfo xmlns:i="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.datacontract.org/2004/07/Microsoft.Build.Signing">
+  <AlgorithmType>Sha2</AlgorithmType>
+  <Architecture>arm</Architecture>
+  <Description>Microsoft Windows (SHA2) (Windows IUM PP)</Description>
+  <EkuType>Iumpp</EkuType>
+  <Ekus>
+    <EnhancedKeyUsage>
+      <Type>Ium</Type>
+    </EnhancedKeyUsage>
+    <EnhancedKeyUsage>
+      <Type>Wpp</Type>
+    </EnhancedKeyUsage>
+    <EnhancedKeyUsage>
+      <Type>Arm</Type>
+    </EnhancedKeyUsage>
+    <EnhancedKeyUsage>
+      <Type>Wscv</Type>
+    </EnhancedKeyUsage>
+    <EnhancedKeyUsage>
+      <Type>Cs</Type>
+    </EnhancedKeyUsage>
+  </Ekus>
+  <FileAllowList>
+    <!-- This file list all the neutral files needed to be signed with the Iumpp
+        eku per scenarios.xml. This file requires approval to edit. Please email
+        signcore for a review and permission to change it. -->
+    <!-- Owner cvtpefe -->
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>Analog\face\product\Bootstrap\FaceBootstrapAdapter.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>Analog\face\product\FaceDriver\arm\FaceDetectorResources.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>Analog\face\product\FaceDriver\arm\FaceRecognitionFeatureConverterResources.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>Analog\face\product\FaceDriver\arm\FaceProcessorCore.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>Analog\face\product\FaceDriver\arm\FaceRecognitionEngineAdapter.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>Analog\face\product\FaceDriver\arm\FaceRecognitionEngineAdapterLegacyV1Resources.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>Analog\face\product\FaceDriver\arm\FaceRecognitionEngineAdapterResources.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>Analog\face\product\FaceDriver\arm\FaceRecognitionEngineAdapterResourcesCore.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>Analog\face\product\FaceDriver\arm\FaceRecognitionEngineAdapterResourcesSecure.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>Analog\face\product\FaceDriver\arm\FaceRecognitionEngineAdapterResources_v2.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>Analog\face\product\FaceDriver\arm\FaceRecognitionEngineAdapterResources_v3.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>Analog\face\product\FaceDriver\arm\FaceRecognitionEngineAdapterResources_v4.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>Analog\face\product\FaceDriver\arm\FaceRecognitionEngineAdapterResources_v5.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>Analog\face\product\FaceDriver\arm\FaceRecognitionSensorAdapterResources.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>Analog\face\product\FaceDriver\arm\FaceRecognitionSensorAdapterVsmSecure.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>Analog\face\product\FaceDriver\arm\FaceTrackerInternal.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>Analog\face\product\FaceDriver\arm\onnxruntime.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>winml\bin\onnxruntime.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>winml\bin\onnxruntime_arm64.dll</File>
+      <Owner>cvtpefe</Owner>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>windowsaiforwarders\onnxruntime.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>windowsaiforwarders\onnxruntime.dll</File>
+    </AllowListFile>
+    <!-- Owner buildsign -->
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>bcrypt.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>bcryptprimitives.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>coverage\bcrypt.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>coverage\bcryptprimitives.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>coverage\cryptbase.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>coverage\cryptdll.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>coverage\cryptsp.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>coverage\kernel32.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>coverage\kernelbase.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>coverage\mincore\kernel32legacy.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>coverage\msasn1.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>coverage\msvcrt.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>coverage\nsi.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>coverage\ntdll.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>coverage\rpcrt4.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>coverage\sechost.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>coverage\tbs.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>coverage\ws2_32.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>coverage\wudf\Wudfx02000.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>cryptbase.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>cryptdll.dll</File>
+    </AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>cryptsp.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>Kerb3961.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>KerbClientShared.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>kernel32.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>kernelbase.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>mincore\kernel32legacy.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>msasn1.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>msvcp110_win.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>msvcp_win.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>msvcrt.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>ngscb\tpm\tbs.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>nsi.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>ntdll.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>NtlmShared.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>onecore\win32u.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>pgo\pgi\ntdll.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>rpcrt4.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>sechost.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>security\test\crypto\bin\cryptography\cng\vsm\cngbvt.exe</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>tbs.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>test\biometrics\vwinbio\vwinbioengineadapter.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>ucrtbase.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>ucrtbase_enclave.dll</File>
+      <Owner>buildsign</Owner>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>unittests\enclavetests\vencdl.dll</File>
+      <Owner>buildsign</Owner>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>unittests\enclavetests\vencfwd.dll</File>
+      <Owner>buildsign</Owner>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>unittests\enclavetests\venclave.dll</File>
+      <Owner>buildsign</Owner>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>UnitTests\iumtests\RetpolTestDrv.sys</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>vertdll.dll</File>
+      <Owner>buildsign</Owner>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>WOW6432\kernelbase.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>WOW6432\ntdll.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>WOW6432\ONECORE\win32u.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>ws2_32.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>wudf\drivercompanion.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>wudf\Wudfx02000.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>WUDFCompanionHost.exe</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>wowarmhw.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Grandfathered IumProtectedProcess</Description>
+      <File>Octagon\Prod\SgrmAssertions.cat</File>
+    </AllowListFile>
+  </FileAllowList>
+  <HashAlgorithm>Sha256</HashAlgorithm>
+  <Subject>
+    <CommonName>Microsoft Windows Publisher</CommonName>
+    <CountryOrRegion>US</CountryOrRegion>
+    <Location>Redmond</Location>
+    <Origin>Microsoft Corporation</Origin>
+    <State>Washington</State>
+  </Subject>
+  <TemplateName>MSITTestCodeSigningSha2WSCVPP-ARM-CS</TemplateName>
+  <TestCertificateDetails>
+    <Thumbprint>0E9AF7B6AF152DDDC09BB3C04A05A9FB2CD9DE7D</Thumbprint>
+  </TestCertificateDetails>
+</CertificateInfo>

@@ -1,0 +1,12 @@
+[
+  {
+    "KeyCode": "CP-500278:20240716",
+    "OperationCode": "SigntoolDigestSign",
+    "Parameters": {
+      "PageHash": "/NPH",
+      "FileDigest": "/fd \"SHA256\"",
+      "OpusInfo": "http://www.microsoft.com/windows",
+      "OpusName": "Microsoft Windows"
+    }
+  }
+]

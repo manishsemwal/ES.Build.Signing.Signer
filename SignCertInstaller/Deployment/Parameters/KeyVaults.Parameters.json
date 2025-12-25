@@ -1,0 +1,33 @@
+{
+    "$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+    "contentVersion": "1.0.0.0",
+    "parameters": {
+        "instanceCount": {
+            "value": __KV_INSTANCE_COUNT__
+        },
+        "keyVaultPrefix": {
+            "value": "__KV_PREFIX__"
+        },
+        "resourceGroupName": {
+            "value": "__KV_RESOURCE_GROUP__"
+        },
+        "regions": {
+            "value": [
+                "West US",
+                "East US",
+                "Central US",
+                "West2 US",
+                "East2 US"
+            ]
+        },
+        "allAccessIdentities": {
+            "value": __KV_ALLACCESS_IDENTITIES__
+        },
+        "readOnlyIdentities": {
+            "value": __KV_READONLY_IDENTITIES__
+        },
+        "limitedReadIdentities": {
+            "value": __KV_LIMITEDREAD_IDENTITIES__
+        }
+    }
+}

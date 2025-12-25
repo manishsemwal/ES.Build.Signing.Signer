@@ -1,0 +1,24 @@
+﻿// To enable self-signed test certificates, run .\SelfSignSetup.ps1 in an existing razzle environment, then restart razzle.
+// To manually configure your razzle environment to use self-signed test certificates, run:
+// 1.) Clean out existing test certificates using the following command in an elevated session: .\Signcertinstaller.exe /clean /KeyVaultSetsConfiguration=.\WindowsEsIC.json
+// 2.) Reset certificate thumbprint cache by deleting "os\tools\.machinedata"
+// 3.) Navigate to %INIT% (e.g. D:\os\src\developer\<username>\) and create build-user.config if not already present
+// 4.) Include the following line in the build-user.config file: signing.policy.akvconfiguration=%SIGNCERTINSTALLER_KEYSETDIR%\WindowsEsTest-Self-Signed.json
+// 5.) Restart razzle
+{
+    "Version": "2.0.1",
+    "Owner": "ft_signing_hot",
+    "AreaPath": "OS\\Core\\ES\\BLD-Build\\IDEAS\\Signing",
+    "IncidentTeam": "Windows Build Signing",
+    "SelfSignedToCertStore": [
+        {
+            "CertificatesInfoDir": "Scenarios.CertificateInfo",
+            "FriendlyNameSuffix": "SelfSigned",
+            "MatchCriteria": "FriendlyName",
+            "Name": "SelfSigned",
+            "SetCertificateType": "Test",
+            "StoreLocation": "CurrentUser",
+            "StoreName": "My"
+        }
+    ]
+}

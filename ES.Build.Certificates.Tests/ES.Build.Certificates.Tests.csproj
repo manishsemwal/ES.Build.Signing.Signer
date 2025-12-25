@@ -1,0 +1,244 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <IsPackable>false</IsPackable>
+        <IsTestProject>true</IsTestProject>
+        <ManagePackageVersionsCentrally>false</ManagePackageVersionsCentrally>
+        <Nullable>enable</Nullable>
+        <TargetFramework>net10.0</TargetFramework>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Azure.Core" Version="1.50.0" />
+        <PackageReference Include="Azure.Storage.Blobs" Version="12.25.1" />
+        <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.8.0" />
+        <PackageReference Include="Moq" Version="4.20.72" />
+        <PackageReference Include="MSTest.TestAdapter" Version="2.2.10" />
+        <PackageReference Include="MSTest.TestFramework" Version="2.2.10" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <Using Include="Microsoft.VisualStudio.TestTools.UnitTesting" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\ES.Build.Certificates.Migrator\ES.Build.Certificates.Migrator.csproj" />
+        <ProjectReference Include="..\ES.Build.Certificates.Requester\ES.Build.Certificates.Requester.csproj" />
+        <ProjectReference Include="..\ES.Build.Certificates.Configuration\ES.Build.Certificates.Configuration.csproj" />
+        <ProjectReference Include="..\ES.Build.Signing.Signer.Tests\ES.Build.Signing.Signer.Tests.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <None Update="TestData\TestCertificateInfos\MLDsa.xml">
+          <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\TestCertificateInfos\TestCert.xml">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\TestCertificateInfos\CustomTemplate.xml">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\TestCertificateInfos\DrtmEcc.xml">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\TestCertificateInfos\WpOemSha2.xml">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\3rdParty.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\AmpplArmSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\AmpplSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\AppStoreSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\AppStoreSkypeSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\ClrNgenSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\CsArmSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\CsSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\CsWp2Sha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\ElamSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\HalSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\HalWpSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\IumppArmSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\iumppsha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\iumtcbppsha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\KitSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\NugetSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\OpcVsixSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\PlatformManifest.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\PPISha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\PplWpSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\SBOMSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\SlsArmSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\SlsSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\TcbppArmSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\TcbppCsWpSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\TcbpplArmSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\TcbpplSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\TcbpplWpSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\TcbppSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\TrustedAppPrivilegedSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\TrustedAppSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\TrustedAppSKExtensionSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\TrustedAppUnsecuredSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\UapFirstPplSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\UapFirstSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\UapSecondPplSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\UapSecondSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\UapThirdPplSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\UapThirdSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\UefiBootApp2011Sha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\UefiBootApp2023Sha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\WhdvKitSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\WppArmSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\WpplArmSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\WpplSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\WppSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\WpStore1CsSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\WpStore2CsSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\WpStore3CsSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\WscvAppstore.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\WscvArmSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\WscvDevToolSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\WscvMSCorpSysAppSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\WscvOobSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\WscvSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\WscvSha2p7.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\WscvSocDriverArmSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\WscvSocDriverSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\WscvWpSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="TestData\LegacyCertRequests\WtpacSha2.req">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+    </ItemGroup>
+
+    <Target Name="PostBuild" AfterTargets="PostBuildEvent">
+        <!-- Copy external folder generated from Library build to tests external directory. -->
+        <ItemGroup>
+            <_CopyItems Include="..\ES.Build.Signing.Library\$(outdir)\external\**\*.*" />
+        </ItemGroup>
+        <Copy SourceFiles="@(_CopyItems)" DestinationFolder="$(TargetDir)\external\%(RecursiveDir)" SkipUnchangedFiles="true" />
+
+        <!-- Execute CopyNugetExeToOutput target which copies nuget exe to external folder used only for tests. -->
+        <MSBuild Projects="..\SignerNugetDownloads.targets" Properties="IsTestProject=$(IsTestProject);TargetDir=$(TargetDir)" Targets="CopyNugetExeToOutput" />
+    </Target>
+
+</Project>

@@ -1,0 +1,61 @@
+
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+
+  <!-- IMPORTANT! This manifest should be kept in sync with %SDXROOT%\tools\x86\SignTool.exe.minifest,
+       except the one from the managed directory. Also, note that the native dependencies have been
+       flatten here, using the "loadFrom" attribute.
+
+       Also, there is bug in the build system regarding to CLR dependency (something to do with oleauth32.dll)
+       - Bug 1407118.
+  -->
+
+  <assemblyIdentity
+    name="empty"
+    version="0.0.0.0"
+  />
+
+  <file name="mssign32.dll"/>
+
+  <file name="wintrust.dll" />
+
+  <file name="crypt32.dll" />
+  
+
+  <file name="AppxSip.dll" />
+
+  <file name="AppxPackaging.dll" >
+    <comClass
+        clsid="{5842a140-ff9f-4166-8f5c-62f5b7b0c781}"
+        threadingModel="Both"
+        description="AppxFactory class"/>
+    <comClass
+        clsid="{DC664FDD-D868-46EE-8780-8D196CB739F7}"
+        threadingModel="Both"
+        description="AppxEncryptionFactory class"/>
+    <comClass
+        clsid="{378E0446-5384-43B7-8877-E7DBDD883446}"
+        threadingModel="Both"
+        description="AppxBundleFactory class"/>
+    <comClass
+        clsid="{48DE828C-730C-49AF-AE84-759C609911EE}"
+        threadingModel="Both"
+        description="AppxNoValidationFactory class"/>
+  </file>
+
+  <file name="OpcServices.dll" >
+    <comClass
+        clsid="{6B2D6BA0-9F3E-4f27-920B-313CC426A39E}"
+        threadingModel="Both"
+        description="OpcFactory class"/>
+  </file>
+
+  <dependency>
+    <dependentAssembly>
+      <assemblyIdentity
+          name="Microsoft.Build.Signing.Fss"
+          processorArchitecture="msil"
+          version="10.0.0.0"/>
+    </dependentAssembly>
+  </dependency>
+
+</assembly>

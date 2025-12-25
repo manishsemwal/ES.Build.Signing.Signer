@@ -1,0 +1,23 @@
+﻿<CertificateInfo>
+  <AlgorithmType>Ecc</AlgorithmType>
+  <Architecture>any</Architecture>
+  <Description>Windows DRTM</Description>
+  <EkuType>drtm</EkuType>
+  <Ekus>
+    <EnhancedKeyUsage>
+      <Type>Cs</Type>
+    </EnhancedKeyUsage>
+    <EnhancedKeyUsage>
+      <Type>Wscv</Type>
+    </EnhancedKeyUsage>
+  </Ekus>
+  <HashAlgorithm>Sha256</HashAlgorithm>
+  <Subject>
+    <CommonName>Microsoft Windows</CommonName>
+    <CountryOrRegion>US</CountryOrRegion>
+    <Location>Redmond</Location>
+    <Origin>Microsoft Corporation</Origin>
+    <State>Washington</State>
+  </Subject>
+  <TemplateName>MSITTestCodeSigningSha2WSCV-CS</TemplateName>
+</CertificateInfo>

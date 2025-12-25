@@ -1,0 +1,106 @@
+{
+    "$schema": "https://ev2schema.azure.net/schemas/2020-01-01/scopeBindings.json",
+    "contentVersion": "1.0.0.0",
+    "scopeBindings": [
+        {
+            "scopeTagName": "development",
+            "bindings": [
+                {
+                    "find": "__KV_INSTANCE_COUNT__",
+                    "replaceWith": 2
+                },
+                {
+                    "find": "__KV_PREFIX__",
+                    "replaceWith": "@@DEV-ALIAS@@"
+                },
+                {
+                    "find": "__KV_ALLACCESS_IDENTITIES__",
+                    "replaceWith": "[\"36adaf72-3918-4ec4-8e08-b50a66dd6df4\"]"
+                },
+                {
+                    "find": "__KV_READONLY_IDENTITIES__",
+                    "replaceWith": "[]"
+                },
+                {
+                    "find": "__KV_LIMITEDREAD_IDENTITIES__",
+                    "replaceWith": "[]"
+                }
+            ]
+        },
+        {
+            "scopeTagName": "test",
+            "bindings": [
+                {
+                    "find": "__KV_INSTANCE_COUNT__",
+                    "replaceWith": 2
+                },
+                {
+                    "find": "__KV_PREFIX__",
+                    "replaceWith": "es-test"
+                },
+                {
+                    "find": "__KV_ALLACCESS_IDENTITIES__",
+                    "replaceWith": "[\"36adaf72-3918-4ec4-8e08-b50a66dd6df4\",\"74564371-38e5-4110-ae7e-e6b9fcf7b0a9\"]"
+                },
+                {
+                    "find": "__KV_READONLY_IDENTITIES__",
+                    "replaceWith": "[\"c51d48bf-e41b-4670-8c7c-b1ff270c8223\",\"4889b229-f92f-4116-91ed-3dae285b1985\",\"0f5e82de-aec7-4eb9-9ff7-3c75ff396cc4\",\"dd2de194-c1c2-4814-a7c6-eedcfed29d19\",\"86a34e52-df1c-405a-a819-be2a14e7efca\",\"7b2c7fa0-c612-4c8c-a403-136c18c39d05\",\"d8fc9c47-098a-44a2-8243-0a3f3309ed4f\",\"bf25f6e2-451a-402c-9ddf-b699021a4792\",\"d1d2086b-93d3-4459-a9dc-dc4eedaac254\",\"d666c018-2008-4cdf-93b7-ce0772a5c70d\"]"
+                },
+                {
+                    "find": "__KV_LIMITEDREAD_IDENTITIES__",
+                    "replaceWith": "[\"5d23707b-a0ad-4784-846a-a90be77bc4bf\"]"
+                }
+            ]
+        },
+        {
+            "scopeTagName": "flight",
+            "bindings": [
+                {
+                    "find": "__KV_INSTANCE_COUNT__",
+                    "replaceWith": 2
+                },
+                {
+                    "find": "__KV_PREFIX__",
+                    "replaceWith": "es-flight"
+                },
+                {
+                    "find": "__KV_ALLACCESS_IDENTITIES__",
+                    "replaceWith": "[\"36adaf72-3918-4ec4-8e08-b50a66dd6df4\"]"
+                },
+                {
+                    "find": "__KV_READONLY_IDENTITIES__",
+                    "replaceWith": "[\"cda3f649-4242-4e3e-9880-5ff9663b9a48\",\"0f5e82de-aec7-4eb9-9ff7-3c75ff396cc4\",\"dd2de194-c1c2-4814-a7c6-eedcfed29d19\"]"
+                },
+                {
+                    "find": "__KV_LIMITEDREAD_IDENTITIES__",
+                    "replaceWith": "[]"
+                }
+            ]
+        },
+        {
+            "scopeTagName": "prod",
+            "bindings": [
+                {
+                    "find": "__KV_INSTANCE_COUNT__",
+                    "replaceWith": 2
+                },
+                {
+                    "find": "__KV_PREFIX__",
+                    "replaceWith": "es-prod"
+                },
+                {
+                    "find": "__KV_ALLACCESS_IDENTITIES__",
+                    "replaceWith": "[\"36adaf72-3918-4ec4-8e08-b50a66dd6df4\"]"
+                },
+                {
+                    "find": "__KV_READONLY_IDENTITIES__",
+                    "replaceWith": "[\"63a12ea4-3233-4816-9518-599ce91e13b8\"]"
+                },
+                {
+                    "find": "__KV_LIMITEDREAD_IDENTITIES__",
+                    "replaceWith": "[]"
+                }
+            ]
+        }
+    ]
+}

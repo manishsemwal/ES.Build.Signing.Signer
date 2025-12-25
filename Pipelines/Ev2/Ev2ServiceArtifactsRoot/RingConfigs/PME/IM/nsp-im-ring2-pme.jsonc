@@ -1,0 +1,39 @@
+{
+    "settings": {
+        "subscription": {
+            "name": "Core-ES-Build-Signing-PME",
+            "id": "bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c"
+        },
+        "accessMode": "Learning"
+    },
+    "Geographies": [
+        {
+            "Name": "United States",
+            "Regions": [
+                {
+                    "Name": "westus2",
+                    "Settings": {
+                        "resources": [
+                            {
+                                // https://portal.azure.com/#resource/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-im-flight-kv1
+                                "id": "/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-im-flight-kv1"
+                            },
+                            {
+                                // https://portal.azure.com/#resource/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-im-prod-kv1
+                                "id": "/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-im-prod-kv1"
+                            },
+                            {
+                                // https://portal.azure.com/#resource/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-im-test-kv1
+                                "id": "/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-im-test-kv1"
+                            },
+                            {
+                                // https://portal.azure.com/#resource/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket-B/providers/Microsoft.KeyVault/vaults/pmees-im-test-kv1b
+                                "id": "/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket-B/providers/Microsoft.KeyVault/vaults/pmees-im-test-kv1b"
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    ]
+}

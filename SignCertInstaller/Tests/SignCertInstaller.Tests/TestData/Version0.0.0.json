@@ -1,0 +1,11 @@
+[
+    {
+        "SetName": "Test",
+        "SetCertificateType": "Test",
+        "KeyVaultURLs": [
+            "https://es-dev-staging.vault.azure.net/"
+        ],
+        "StoreName": "ES_Test",
+        "StoreLocation": "CurrentUser"
+    }
+]

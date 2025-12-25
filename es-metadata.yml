@@ -1,0 +1,12 @@
+schemaVersion: 1.0.0
+providers:
+- provider: InventoryAsCode
+  version: 1.0.0
+  metadata:
+    isProduction: true
+    accountableOwners:
+      service: 34d1112d-5d33-4534-89fc-88a1bab58688
+    routing:
+      defaultAreaPath:
+        org: microsoft
+        path: OS\Core\ES\BLD-Build\IDEAS\Signing

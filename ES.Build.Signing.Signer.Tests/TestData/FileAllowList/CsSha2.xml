@@ -1,0 +1,81 @@
+<CertificateInfo>
+  <FileAllowList>
+    <!-- This file list all the neutral files that are owned by a third party.
+        Microsoft has an agreement will the third party to include the files
+        to Windows OS. The files will have an embedded signature with Microsoft
+        Windows Third Party Application Component Cert.
+        They will not be included to the Windows OS catalog.
+
+        Changes to this file will need to be approved by pileads alias. -->
+    <!-- Owner flashlds -->
+    <AllowListFile>
+      <Description>Flash binary</Description>
+      <File>adobe\flash\Flash.ocx</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Flash binary</Description>
+      <File>adobe\flash\FlashPlayerApp.exe</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Flash binary</Description>
+      <File>adobe\flash\FlashPlayerCPLApp.cpl</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Flash binary</Description>
+      <File>adobe\flash\FlashUtil_ActiveX.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Flash binary</Description>
+      <File>adobe\flash\FlashUtil_ActiveX.exe</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Flash binary</Description>
+      <File>adobe\flash_DEBUG\Flash.ocx</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Flash binary</Description>
+      <File>adobe\flash_DEBUG\FlashPlayerApp.exe</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Flash binary</Description>
+      <File>adobe\flash_DEBUG\FlashPlayerCPLApp.cpl</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Flash binary</Description>
+      <File>adobe\flash_DEBUG\FlashUtil_ActiveX.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Flash binary</Description>
+      <File>adobe\flash_DEBUG\FlashUtil_ActiveX.exe</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Flash binary</Description>
+      <File>adobe\flash_BETA\Flash.ocx</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Flash binary</Description>
+      <File>adobe\flash_BETA\FlashPlayerApp.exe</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Flash binary</Description>
+      <File>adobe\flash_BETA\FlashPlayerCPLApp.cpl</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Flash binary</Description>
+      <File>adobe\flash_BETA\FlashUtil_ActiveX.dll</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Flash binary</Description>
+      <File>adobe\flash_BETA\FlashUtil_ActiveX.exe</File>
+    </AllowListFile>
+    <!-- Owner ashedel -->
+    <AllowListFile>
+      <Description>DTrace executable</Description>
+      <File>tools\dtrace\dtrace.exe</File>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>DTrace user-mode engine</Description>
+      <File>tools\dtrace\dtrace.dll</File>
+    </AllowListFile>
+  </FileAllowList>
+</CertificateInfo>

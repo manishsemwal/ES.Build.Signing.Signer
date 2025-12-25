@@ -1,0 +1,32 @@
+{
+    "$schema": "https://ev2schema.azure.net/schemas/2020-04-01/RegionAgnosticRolloutSpecification.json",
+    "contentVersion": "1.0.0",
+    "rolloutMetadata": {
+      "serviceModelPath": "ServiceModel.json",
+      "scopeBindingsPath": "ScopeBindings.json",
+      "name": "Global ES.Build.Signing AzureFrontDoor Rollout",
+      "buildSource": {
+        "parameters": {
+          "versionFile": "version.txt"
+        }
+      },
+      "notification": {
+        "email": {
+          "to": "elantigua@microsoft.com"
+        }
+      },
+      "configuration": {
+        "serviceGroupScope": {
+          "specPath": "RolloutinfraConfig\\Microsoft.ES.Build.Signing.$rolloutinfra().json"
+        }
+      }
+    },
+    "orchestratedSteps": [
+      {
+        "name":"afdDeploy",
+        "targetType": "ServiceResourceDefinition",
+        "targetName": "azureFrontDoorResourceDefinition",
+        "actions": ["deploy"]
+      }
+    ]
+  }

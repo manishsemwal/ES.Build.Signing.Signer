@@ -1,0 +1,215 @@
+#################################################################################
+#                               OneBranch Pipelines                             #
+# This pipeline was created by EasyStart from a sample located at:              #
+#   https://aka.ms/obpipelines/easystart/samples                                #
+# Documentation:  https://aka.ms/obpipelines                                    #
+# Yaml Schema:    https://aka.ms/obpipelines/yaml/schema                        #
+# Retail Tasks:   https://aka.ms/obpipelines/tasks                              #
+# Support:        https://aka.ms/onebranchsup                                   #
+#################################################################################
+
+trigger: none  # https://aka.ms/obpipelines/triggers
+
+# global parameteres are configured here and show up in AzDO UI in build queue time. Required for MSBuild and .NET.
+# learn more at https://aka.ms/obpipelines/parameters
+parameters:
+- name: debug
+  displayName: 'Enable debug output'
+  type: boolean
+  default: false
+
+- name: sca
+  displayName: 'Submit CALM'
+  type: boolean
+  default: false
+
+- name: certNameFilter
+  displayName: 'Certificate Filter Regex'
+  type: string
+  default: '.*'
+
+- name: certInfos
+  displayName: 'CertificateInfos'
+  type: string
+  default: 'Scenarios.CertificateInfo'
+  values:
+    - 'Scenarios.CertificateInfo'
+    - 'Scenarios.CertificateInfoSha384'
+
+- name: clobber
+  displayName: 'Clobber pending requests'
+  type: boolean
+  default: false
+
+# Each destination list is a list of key vault URIs that we want to migrate to. Each list is a separate stage that we can gate with runtime approvals.
+- name: stageList
+  displayName: 'Deployment/Approval Order'
+  type: object
+  default:
+    - vaultSet:
+      name: "STAGE" 
+      vaults:
+      - 'https://ic-test-stage.vault.azure.net/'
+    - vaultSet:
+      name: "INGEST" 
+      vaults:
+      - 'https://es-ic-ingestion.vault.azure.net/'
+      - 'https://fast-test-ingest.vault.azure.net/'
+    - vaultSet:
+      name: "UNIT_TESTS" 
+      vaults:
+      - 'https://es-dev-staging.vault.azure.net/'
+    - vaultSet:
+      name: "FAST_DEV" 
+      vaults:
+      - 'https://fast-test-we.vault.azure.net/'
+    - vaultSet:
+      name: "PACKAGING_DEV" 
+      vaults:
+      - 'https://prt-test-sign-kv.vault.azure.net/'
+    - vaultSet:
+      name: "IC_GLOBAL_B" 
+      vaults:
+      - 'https://es-ic-kv1b.vault.azure.net/'
+      - 'https://es-ic-kv2b.vault.azure.net/'
+      - 'https://es-ic-kv3b.vault.azure.net/'
+      - 'https://es-ic-kv4b.vault.azure.net/'
+      - 'https://es-ic-kv5b.vault.azure.net/'
+      - 'https://es-ic-kv6b.vault.azure.net/'
+      - 'https://es-ic-kv7b.vault.azure.net/'
+      - 'https://es-ic-kv8b.vault.azure.net/'
+    - vaultSet:
+      name: "IC_GLOBAL" 
+      vaults:
+      - 'https://es-ic-kv1.vault.azure.net/'
+      - 'https://es-ic-kv2.vault.azure.net/'
+      - 'https://es-ic-kv3.vault.azure.net/'
+      - 'https://es-ic-kv4.vault.azure.net/'
+      - 'https://es-ic-kv5.vault.azure.net/'
+      - 'https://es-ic-kv6.vault.azure.net/'
+      - 'https://es-ic-kv7.vault.azure.net/'
+      - 'https://es-ic-kv8.vault.azure.net/'
+
+- name: storageAccountName
+  displayName: "Storage Account Name"
+  type: string
+  default: 'certops'
+
+variables:
+  ### Specify container image and other global variables in this section! ###
+  # https://aka.ms/obpipelines/variables
+  CDP_DEFINITION_BUILD_COUNT: $[counter('', 0)]  # needed for onebranch.pipeline.version task https://aka.ms/obpipelines/versioning
+  WindowsContainerImage: 'onebranch.azurecr.io/windows/ltsc2022/vse2022:latest' # Docker image which is used to build the project https://aka.ms/obpipelines/containers
+  ob_outputDirectory: "$(Build.SourcesDirectory)/out"
+  ArtifactPath: "$(Pipeline.Workspace)"
+  rotationStageVault: 'https://ic-test-stage.vault.azure.net/'
+
+resources:
+  repositories:
+  - repository: templates
+    type: git
+    name: OneBranch.Pipelines/GovernedTemplates
+    ref: refs/heads/main
+  pipelines:
+  - pipeline: "ES.Build.Signing-CI-OneBranch"
+    source: ES.Build.Signing-CI-OneBranch
+
+extends:
+  template: v2/OneBranch.NonOfficial.CrossPlat.yml@templates  # https://aka.ms/obpipelines/templates
+  parameters:
+    release:
+      category: InternalService 
+    platform:
+      name: 'onebranch'
+    featureFlags:
+      WindowsHostVersion:
+        Version: 2022
+        Network: KS3
+    cloudvault: # https://aka.ms/obpipelines/cloudvault
+      enabled: false
+    globalSdl: # https://aka.ms/obpipelines/sdl
+      suppression:
+        suppressionFile: $(Build.SourcesDirectory)\.gdn\.gdnsuppress
+        suppressionSet: default
+      enableCheckCFlags: false # TODO work with checkcflags team
+      isNativeCode: false
+      tsa:
+        enabled: true # onebranch publish all sdl results to TSA. If TSA is disabled all SDL tools will forced into 'break' build mode.
+      codeinspector:
+        enabled: true
+      credscan:
+        enabled: true
+        suppressionsFile: $(Build.SourcesDirectory)\.config\CredScanSuppressions.json
+      binskim:
+        break: true # always break the build on binskim issues in addition to TSA upload
+      policheck:
+        break: true # always break the build on policheck issues. You can disable it by setting to 'false'
+      psscriptanalyzer:
+        break: true # always break the build on psscriptanalyzer issues. You can disable it by setting to 'false'
+
+    stages:
+    # https://aka.ms/obpipelines/containerbuildexamples
+    # https://aka.ms/obpipelines/containerprojectypes
+
+    - stage: 'TEST_Create_Requests'  
+      displayName: '🏭 Run Certificate Requester: Generate'
+      variables:
+        ob_release_environment: TEST
+        ob_release_usedeploymentjob: true
+        ob_deploymentjob_environment: CertificateRotator-Generate
+      jobs:
+      - template: Pipelines\ES.Build.Certificates\GenerateCertificateRequests.yml@self
+        parameters:
+          sca: ${{ parameters.sca }}
+          akv: ${{ variables.rotationStageVault }}
+          clobber: ${{ parameters.clobber }}
+          storageAccountName: ${{ parameters.storageAccountName }}
+          certificateUtilArtifact: drop_Build_Test_Certificate_Utils_Build
+          tenantName: 'MSFT'
+          clientId: '207e4375-abf9-4902-a0a2-dc30660c6b55'
+          akvServiceConnection: 'TestCertificateRotator-FIC-MSFT'
+          akvConnectionId: 'fe422142-feab-42d8-8e4c-40348a076ef1'
+          storageServiceConnection: 'TestCertificateRotator-FIC-MSFT'
+          certInfos: ${{ parameters.certInfos }}
+          certNameFilter: ${{ parameters.certNameFilter }}
+
+    - stage: 'TEST_Merge_Requests'  
+      displayName: '🔑🔁 Run Certificate Requester: Merge'
+      variables:
+        ob_release_environment: TEST
+        ob_release_usedeploymentjob: true
+        ob_deploymentjob_environment: CertificateRotator-Merge
+      jobs:
+      - template: Pipelines\ES.Build.Certificates\MergeCertificateRequests.yml@self
+        parameters:
+          akv: ${{ variables.rotationStageVault }}
+          storageAccountName: ${{ parameters.storageAccountName }}
+          certificateUtilArtifact: drop_Build_Test_Certificate_Utils_Build
+          tenantName: 'MSFT'
+          clientId: '207e4375-abf9-4902-a0a2-dc30660c6b55'
+          akvServiceConnection: 'TestCertificateRotator-FIC-MSFT'
+          akvConnectionId: 'fe422142-feab-42d8-8e4c-40348a076ef1'
+          storageServiceConnection: 'TestCertificateRotator-FIC-MSFT'
+
+    # We want to run a distinct migration stage for each destination list so we can gate them with different approvals
+    - ${{ each stage in parameters.stageList }}:
+      - stage: 'TEST_Migrate_Certificates_${{ stage.name }}' # key property is needed because stages must have unique names
+        displayName: '🚀 ${{ stage.name }}: Deploy Certificates'
+        variables:
+          ob_release_environment: TEST
+          ob_release_usedeploymentjob: true
+          ob_deploymentjob_environment: CertificateRotator-Migrate
+        jobs:
+        - template: Pipelines\ES.Build.Certificates\MigrateCertificates.yml@self
+          parameters:
+            source: ${{ variables.rotationStageVault }}
+            certificateUtilArtifact: drop_Build_Test_Certificate_Utils_Build
+            destinations: ${{ join(',', stage.vaults) }}
+            friendlyNameSuffix: 'MSFT'
+            tenantName: 'MSFT'
+            clientId: '207e4375-abf9-4902-a0a2-dc30660c6b55'
+            akvServiceConnection: 'TestCertificateRotator-FIC-MSFT'
+            akvConnectionId: 'fe422142-feab-42d8-8e4c-40348a076ef1'
+            certNameFilter: ${{ parameters.certNameFilter }}
+
+## For info and instructions on CloudTest, see https://aka.ms/obpipelines/cloudtest

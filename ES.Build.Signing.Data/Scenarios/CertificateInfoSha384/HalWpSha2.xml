@@ -1,0 +1,29 @@
+<CertificateInfo>
+  <AlgorithmType>Sha2</AlgorithmType>
+  <Architecture>any</Architecture>
+  <Description>Microsoft Windows HAL Extension (SHA2) for Windows Phone</Description>
+  <EkuType>hal_wp</EkuType>
+  <Ekus>
+    <EnhancedKeyUsage>
+      <Type>Cs</Type>
+    </EnhancedKeyUsage>
+    <EnhancedKeyUsage>
+      <Type>Hal</Type>
+    </EnhancedKeyUsage>
+    <EnhancedKeyUsage>
+      <Type>HalWp</Type>
+    </EnhancedKeyUsage>
+  </Ekus>
+  <HashAlgorithm>Sha384</HashAlgorithm>
+  <KeyLength>4096</KeyLength>
+  <RootSubjectName>Microsoft Testing Root Certificate Authority 2010</RootSubjectName>
+  <IssuerSubjectName>Microsoft Testing PCA 2024</IssuerSubjectName>
+  <Subject>
+    <CommonName>Microsoft Windows HAL Publisher Test Certificate</CommonName>
+    <CountryOrRegion>US</CountryOrRegion>
+    <Location>Redmond</Location>
+    <Origin>Microsoft Corporation</Origin>
+    <State>Washington</State>
+  </Subject>
+  <TemplateName>MSITTestCodeSigningSha2HALExt-WP-AE</TemplateName>
+</CertificateInfo>

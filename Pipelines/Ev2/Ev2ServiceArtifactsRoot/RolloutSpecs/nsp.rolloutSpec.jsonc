@@ -1,0 +1,109 @@
+{
+  "$schema": "https://ev2schema.azure.net/schemas/2020-04-01/RegionAgnosticRolloutSpecification.json",
+  "contentVersion": "1.0.0",
+  "rolloutMetadata": {
+    "serviceModelPath": "ServiceModel.jsonc",
+    "scopeBindingsPath": "ScopeBindings.jsonc",
+    "name": "Global ES.Build.Signing NSP Rollout",
+    "buildSource": {
+      "parameters": {
+        // All deployment artifacts must be versioned so they can be saved by Ev2 services for 
+        // recovery purposes. This file is a required artifact for the rollout, but in practice 
+        // we override it with the ADO pipeline build number. For a break-glass DRI manual rollout,
+        // we would need to update this file. 
+        // https://ev2docs.azure.net/features/service-artifacts/version.html?q=version
+        "versionFile": "version.txt"
+      }
+    },
+    "notification": {
+      "email": {
+        "to": "ft_signing@microsoft.com"
+      }
+    },
+    "configuration": {
+      "serviceGroupScope": {
+        "specPath": "RolloutinfraConfig\\Microsoft.ES.Build.Signing.$rolloutinfra().jsonc"
+      },
+      // Ring names are registered with a set of regions
+      // that may be deployed as part of that ring.
+      // https://ev2docs.azure.net/features/rollout-orchestration/progression.html?tabs=rings#tabpanel_nskVrHxiL7_rings
+      "ringScope": [
+        // MSFT Tenant Rings
+        {
+          "ring": "IngestMSFT",
+          "ServiceGroupLevelSpecPath": "RingConfigs\\MSFT\\nsp-ingest-msft.jsonc"
+        },
+        { 
+          "ring": "DevCanary",
+          "ServiceGroupLevelSpecPath": "RingConfigs\\MSFT\\Dev\\nsp-dev-canary.jsonc"
+        },
+        { 
+          "ring": "DevPilot",
+          "ServiceGroupLevelSpecPath": "RingConfigs\\MSFT\\Dev\\nsp-dev-pilot.jsonc"
+        },
+        {
+          "ring": "DevHeavy",
+          "ServiceGroupLevelSpecPath": "RingConfigs\\MSFT\\Dev\\nsp-dev-heavy.jsonc"
+        },
+        {
+          "ring": "FastMSFT",
+          "ServiceGroupLevelSpecPath": "RingConfigs\\MSFT\\Fast\\nsp-fast-msft.jsonc"
+        },
+        // PME Tenant Rings
+        {
+          "ring": "IngestPME",
+          "ServiceGroupLevelSpecPath": "RingConfigs\\PME\\nsp-ingest-pme.jsonc"
+        },
+        {
+          "ring": "PrimeRing1PME",
+          "ServiceGroupLevelSpecPath": "RingConfigs\\PME\\Prime\\nsp-prime-ring1-pme.jsonc"
+        },
+        {
+          "ring": "PrimeRing2PME",
+          "ServiceGroupLevelSpecPath": "RingConfigs\\PME\\Prime\\nsp-prime-ring2-pme.jsonc"
+        },
+        {
+          "ring": "FastRing1PME",
+          "ServiceGroupLevelSpecPath": "RingConfigs\\PME\\Fast\\nsp-fast-ring1-pme.jsonc"
+        },
+        {
+          "ring": "FastRing2PME",
+          "ServiceGroupLevelSpecPath": "RingConfigs\\PME\\Fast\\nsp-fast-ring2-pme.jsonc"
+        },
+        {
+          "ring": "IMRing1PME",
+          "ServiceGroupLevelSpecPath": "RingConfigs\\PME\\IM\\nsp-im-ring1-pme.jsonc"
+        },
+        {
+          "ring": "IMRing2PME",
+          "ServiceGroupLevelSpecPath": "RingConfigs\\PME\\IM\\nsp-im-ring2-pme.jsonc"
+        },
+        {
+          "ring": "RSRing1PME",
+          "ServiceGroupLevelSpecPath": "RingConfigs\\PME\\RS\\nsp-rs-ring1-pme.jsonc"
+        },
+        {
+          "ring": "RSRing2PME",
+          "ServiceGroupLevelSpecPath": "RingConfigs\\PME\\RS\\nsp-rs-ring2-pme.jsonc"
+        },
+        {
+          "ring": "SCaaSRing1PME",
+          "ServiceGroupLevelSpecPath": "RingConfigs\\PME\\SCaaS\\nsp-scaas-ring1-pme.jsonc"
+        },
+        {
+          "ring": "SCaaSRing2PME",
+          "ServiceGroupLevelSpecPath": "RingConfigs\\PME\\SCaaS\\nsp-scaas-ring2-pme.jsonc"
+        }
+      ]
+    }
+  },
+  // https://ev2docs.azure.net/features/rollout-orchestration/overview.html?q=orchestration
+  "orchestratedSteps": [
+    {
+      "name":"nsp",
+      "targetType": "ServiceResourceDefinition",
+      "targetName": "nspResourceDefinition",
+      "actions": ["deploy"]
+    }
+  ]
+}

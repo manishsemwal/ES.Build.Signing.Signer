@@ -1,0 +1,68 @@
+{
+    "settings": {
+        "subscription": {
+            "name": "Core-ES-Signing-Dev",
+            "id": "3f01c831-e426-4e17-99dd-de39d98c4ead"
+        },
+        "accessMode": "Learning"
+    },
+    "Geographies": [
+        {
+            "Name": "United States",
+            "Regions": [
+                {
+                    "Name": "westus",
+                    "Settings": {
+                        "resources": [
+                            {
+                                // https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/TouchdownBuildVaults/providers/Microsoft.KeyVault/vaults/tb-ic-kv1/properties
+                                "id": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/TouchdownBuildVaults/providers/Microsoft.KeyVault/vaults/tb-ic-kv1"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "Name": "eastus",
+                    "Settings": {
+                        "resources": [
+                            {
+                                // https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/TouchdownBuildVaults/providers/Microsoft.KeyVault/vaults/tb-ic-kv2/properties
+                                "id": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/TouchdownBuildVaults/providers/Microsoft.KeyVault/vaults/tb-ic-kv2"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "Name": "westus3",
+                    "Settings": {
+                        "resources": [
+                            {
+                                // https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-IC-B/providers/Microsoft.KeyVault/vaults/es-ic-kv1b/properties
+                                "id": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-IC-B/providers/Microsoft.KeyVault/vaults/es-ic-kv1b"
+                            },
+                            {
+                                // https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/keyvault-ic-westus3/providers/Microsoft.KeyVault/vaults/es-ic-kv1/properties
+                                "id": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/keyvault-ic-westus3/providers/Microsoft.KeyVault/vaults/es-ic-kv1"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "Name": "centralus",
+                    "Settings": {
+                        "resources": [
+                            {
+                                // https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-IC-B/providers/Microsoft.KeyVault/vaults/es-ic-kv2b/properties
+                                "id": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-IC-B/providers/Microsoft.KeyVault/vaults/es-ic-kv2b"
+                            },
+                            {
+                                // https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/keyvault-ic-centralus/providers/Microsoft.KeyVault/vaults/es-ic-kv2/properties
+                                "id": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/keyvault-ic-centralus/providers/Microsoft.KeyVault/vaults/es-ic-kv2"
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    ]
+}

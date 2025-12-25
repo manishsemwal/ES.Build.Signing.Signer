@@ -1,0 +1,109 @@
+<ArrayOfScenarioFilter xmlns="http://schemas.datacontract.org/2004/07/Microsoft.Build.Signing" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+  <!-- FBL_XBOX release branches do a limited set of PRS signings to reduce PRS load while still signing XDKs -->
+  <ScenarioFilter>
+    <Keys xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>fbl_xbox_fun</a:string>
+      <a:string>fbl_xbox_rel_*</a:string>
+      <a:string>th2_xbox_fun</a:string>
+      <a:string>th2_xbox_rel_*</a:string>
+      <a:string>rs1_xbox_fun</a:string>
+      <a:string>rs1_xbox_rel_*</a:string>
+      <a:string>rs_xbox_dev_flight</a:string>
+      <a:string>rs_xbox_dev_flight_*</a:string>
+      <a:string>rs_xbox_trim</a:string>
+      <a:string>rs2_release_xbox_1*</a:string>
+      <a:string>rs_es_sign</a:string>
+      <a:string>rs_es_sign_*</a:string>
+    </Keys>
+    <Scenarios>
+      <!-- MicrosoftCorporation -->
+      <Scenario>
+        <Algorithm>Sha1</Algorithm>
+        <EkuType>Cs</EkuType>
+        <Hash>File</Hash>
+      </Scenario>
+      <!-- MicrosoftCorporationDualSigned -->
+      <Scenario>
+        <Algorithm>Sha1And2</Algorithm>
+        <ArchitectureCertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+          <a:KeyValueOfstringArrayOfstringty7Ep6D1>
+            <a:Key>x86</a:Key>
+            <a:Value>
+              <a:string>dummy</a:string>
+            </a:Value> 
+          </a:KeyValueOfstringArrayOfstringty7Ep6D1>
+          <a:KeyValueOfstringArrayOfstringty7Ep6D1>
+            <a:Key>amd64</a:Key>
+            <a:Value>
+              <a:string>dummy</a:string>
+            </a:Value>
+          </a:KeyValueOfstringArrayOfstringty7Ep6D1>
+        </ArchitectureCertificateInfos>
+        <EkuType>Cs</EkuType>
+        <Hash>File</Hash>
+      </Scenario>
+      <!-- MicrosoftCorporation -->
+      <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <ArchitectureCertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+          <a:KeyValueOfstringArrayOfstringty7Ep6D1>
+            <a:Key>x86</a:Key>
+            <a:Value>
+              <a:string>dummy</a:string>
+            </a:Value>
+          </a:KeyValueOfstringArrayOfstringty7Ep6D1>
+          <a:KeyValueOfstringArrayOfstringty7Ep6D1>
+            <a:Key>amd64</a:Key>
+            <a:Value>
+              <a:string>dummy</a:string>
+            </a:Value>
+          </a:KeyValueOfstringArrayOfstringty7Ep6D1>
+        </ArchitectureCertificateInfos>
+        <EkuType>Cs</EkuType>
+        <Hash>File</Hash>
+      </Scenario>
+      <!-- WindowsSystemComponent -->
+      <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <EkuType>wscv</EkuType>
+        <Hash>File</Hash>
+      </Scenario>
+      <!-- WindowsSystemComponentPagehash -->
+      <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <EkuType>wscv</EkuType>
+        <Hash>Page</Hash>
+      </Scenario>
+      <!-- AppStoreSha2 -->
+      <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <EkuType>AppStore</EkuType>
+        <Hash>Block</Hash>
+      </Scenario>
+      <!-- UapFirstPartySha2 -->
+      <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <EkuType>uap_first_party</EkuType>
+        <Hash>Block</Hash>
+      </Scenario>
+      <!-- MicrosoftCorporationBlockHash -->
+      <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <EkuType>Cs</EkuType>
+        <Hash>Block</Hash>
+      </Scenario>
+      <!-- WscvMSCorpSystemAppPageHash-->
+      <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <EkuType>wscv_mscorpsystemapp</EkuType>
+        <Hash>Page</Hash>
+      </Scenario>
+      <!-- WscvMSCorpSystemAppFileHash-->
+      <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <EkuType>wscv_mscorpsystemapp</EkuType>
+        <Hash>File</Hash>
+      </Scenario>
+    </Scenarios>
+  </ScenarioFilter>
+</ArrayOfScenarioFilter>

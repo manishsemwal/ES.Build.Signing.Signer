@@ -1,0 +1,98 @@
+<ArrayOfScenarioFilter>
+  <ScenarioFilter>
+    <Branch>fbl_xbox_fun</Branch>
+    <Branch>fbl_xbox_rel_*</Branch>
+    <Branch>th2_xbox_fun</Branch>
+    <Branch>th2_xbox_rel_*</Branch>
+    <Branch>rs1_xbox_fun</Branch>
+    <Branch>rs1_xbox_rel_*</Branch>
+    <Branch>rs_xbox_dev_flight</Branch>
+    <Branch>rs_xbox_dev_flight_*</Branch>
+    <Branch>rs_xbox_trim</Branch>
+    <Branch>rs2_release_xbox_1*</Branch>
+    <Branch>rs_es_sign</Branch>
+    <Branch>rs_es_sign_*</Branch>
+    <Scenario>
+      <Algorithm>Sha1</Algorithm>
+      <EkuType>Cs</EkuType>
+      <Hash>File</Hash>
+      <SigningTool>Signtool</SigningTool>
+      <SignPolicies />
+    </Scenario>
+    <Scenario>
+      <Algorithm>Sha1And2</Algorithm>
+      <ArchitectureCertificateInfo ArchitectureType="x86">
+        <CertificateInfo>dummy</CertificateInfo>
+      </ArchitectureCertificateInfo>
+      <ArchitectureCertificateInfo ArchitectureType="amd64">
+        <CertificateInfo>dummy</CertificateInfo>
+      </ArchitectureCertificateInfo>
+      <EkuType>Cs</EkuType>
+      <Hash>File</Hash>
+      <SigningTool>Signtool</SigningTool>
+      <SignPolicies />
+    </Scenario>
+    <Scenario>
+      <Algorithm>Sha2</Algorithm>
+      <ArchitectureCertificateInfo ArchitectureType="x86">
+        <CertificateInfo>dummy</CertificateInfo>
+      </ArchitectureCertificateInfo>
+      <ArchitectureCertificateInfo ArchitectureType="amd64">
+        <CertificateInfo>dummy</CertificateInfo>
+      </ArchitectureCertificateInfo>
+      <EkuType>Cs</EkuType>
+      <Hash>File</Hash>
+      <SigningTool>Signtool</SigningTool>
+      <SignPolicies />
+    </Scenario>
+    <Scenario>
+      <Algorithm>Sha2</Algorithm>
+      <EkuType>wscv</EkuType>
+      <Hash>File</Hash>
+      <SigningTool>Signtool</SigningTool>
+      <SignPolicies />
+    </Scenario>
+    <Scenario>
+      <Algorithm>Sha2</Algorithm>
+      <EkuType>wscv</EkuType>
+      <Hash>Page</Hash>
+      <SigningTool>Signtool</SigningTool>
+      <SignPolicies />
+    </Scenario>
+    <Scenario>
+      <Algorithm>Sha2</Algorithm>
+      <EkuType>AppStore</EkuType>
+      <Hash>Block</Hash>
+      <SigningTool>Signtool</SigningTool>
+      <SignPolicies />
+    </Scenario>
+    <Scenario>
+      <Algorithm>Sha2</Algorithm>
+      <EkuType>uap_first_party</EkuType>
+      <Hash>Block</Hash>
+      <SigningTool>Signtool</SigningTool>
+      <SignPolicies />
+    </Scenario>
+    <Scenario>
+      <Algorithm>Sha2</Algorithm>
+      <EkuType>Cs</EkuType>
+      <Hash>Block</Hash>
+      <SigningTool>Signtool</SigningTool>
+      <SignPolicies />
+    </Scenario>
+    <Scenario>
+      <Algorithm>Sha2</Algorithm>
+      <EkuType>wscv_mscorpsystemapp</EkuType>
+      <Hash>Page</Hash>
+      <SigningTool>Signtool</SigningTool>
+      <SignPolicies />
+    </Scenario>
+    <Scenario>
+      <Algorithm>Sha2</Algorithm>
+      <EkuType>wscv_mscorpsystemapp</EkuType>
+      <Hash>File</Hash>
+      <SigningTool>Signtool</SigningTool>
+      <SignPolicies />
+    </Scenario>
+  </ScenarioFilter>
+</ArrayOfScenarioFilter>

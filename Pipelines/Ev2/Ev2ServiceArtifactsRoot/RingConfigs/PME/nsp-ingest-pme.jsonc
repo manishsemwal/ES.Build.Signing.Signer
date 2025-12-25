@@ -1,0 +1,105 @@
+{
+    "settings": {
+        "subscription": {
+            "name": "Core-ES-Build-Signing-PME",
+            "id": "bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c"
+        },
+        "accessMode": "Learning"
+    },
+    "Geographies": [
+        {
+            "Name": "United States",
+            "Regions": [
+                {
+                    "Name": "centralus",
+                    "Settings": {
+                        "resources": [
+                            {
+                                // https://portal.azure.com/#@mspmecloud.onmicrosoft.com/resource/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-fast-test-ingest/properties
+                                "id": "/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-fast-test-ingest"
+                            },
+                            {
+                                // https://portal.azure.com/#@mspmecloud.onmicrosoft.com/resource/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults/providers/Microsoft.KeyVault/vaults/pmees-prime-test-ingest/properties
+                                "id": "/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults/providers/Microsoft.KeyVault/vaults/pmees-prime-test-ingest"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "Name": "westus",
+                    "Settings": {
+                        "resources": [
+                            {
+                                // https://portal.azure.com/#@mspmecloud.onmicrosoft.com/resource/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults/providers/Microsoft.KeyVault/vaults/pmees-test-stage/properties
+                                "id": "/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults/providers/Microsoft.KeyVault/vaults/pmees-test-stage"
+                            },
+                            {
+                                // https://portal.azure.com/#@mspmecloud.onmicrosoft.com/resource/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults/providers/Microsoft.KeyVault/vaults/pmees-test-ingest-sha384/properties
+                                "id": "/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults/providers/Microsoft.KeyVault/vaults/pmees-test-ingest-sha384"
+                            },
+                            {
+                                // https://portal.azure.com/#@mspmecloud.onmicrosoft.com/resource/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults/providers/Microsoft.KeyVault/vaults/pmees-test-ingest/properties
+                                "id": "/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults/providers/Microsoft.KeyVault/vaults/pmees-test-ingest"
+                            },
+                            {
+                                // https://portal.azure.com/#@mspmecloud.onmicrosoft.com/resource/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-im-test-ingest/properties
+                                "id": "/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-im-test-ingest"
+                            },
+                            {
+                                // https://portal.azure.com/#@mspmecloud.onmicrosoft.com/resource/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults/providers/Microsoft.KeyVault/vaults/pmees-flight-ingest/properties
+                                "id": "/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults/providers/Microsoft.KeyVault/vaults/pmees-flight-ingest"
+                            },
+                            {
+                                // https://portal.azure.com/#@mspmecloud.onmicrosoft.com/resource/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-im-flight-ingest/properties
+                                "id": "/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-im-flight-ingest"
+                            },
+                            {
+                                // https://portal.azure.com/#@mspmecloud.onmicrosoft.com/resource/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults/providers/Microsoft.KeyVault/vaults/pmees-prod-ingest/properties
+                                "id": "/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults/providers/Microsoft.KeyVault/vaults/pmees-prod-ingest"
+                            },
+                            {
+                                // https://portal.azure.com/#@mspmecloud.onmicrosoft.com/resource/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-im-prod-ingest/properties
+                                "id": "/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-im-prod-ingest"
+                            },
+                            {
+                                // https://portal.azure.com/#@mspmecloud.onmicrosoft.com/resource/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults/providers/Microsoft.KeyVault/vaults/pkita-ops/properties
+                                "id": "/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults/providers/Microsoft.KeyVault/vaults/pkita-ops"
+                            },
+                            {
+                                // https://portal.azure.com/#@mspmecloud.onmicrosoft.com/resource/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults/providers/Microsoft.KeyVault/vaults/pmees-test-mldsa44/properties
+                                "id": "/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults/providers/Microsoft.KeyVault/vaults/pmees-test-mldsa44"
+                            },
+                            {
+                                // https://portal.azure.com/#@mspmecloud.onmicrosoft.com/resource/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults/providers/Microsoft.KeyVault/vaults/pmees-test-mldsa65/properties
+                                "id": "/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults/providers/Microsoft.KeyVault/vaults/pmees-test-mldsa65"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "Name": "westus2",
+                    "Settings": {
+                        "resources": [
+                            {
+                                // https://portal.azure.com/#@mspmecloud.onmicrosoft.com/resource/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/internal-tools-westUS2/providers/Microsoft.KeyVault/vaults/internal-tools-cert-kv/properties
+                                "id": "/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/internal-tools-westUS2/providers/Microsoft.KeyVault/vaults/internal-tools-cert-kv"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "Name": "westus3",
+                    "Settings": {
+                        "resources": [
+                            {
+                                // TODO: Need to delete existing adhoc nsp for this one
+                                // https://portal.azure.com/#@mspmecloud.onmicrosoft.com/resource/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-AdoCI/providers/Microsoft.KeyVault/vaults/pmees-adoci-kv1/properties
+                                "id": "/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-AdoCI/providers/Microsoft.KeyVault/vaults/pmees-adoci-kv1"
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    ]
+}

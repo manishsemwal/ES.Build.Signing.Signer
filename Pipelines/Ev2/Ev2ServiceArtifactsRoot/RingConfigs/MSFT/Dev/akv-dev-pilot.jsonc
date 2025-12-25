@@ -1,0 +1,22 @@
+{
+    "settings": 
+    {
+        "subscription": {
+            "name": "Core-ES-Signing-Dev",
+            "id": "3f01c831-e426-4e17-99dd-de39d98c4ead"
+        },
+        // akv names are limited to 24 characters, so need to set these values accordingly.
+        // name = <envType>-<purpose>-<location>, envType = <dev|fast|bxl|media|rslab|imlab>, purpose = <test|td|flight|prod>, location = <regionAbbrv>
+        "envType": "dev",
+        "keyVaults": [
+            {
+                "purpose": "test" // <test|td|flight|prod>
+                // TODO: Roles and permissions
+            },
+            {
+                "purpose": "td" // <test|td|flight|prod>
+                // TODO: Roles and permissions
+            }
+        ]
+    }
+}

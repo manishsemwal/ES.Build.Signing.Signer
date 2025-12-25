@@ -1,0 +1,29 @@
+<CertificateInfo>
+  <AlgorithmType>Sha2</AlgorithmType>
+  <Architecture>any</Architecture>
+  <Description>Microsoft Corp (SHA2)</Description>
+  <EkuType>Mariner</EkuType>
+  <Ekus>
+    <EnhancedKeyUsage>
+      <Type>Cs</Type>
+    </EnhancedKeyUsage>
+    <EnhancedKeyUsage>
+      <Type>Mp</Type>
+    </EnhancedKeyUsage>
+    <EnhancedKeyUsage>
+      <Type>Mariner</Type>
+    </EnhancedKeyUsage>
+  </Ekus>
+  <HashAlgorithm>Sha384</HashAlgorithm>
+  <KeyLength>4096</KeyLength>
+  <RootSubjectName>Microsoft Testing Root Certificate Authority 2010</RootSubjectName>
+  <IssuerSubjectName>Microsoft Testing PCA 2010</IssuerSubjectName>
+  <Subject>
+    <CommonName>Mariner GRUB RSA Signing</CommonName>
+    <CountryOrRegion>US</CountryOrRegion>
+    <Location>Redmond</Location>
+    <Origin>Microsoft Corporation</Origin>
+    <State>WA</State>
+  </Subject>
+  <TemplateName>MSITTestCodeSigningSha2-MP-Mariner-CS</TemplateName>
+</CertificateInfo>

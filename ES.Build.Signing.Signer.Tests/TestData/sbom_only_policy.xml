@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes'?>
+<SigningPolicy>
+    <!--
+    Each SigningScenario section relates to a single type of cert (AKA: PRSID).
+    When the PRSID is needed it is looked up via Eku, Alg, and HashType. The
+    PRSID returned is then returned based on if the build is a Production or
+    Preproduction build and the combination of the aforementioned elements.
+
+    Any PRS ID's referenced in this file are denied if they are explicitly called
+    to prevent overriding the current shipping policy (Production vs Preproduction vs Flight).
+    The policy as well as reference to this file can be found in
+    %RazzleToolPath%\builddata\policy\current.xml
+
+    Product root is Microsoft Root Certificate Authority 2010
+    Standard root is Microsoft Root Certificate Authority 2011
+    -->
+    <SigningScenario Eku="SBOM" Alg="sha2" HashType="File" Root="product" Arch="any">
+        <PRSID>
+            <Production>742424242</Production>
+            <Preproduction>742424242</Preproduction>
+            <Flight>742424242</Flight>
+            <Test>901000000002</Test>
+        </PRSID>
+    </SigningScenario>
+</SigningPolicy>

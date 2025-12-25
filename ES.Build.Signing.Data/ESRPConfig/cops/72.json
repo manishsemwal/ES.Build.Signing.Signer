@@ -1,0 +1,12 @@
+[
+  {
+    "KeyCode": "CP-233863-SN",
+    "OperationCode": "StrongNameSign",
+    "Parameters": {
+    }
+  },
+  {
+    "KeyCode": "CP-233863-SN",
+    "OperationCode": "StrongNameVerify",
+  }
+]

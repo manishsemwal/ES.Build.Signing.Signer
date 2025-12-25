@@ -1,0 +1,27 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="Microsoft.Build.Signing.Client.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="DefaultKey" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">insecure</Value>
+    </Setting>
+    <Setting Name="SigningSelfhelpWiki" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">https://osgwiki.com/wiki/Signing_Error_Troubleshooting</Value>
+    </Setting>
+    <Setting Name="CertificateInfoFolderPath" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">%RazzleToolPath%\builddata\certificates</Value>
+    </Setting>
+    <Setting Name="CertificateADGroups" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">REDMOND\NT_SIGN,NTDEV\NT_SIGN,WINGROUP\NT_SIGN,SEGROUP\NT_SIGN,SSC\NT_SIGN</Value>
+    </Setting>
+    <Setting Name="CertExpirationWarning" Type="System.Double" Scope="Application">
+      <Value Profile="(Default)">90</Value>
+    </Setting>
+    <Setting Name="CertExpirationError" Type="System.Double" Scope="Application">
+      <Value Profile="(Default)">45</Value>
+    </Setting>
+    <Setting Name="TestCertificatesFolderPath" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">%RazzleToolPath%\\builddata\\testcerts</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

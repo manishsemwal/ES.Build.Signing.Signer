@@ -1,0 +1,9 @@
+[
+  {
+    "KeyCode": "CP-242244-Aptool",
+    "OperationCode": "APToolSLSSign",
+    "Parameters": {},
+    "ToolName": "sign",
+    "ToolVersion": "1.0"
+  }
+]

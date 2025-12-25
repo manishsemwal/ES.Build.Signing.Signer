@@ -1,0 +1,17 @@
+{
+    "Version": "1.0.0", //Required, default to latest version
+    "AuthenticationType": "AAD_CERT",
+    // App: WindowsBuildLabEsrpFlightBcdr
+    "ClientId": "4C7EA31F-A8CC-46E0-A268-D3E6419EB041",
+    "AuthCert": {
+        "SubjectName": "4C7EA31F-A8CC-46E0-A268-D3E6419EB041.microsoft.com",
+        "StoreLocation": "CurrentUser",
+        "StoreName": "My",
+        "SendX5c": true
+    },
+    "RequestSigningCert": {
+        "SubjectName": "4C7EA31F-A8CC-46E0-A268-D3E6419EB041",
+        "StoreLocation": "CurrentUser",
+        "StoreName": "My"
+    }
+}

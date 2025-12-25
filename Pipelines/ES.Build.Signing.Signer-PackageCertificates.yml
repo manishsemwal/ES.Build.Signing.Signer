@@ -1,0 +1,72 @@
+jobs:
+- job: PackageCertificates
+  dependsOn: Build
+  displayName: Package certificates
+  cancelTimeoutInMinutes: 10
+
+  pool:
+    type: windows
+
+  variables:
+    versionVpk: $[ dependencies.Build.outputs['setOutput.VersionVpk'] ]
+    metadata: $[ dependencies.Build.outputs['setOutput.GIT_COMMIT'] ]
+    RevNum: $[counter(variables['BuildDate'], 1)]
+
+    # Flags to configure vpack task, only used in official pipeline runs
+    ob_createvpack_enabled: true
+    ob_createvpack_packagename: 'ES.Build.Signing.Signer.Certificates'
+    ob_createvpack_description: 'Package containing certificates for signing'
+    ob_createvpack_owneralias: 'ft_signing@microsoft.com'
+    ob_createvpack_provData: true
+    ob_createvpack_versionAs: 'string'
+    ob_createvpack_version: '$(versionVpk)'
+    ob_createvpack_metadata: '$(metadata)'
+    ob_outputDirectory: $(Build.ArtifactStagingDirectory)\PackageCertificates
+    signCertInstallerPublishDirectory: $(Build.ArtifactStagingDirectory)\Publish\SignCertInstaller
+
+  steps:
+  - task: PowerShell@2
+    displayName: 'DUMP Variables'
+    inputs:
+      targetType: 'inline'
+      script: 'gci env:* | sort -Property Name'
+
+  - task: AzureCLI@2
+    displayName: 'Import auth cert'
+    inputs:
+      azureSubscription: Core-ES-Signing-Dev-FederatedServiceConnection
+      scriptType: ps
+      scriptLocation: inlineScript
+      addSpnToEnvironment: true
+      inlineScript: |
+        Set-PSDebug -Trace 1
+        az keyvault secret show --vault-name es-dev-staging-auth --name SignCertInstaller-IntegrationTests-SSL | ConvertFrom-Json | Select-Object -Expand value > SignCertInstaller-IntegrationTests-SSL.pfx
+        Import-PfxCertificate -FilePath SignCertInstaller-IntegrationTests-SSL.pfx Cert:\CurrentUser\My
+
+  - task: DownloadPipelineArtifact@2
+    displayName: 'Download SCI Artifacts'
+    inputs:
+      source: current
+      artifact: 'drop_build_Build'
+      path: $(signCertInstallerPublishDirectory)
+      itemPattern: '**/SignCertInstaller/**/*'
+
+  - task: CmdLine@2
+    displayName: 'DIR signCertInstallerPublishDirectory'
+    inputs:
+      script: |
+        cd /d $(signCertInstallerPublishDirectory)
+        dir /b /a /s
+
+  - task: PowerShell@2
+    displayName: 'PackageCertificates.ps1'
+    inputs:
+      filePath: 'Pipelines\PackageCertificates.ps1'
+      arguments: '-SignCertInstallerDirectoryPath $(signCertInstallerPublishDirectory)\SignCertInstaller -OutputDirectory $(ob_outputDirectory)'
+
+  - task: CmdLine@2
+    displayName: 'DIR ob_outputDirectory'
+    inputs:
+      script: |
+        cd /d $(ob_outputDirectory)
+        dir /b /a /s

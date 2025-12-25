@@ -1,0 +1,119 @@
+﻿<ArrayOfScenario xmlns="http://schemas.datacontract.org/2004/07/ES.Build.Signing.Library" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+  <Scenario xmlns="http://schemas.datacontract.org/2004/07/ES.Build.Signing.Library" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+    <Algorithm>Sha2</Algorithm>
+    <ArchitectureCertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:KeyValueOfstringArrayOfstringty7Ep6D1>
+        <a:Key>arm</a:Key>
+        <a:Value>
+          <a:string>TestCertificateInfoArm</a:string>
+        </a:Value>
+      </a:KeyValueOfstringArrayOfstringty7Ep6D1>
+    </ArchitectureCertificateInfos>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>TestCertificateInfo</a:string>
+      <a:string>TestCertificateInfo2</a:string>
+    </CertificateInfos>
+    <EkuType>cs</EkuType>
+    <Hash>File</Hash>
+    <Name>TestScenario</Name>
+  </Scenario>
+  <Scenario xmlns="http://schemas.datacontract.org/2004/07/ES.Build.Signing.Library" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+    <Algorithm>Sha2</Algorithm>
+    <ArchitectureCertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:KeyValueOfstringArrayOfstringty7Ep6D1>
+        <a:Key>arm</a:Key>
+        <a:Value>
+          <a:string>TestCertificateInfoArm</a:string>
+        </a:Value>
+      </a:KeyValueOfstringArrayOfstringty7Ep6D1>
+    </ArchitectureCertificateInfos>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>TestCertificateInfo</a:string>
+      <a:string>TestCertificateInfo2</a:string>
+    </CertificateInfos>
+    <EkuType>cs1</EkuType>
+    <Hash>File</Hash>
+    <!--Missing Name-->
+  </Scenario>
+  <Scenario xmlns="http://schemas.datacontract.org/2004/07/ES.Build.Signing.Library" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+    <ArchitectureCertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:KeyValueOfstringArrayOfstringty7Ep6D1>
+        <a:Key>arm</a:Key>
+        <a:Value>
+          <a:string>TestCertificateInfoArm</a:string>
+        </a:Value>
+      </a:KeyValueOfstringArrayOfstringty7Ep6D1>
+    </ArchitectureCertificateInfos>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>TestCertificateInfo</a:string>
+      <a:string>TestCertificateInfo2</a:string>
+    </CertificateInfos>
+    <EkuType>cs</EkuType>
+    <Hash>File</Hash>
+    <Name>MissingAlgorithm</Name>
+  </Scenario>
+  <Scenario xmlns="http://schemas.datacontract.org/2004/07/ES.Build.Signing.Library" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+    <Algorithm>Sha2</Algorithm>
+    <ArchitectureCertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:KeyValueOfstringArrayOfstringty7Ep6D1>
+        <a:Key>arm</a:Key>
+        <a:Value>
+          <a:string>TestCertificateInfoArm</a:string>
+        </a:Value>
+      </a:KeyValueOfstringArrayOfstringty7Ep6D1>
+    </ArchitectureCertificateInfos>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>TestCertificateInfo</a:string>
+      <a:string>TestCertificateInfo2</a:string>
+    </CertificateInfos>
+    <Hash>File</Hash>
+    <Name>MissingEku</Name>
+  </Scenario>
+  <Scenario xmlns="http://schemas.datacontract.org/2004/07/ES.Build.Signing.Library" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+    <Algorithm>Sha2</Algorithm>
+    <ArchitectureCertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:KeyValueOfstringArrayOfstringty7Ep6D1>
+        <a:Key>arm</a:Key>
+        <a:Value>
+          <a:string>TestCertificateInfoArm</a:string>
+        </a:Value>
+      </a:KeyValueOfstringArrayOfstringty7Ep6D1>
+    </ArchitectureCertificateInfos>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>TestCertificateInfo</a:string>
+      <a:string>TestCertificateInfo2</a:string>
+    </CertificateInfos>
+    <EkuType>cs</EkuType>
+    <Name>MissingHash</Name>
+  </Scenario>
+  <Scenario xmlns="http://schemas.datacontract.org/2004/07/ES.Build.Signing.Library" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+    <Algorithm>Sha2</Algorithm>
+    <EkuType>cs2</EkuType>
+    <Hash>File</Hash>
+    <Name>MissingAllCertificateInfo</Name>
+  </Scenario>
+  <Scenario xmlns="http://schemas.datacontract.org/2004/07/ES.Build.Signing.Library" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+    <Algorithm>Sha2</Algorithm>
+    <ArchitectureCertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:KeyValueOfstringArrayOfstringty7Ep6D1>
+        <a:Key>arm</a:Key>
+        <a:Value>
+          <a:string>TestCertificateInfoArm</a:string>
+        </a:Value>
+      </a:KeyValueOfstringArrayOfstringty7Ep6D1>
+    </ArchitectureCertificateInfos>
+    <EkuType>cs3</EkuType>
+    <Hash>File</Hash>
+    <Name>MissingDefaultCertInfo</Name>
+  </Scenario>
+  <Scenario xmlns="http://schemas.datacontract.org/2004/07/ES.Build.Signing.Library" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>TestCertificateInfo</a:string>
+      <a:string>TestCertificateInfo2</a:string>
+    </CertificateInfos>
+    <EkuType>cs4</EkuType>
+    <Hash>File</Hash>
+    <Name>MissingArchitectureCertInfo</Name>
+  </Scenario>
+</ArrayOfScenario>

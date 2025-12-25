@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>netstandard2.0</TargetFramework>
+        <LangVersion>latest</LangVersion>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <EnableDynamicLoading>true</EnableDynamicLoading>
+        <GenerateDocumentationFile>True</GenerateDocumentationFile>
+        <Description>Utility library for handling certificate configurations.</Description>
+        <Platforms>x64;AnyCPU</Platforms>
+        <SignAssembly>True</SignAssembly>
+        <DelaySign>True</DelaySign>
+        <AssemblyOriginatorKeyFile>..\StrongNameKeys\35MSSharedLib1024.snk</AssemblyOriginatorKeyFile>
+        <PackageId>ES.Build.Certificates.Configuration</PackageId>
+        <Title>ES.Build.Certificates.Configuration</Title>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Azure.Core" />
+        <PackageReference Include="Microsoft.EsrpClient.Contract" />
+        <PackageReference Include="Microsoft.ESRP.Gateway.Client.Azure" />
+        <PackageReference Include="Microsoft.ESRP.Gateway.Client" />
+    </ItemGroup>
+
+</Project>

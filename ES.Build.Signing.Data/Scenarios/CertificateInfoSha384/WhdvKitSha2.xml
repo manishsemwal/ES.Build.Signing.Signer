@@ -1,0 +1,26 @@
+<CertificateInfo>
+  <AlgorithmType>Sha2</AlgorithmType>
+  <Architecture>any</Architecture>
+  <Description>Microsoft Windows Kits Publisher (SHA2 WHDV)</Description>
+  <EkuType>Whdv</EkuType>
+  <Ekus>
+    <EnhancedKeyUsage>
+      <Type>Cs</Type>
+    </EnhancedKeyUsage>
+    <EnhancedKeyUsage>
+      <Type>Whdv</Type>
+    </EnhancedKeyUsage>
+  </Ekus>
+  <HashAlgorithm>Sha384</HashAlgorithm>
+  <KeyLength>4096</KeyLength>
+  <RootSubjectName>Microsoft Testing Root Certificate Authority 2010</RootSubjectName>
+  <IssuerSubjectName>Microsoft Testing PCA 2024</IssuerSubjectName>
+  <Subject>
+    <CommonName>Microsoft Windows Kits Publisher Test Certificate (WHDV)</CommonName>
+    <CountryOrRegion>US</CountryOrRegion>
+    <Location>Redmond</Location>
+    <Origin>Microsoft Corporation</Origin>
+    <State>Washington</State>
+  </Subject>
+  <TemplateName>MSITTestCodeSigningSha2WHDV-CS</TemplateName>
+</CertificateInfo>

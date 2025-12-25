@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+	  <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+	<PropertyGroup Condition="'$(Configuration)' == 'Release'">
+		<PublishSingleFile>false</PublishSingleFile>
+		<PublishTrimmed>false</PublishTrimmed>
+		<SelfContained>true</SelfContained>
+	</PropertyGroup>
+	<ItemGroup>
+		<PackageReference Include="Microsoft.Internal.Windows.Tools.Utilities.Certificates" />
+		<PackageReference Include="Microsoft.Internal.Windows.Tools.Build.Utilities" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\..\..\ES.Build.Signing.Library\ES.Build.Signing.Library.csproj" />
+		<ProjectReference Include="..\..\..\ES.Build.Signing.Utilities\ES.Build.Signing.Utilities.csproj" />
+		<ProjectReference Include="..\SignCertInstaller.Library.Types\SignCertInstaller.Library.Types.csproj" />
+		<ProjectReference Include="..\SignCertInstaller.Library.Shared\SignCertInstaller.Library.Shared.csproj" />
+	</ItemGroup>
+
+</Project>

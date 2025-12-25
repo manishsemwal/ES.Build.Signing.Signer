@@ -1,0 +1,35 @@
+<CertificateInfo>
+  <AlgorithmType>Sha2</AlgorithmType>
+  <Architecture>any</Architecture>
+  <Description>Windows Phone (SHA2 Root w/PH) (TCB PPL)Windows Phone (SHA2 Root w/PH) (TCB PPL)</Description>
+  <EkuType>tcb_ppl_cs_wp</EkuType>
+  <Ekus>
+    <EnhancedKeyUsage>
+      <Type>Tcbpp</Type>
+    </EnhancedKeyUsage>
+    <EnhancedKeyUsage>
+      <Type>Ppl</Type>
+    </EnhancedKeyUsage>
+    <EnhancedKeyUsage>
+      <Type>Cs</Type>
+    </EnhancedKeyUsage>
+    <EnhancedKeyUsage>
+      <Type>Wscv</Type>
+    </EnhancedKeyUsage>
+    <EnhancedKeyUsage>
+      <Type>WscvWp</Type>
+    </EnhancedKeyUsage>
+  </Ekus>
+  <HashAlgorithm>Sha384</HashAlgorithm>
+  <KeyLength>4096</KeyLength>
+  <RootSubjectName>Microsoft Testing Root Certificate Authority 2010</RootSubjectName>
+  <IssuerSubjectName>Microsoft Testing PCA 2024</IssuerSubjectName>
+  <Subject>
+    <CommonName>Microsoft Windows Publisher</CommonName>
+    <CountryOrRegion>US</CountryOrRegion>
+    <Location>Redmond</Location>
+    <Origin>Microsoft Corporation</Origin>
+    <State>Washington</State>
+  </Subject>
+  <TemplateName>MSITTestCodeSigningSha2WP-TCB-PPL-CS</TemplateName>
+</CertificateInfo>

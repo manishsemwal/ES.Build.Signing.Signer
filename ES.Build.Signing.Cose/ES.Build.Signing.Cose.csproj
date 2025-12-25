@@ -1,0 +1,29 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>netstandard2.0</TargetFramework>
+        <LangVersion>latest</LangVersion>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <EnableDynamicLoading>true</EnableDynamicLoading>
+        <GenerateDocumentationFile>True</GenerateDocumentationFile>
+        <Description>Utility library for local and ESRP COSE signing.</Description>
+        <Platforms>x64;AnyCPU</Platforms>
+        <SignAssembly>True</SignAssembly>
+        <DelaySign>True</DelaySign>
+        <AssemblyOriginatorKeyFile>..\StrongNameKeys\35MSSharedLib1024.snk</AssemblyOriginatorKeyFile>
+        <PackageId>ES.Build.Signing.Cose</PackageId>
+        <Title>ES.Build.Signing.Cose</Title>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <None Include="..\.editorconfig" Link=".editorconfig" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <PackageReference Include="CoseIndirectSignature" />
+        <PackageReference Include="Microsoft.CoseSign1.Esrp" />
+        <PackageReference Include="Microsoft.ESRP.Gateway.Client.Azure" />
+        <PackageReference Include="Microsoft.R9.Extensions.Logging.Exporters.Console" />
+    </ItemGroup>
+</Project>

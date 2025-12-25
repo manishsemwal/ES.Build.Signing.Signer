@@ -1,0 +1,813 @@
+{
+    "Version": "2.0.1",
+    "Owner": "ft_signing_hot",
+    "AreaPath": "OS\\Core\\ES\\BLD-Build\\IDEAS\\Signing",
+    "IncidentTeam": "Windows Build Signing",
+    "FileToCertStore": [
+        {
+            "Name": "IC",
+            "SetCertificateType": "Test",
+            "StoreName": "My",
+            "StoreLocation": "CurrentUser",
+            "LastUpdateUri": "https://public-lastupdate.azurewebsites.net/certificatelastupdate/esic.txt",
+            "AzureKeyVaultToCertStoreFallback": {
+                "Name": "IC",
+                "SetCertificateType": "Test",
+                "StoreName": "My",
+                "StoreLocation": "CurrentUser",
+                "LastUpdateUri": "https://public-lastupdate.azurewebsites.net/certificatelastupdate/esic.txt",
+                "KeyVaultURLs": [
+                    "https://es-ic-kv1.vault.azure.net/",
+                    "https://es-ic-kv2.vault.azure.net/"
+                ]
+            },
+            "InstallDynamicCertChains": true,
+            "Secrets": [
+                {
+                    "FileName": "3rdParty.pfx",
+                    "Installable": "true",
+                    "Name": "3rdParty",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\3rdParty.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "AmpplArmSha2.pfx",
+                    "Installable": "true",
+                    "Name": "AmpplArmSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\AmpplArmSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "AmpplSha2.pfx",
+                    "Installable": "true",
+                    "Name": "AmpplSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\AmpplSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "AppStoreSha2.pfx",
+                    "Installable": "true",
+                    "Name": "AppStoreSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\AppStoreSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "AppStoreSkypeSha2.pfx",
+                    "Installable": "true",
+                    "Name": "AppStoreSkypeSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\AppStoreSkypeSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "ClrNgenSha2.pfx",
+                    "Installable": "true",
+                    "Name": "ClrNgenSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\ClrNgenSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "CsArmSha2.pfx",
+                    "Installable": "true",
+                    "Name": "CsArmSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\CsArmSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "CsSha2.pfx",
+                    "Installable": "true",
+                    "Name": "CsSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\CsSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "CsWp2Sha2.pfx",
+                    "Installable": "true",
+                    "Name": "CsWp2Sha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\CsWp2Sha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "DrtmEcc.pfx",
+                    "Installable": "true",
+                    "Name": "DrtmEcc",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\DrtmEcc.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "ElamSha2.pfx",
+                    "Installable": "true",
+                    "Name": "ElamSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\ElamSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "HalSha2.pfx",
+                    "Installable": "true",
+                    "Name": "HalSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\HalSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "HalWpSha2.pfx",
+                    "Installable": "true",
+                    "Name": "HalWpSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\HalWpSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "IumppArmSha2.pfx",
+                    "Installable": "true",
+                    "Name": "IumppArmSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\IumppArmSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "iumppsha2.pfx",
+                    "Installable": "true",
+                    "Name": "iumppsha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\iumppsha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "iumtcbppsha2.pfx",
+                    "Installable": "true",
+                    "Name": "iumtcbppsha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\iumtcbppsha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "KitSha2.pfx",
+                    "Installable": "true",
+                    "Name": "KitSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\KitSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "NugetSha2.pfx",
+                    "Installable": "true",
+                    "Name": "NugetSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\NugetSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "OpcVsixSha2.pfx",
+                    "Installable": "true",
+                    "Name": "OpcVsixSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\OpcVsixSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "PlatformManifest.pfx",
+                    "Installable": "true",
+                    "Name": "PlatformManifest",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\PlatformManifest.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "PPISha2.pfx",
+                    "Installable": "true",
+                    "Name": "PPISha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\PPISha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "PplWpSha2.pfx",
+                    "Installable": "true",
+                    "Name": "PplWpSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\PplWpSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "SBOMSha2.pfx",
+                    "Installable": "true",
+                    "Name": "SBOMSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\SBOMSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "SlsArmSha2.pfx",
+                    "Installable": "true",
+                    "Name": "SlsArmSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\SlsArmSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "SlsSha2.pfx",
+                    "Installable": "true",
+                    "Name": "SlsSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\SlsSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "TcbppArmSha2.pfx",
+                    "Installable": "true",
+                    "Name": "TcbppArmSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\TcbppArmSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "TcbppCsWpSha2.pfx",
+                    "Installable": "true",
+                    "Name": "TcbppCsWpSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\TcbppCsWpSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "TcbpplArmSha2.pfx",
+                    "Installable": "true",
+                    "Name": "TcbpplArmSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\TcbpplArmSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "TcbpplSha2.pfx",
+                    "Installable": "true",
+                    "Name": "TcbpplSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\TcbpplSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "TcbpplWpSha2.pfx",
+                    "Installable": "true",
+                    "Name": "TcbpplWpSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\TcbpplWpSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "TcbppSha2.pfx",
+                    "Installable": "true",
+                    "Name": "TcbppSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\TcbppSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "Test-Intermediate.cer",
+                    "Installable": "true",
+                    "Name": "Test-Intermediate",
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "Test-Root.cer",
+                    "Installable": "true",
+                    "Name": "Test-Root",
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "TrustedAppPrivilegedSha2.pfx",
+                    "Installable": "true",
+                    "Name": "TrustedAppPrivilegedSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\TrustedAppPrivilegedSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "TrustedAppSha2.pfx",
+                    "Installable": "true",
+                    "Name": "TrustedAppSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\TrustedAppSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "TrustedAppSKExtensionSha2.pfx",
+                    "Installable": "true",
+                    "Name": "TrustedAppSKExtensionSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\TrustedAppSKExtensionSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "TrustedAppUnsecuredSha2.pfx",
+                    "Installable": "true",
+                    "Name": "TrustedAppUnsecuredSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\TrustedAppUnsecuredSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "UapFirstPplSha2.pfx",
+                    "Installable": "true",
+                    "Name": "UapFirstPplSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\UapFirstPplSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "UapFirstSha2.pfx",
+                    "Installable": "true",
+                    "Name": "UapFirstSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\UapFirstSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "UapSecondPplSha2.pfx",
+                    "Installable": "true",
+                    "Name": "UapSecondPplSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\UapSecondPplSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "UapSecondSha2.pfx",
+                    "Installable": "true",
+                    "Name": "UapSecondSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\UapSecondSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "UapThirdPplSha2.pfx",
+                    "Installable": "true",
+                    "Name": "UapThirdPplSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\UapThirdPplSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "UapThirdSha2.pfx",
+                    "Installable": "true",
+                    "Name": "UapThirdSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\UapThirdSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "UefiBootApp2011Sha2.pfx",
+                    "Installable": "true",
+                    "Name": "UefiBootApp2011Sha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%temp%\\SignCertInstaller\\WindowsEsTestIngestion-Download\\UefiBootApp2011Sha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%temp%\\SignCertInstaller\\WindowsEsTestIngestion-Download",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "UefiBootApp2023Sha2.pfx",
+                    "Installable": "true",
+                    "Name": "UefiBootApp2023Sha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%temp%\\SignCertInstaller\\WindowsEsTestIngestion-Download\\UefiBootApp2023Sha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%temp%\\SignCertInstaller\\WindowsEsTestIngestion-Download",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "WhdvKitSha2.pfx",
+                    "Installable": "true",
+                    "Name": "WhdvKitSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\WhdvKitSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "WPOEM-Intermediate.cer",
+                    "Installable": "true",
+                    "Name": "WPOEM-Intermediate",
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "WPOEM-Root.cer",
+                    "Installable": "true",
+                    "Name": "WPOEM-Root",
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "WpOEMSha2.pfx",
+                    "Installable": "true",
+                    "Name": "WpOEMSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\WpOEMSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "WppArmSha2.pfx",
+                    "Installable": "true",
+                    "Name": "WppArmSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\WppArmSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "WpplArmSha2.pfx",
+                    "Installable": "true",
+                    "Name": "WpplArmSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\WpplArmSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "WpplSha2.pfx",
+                    "Installable": "true",
+                    "Name": "WpplSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\WpplSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "WppSha2.pfx",
+                    "Installable": "true",
+                    "Name": "WppSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\WppSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "WpStore1CsSha2.pfx",
+                    "Installable": "true",
+                    "Name": "WpStore1CsSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\WpStore1CsSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "WpStore2CsSha2.pfx",
+                    "Installable": "true",
+                    "Name": "WpStore2CsSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\WpStore2CsSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "WpStore3CsSha2.pfx",
+                    "Installable": "true",
+                    "Name": "WpStore3CsSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\WpStore3CsSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "WscvAppstore.pfx",
+                    "Installable": "true",
+                    "Name": "WscvAppstore",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\WscvAppstore.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "WscvArmSha2.pfx",
+                    "Installable": "true",
+                    "Name": "WscvArmSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\WscvArmSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "WscvDevToolSha2.pfx",
+                    "Installable": "true",
+                    "Name": "WscvDevToolSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\WscvDevToolSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "WscvMSCorpSysAppSha2.pfx",
+                    "Installable": "true",
+                    "Name": "WscvMSCorpSysAppSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\WscvMSCorpSysAppSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "WscvOobSha2.pfx",
+                    "Installable": "true",
+                    "Name": "WscvOobSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\WscvOobSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "WscvSha2.pfx",
+                    "Installable": "true",
+                    "Name": "WscvSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\WscvSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "WscvSha2p7.pfx",
+                    "Installable": "true",
+                    "Name": "WscvSha2p7",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\WscvSha2p7.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "WscvSocDriverArmSha2.pfx",
+                    "Installable": "true",
+                    "Name": "WscvSocDriverArmSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\WscvSocDriverArmSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "WscvSocDriverSha2.pfx",
+                    "Installable": "true",
+                    "Name": "WscvSocDriverSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\WscvSocDriverSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "WscvWpSha2.pfx",
+                    "Installable": "true",
+                    "Name": "WscvWpSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\WscvWpSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                },
+                {
+                    "FileName": "WtpacSha2.pfx",
+                    "Installable": "true",
+                    "Name": "WtpacSha2",
+                    "Password": {
+                        "Algorithm": "FileContent",
+                        "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\WtpacSha2.certinfo",
+                        "Type": "Algorithm"
+                    },
+                    "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault",
+                    "Type": "Certificate"
+                }
+            ]
+        }
+    ]
+}

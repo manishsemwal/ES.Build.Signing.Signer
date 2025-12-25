@@ -1,0 +1,43 @@
+﻿  "KeyVaultSets": [
+    {
+      "SetName": "Test",
+      "SetCertificateType": "Test",
+      "KeyVaultURLs": [
+        "https://es-signing-test-kv1.vault.azure.net/",
+        "https://es-signing-test-kv2.vault.azure.net/",
+        "https://es-signing-test-kv3.vault.azure.net/"
+      ],
+      "StoreName": "ES_Test",
+      "StoreLocation": "CurrentUser"
+    },
+    {
+      "SetName": "Flight-ESRP",
+      "SetCertificateType": "Optional",
+      "KeyVaultURLs": [
+        "https://es-flight-kv1.vault.azure.net/",
+        "https://es-flight-kv2.vault.azure.net/"
+      ],
+      "StoreName": "My",
+      "StoreLocation": "CurrentUser"
+    },
+    {
+      "SetName": "Prod-ESRP",
+      "SetCertificateType": "Optional",
+      "KeyVaultURLs": [
+        "https://es-prod-kv1.vault.azure.net/",
+        "https://es-prod-kv2.vault.azure.net/"
+      ],
+      "StoreName": "My",
+      "StoreLocation": "CurrentUser"
+    },
+    {
+      "SetName": "XBOX-ESRP",
+      "SetCertificateType": "Optional",
+      "KeyVaultURLs": [
+        "https://xbesrpwinxbld.vault.azure.net",
+        "https://xbesrpwinxbldgeored.vault.azure.net"
+      ],
+      "StoreName": "My",
+      "StoreLocation": "CurrentUser"
+    }
+  ],

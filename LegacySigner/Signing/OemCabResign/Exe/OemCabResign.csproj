@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>Exe</OutputType>
+		<AssemblyName>OemResign</AssemblyName>
+		<PlatformTarget>AnyCPU</PlatformTarget>
+	</PropertyGroup>
+
+	<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+	  <Prefer32Bit>True</Prefer32Bit>
+	</PropertyGroup>
+
+	<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+	  <Prefer32Bit>True</Prefer32Bit>
+	</PropertyGroup>
+
+	<ItemGroup>
+	  <ProjectReference Include="..\Lib\OemCabResignLib.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <None Update="scripts\oemresign.cmd">
+		  <TargetPath>oemresign.cmd</TargetPath>
+		  <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+	  </None>
+	</ItemGroup>
+
+</Project>

@@ -1,0 +1,28 @@
+<CertificateInfo>
+  <AlgorithmType>Sha2</AlgorithmType>
+  <Architecture>any</Architecture>
+  <Description>Windows Phone WSCV OEM</Description>
+  <EkuType>wp_oem</EkuType>
+  <Ekus>
+    <EnhancedKeyUsage>
+      <Type>Cs</Type>
+    </EnhancedKeyUsage>
+    <EnhancedKeyUsage>
+      <Type>WPOEM</Type>
+    </EnhancedKeyUsage>
+  </Ekus>
+  <HashAlgorithm>Sha256</HashAlgorithm>
+  <Subject>
+    <CommonName>Windows OEM Test Cert 2017 (TEST ONLY)</CommonName>
+    <CountryOrRegion>US</CountryOrRegion>
+    <Location>Redmond</Location>
+    <OrganizationalUnit>Windows</OrganizationalUnit>
+    <Origin>Microsoft Partner</Origin>
+    <State>Washington</State>
+  </Subject>
+  <TemplateName></TemplateName>
+  <!-- Field intentionally blank -->
+  <TestCertificateDetails>
+    <UpdateMethod>Manual</UpdateMethod>
+  </TestCertificateDetails>
+</CertificateInfo>

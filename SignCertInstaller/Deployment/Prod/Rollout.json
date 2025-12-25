@@ -1,0 +1,51 @@
+{
+    "$schema": "https://ev2schema.azure.net/schemas/2020-01-01/rolloutSpecification.json",
+    "contentVersion": "1.0.0.0",
+    "rolloutMetadata": {
+        "serviceModelPath": "Prod/ServiceModel.json",
+        "scopeBindingsPath": "ScopeBindings.json",
+        "name": "SignCertInstaller 1.0.0.0",
+        "rolloutType": "Major",
+        "buildSource": {
+            "parameters": {
+                "versionFile": "buildver.txt"
+            }
+        },
+        "notification": {
+            "email": {
+                "to": "buildsign@microsoft.com",
+                "options": {
+                    "when": [
+                        "onComplete"
+                    ]
+                }
+            }
+        }
+    },
+    "orchestratedSteps": [
+        {
+            "name": "DeployKeyVaults-Test",
+            "targetType": "ServiceResource",
+            "targetName": "test-KeyVaults",
+            "actions": [
+                "Deploy"
+            ]
+        },
+        {
+            "name": "DeployKeyVaults-Flight",
+            "targetType": "ServiceResource",
+            "targetName": "flight-KeyVaults",
+            "actions": [
+                "Deploy"
+            ]
+        },
+        {
+            "name": "DeployKeyVaults-Prod",
+            "targetType": "ServiceResource",
+            "targetName": "prod-KeyVaults",
+            "actions": [
+                "Deploy"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,5 @@
+{
+    "Name": "Microsoft.ES.Build.Signing",
+    "Description": "ES Build Signing Service",
+    "OwnerGroupContactEmail": "ft_signing@microsoft.com"
+}

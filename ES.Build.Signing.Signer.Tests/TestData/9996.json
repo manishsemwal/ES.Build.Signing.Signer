@@ -1,0 +1,20 @@
+[
+    {
+        "KeyCode": "CP-230072",
+        "OperationCode": "SigntoolSign",
+        "Parameters": {
+            "PageHash": "/NPH",
+            "FileDigest": "/fd \"SHA256\"",
+            "OpusInfo": "https://www.microsoft.com",
+            "OpusName": "Test1",
+            "TimeStamp": "/tr \"http://rfc3161.gtm.corp.microsoft.com/TSS/HttpTspServer\" /td sha256"
+        }
+    },
+    {
+        "KeyCode": "CP-230072",
+        "OperationCode": "SigntoolVerify",
+        "ToolName": "SignTool.exe",
+        "ToolVersion": "V6.2.9304.0",
+        "Parameters": {}
+    }
+]

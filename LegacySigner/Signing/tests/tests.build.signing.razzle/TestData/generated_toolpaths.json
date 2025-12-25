@@ -1,0 +1,22 @@
+[
+  {
+    "SymbolicName": "SIGNTOOL",
+    "CommandString": "Env(TEMP)\\SIGNTOOL"
+  },
+  {
+    "SymbolicName": "COSESIGNTOOL",
+    "CommandString": "Env(TEMP)\\COSESIGNTOOL"
+  },
+  {
+    "SymbolicName": "NUGET",
+    "CommandString": "Env(TEMP)\\NUGET"
+  },
+  {
+    "SymbolicName": "VSIXSIGNTOOL",
+    "CommandString": "Env(TEMP)\\VSIXSIGNTOOL"
+  },
+  {
+    "SymbolicName": "ESRPCLIENT",
+    "CommandString": "Env(TEMP)\\ESRPCLIENT"
+  }
+]

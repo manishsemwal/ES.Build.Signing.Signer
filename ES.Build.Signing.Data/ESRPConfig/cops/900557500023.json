@@ -1,0 +1,15 @@
+[
+    {
+      "KeyCode": "CP-500023",
+      "OperationCode": "SigntoolSignNoVerify",
+      "Parameters": {
+        "OpusName": "Microsoft",
+        "OpusInfo": "http://www.microsoft.com",
+        "FileDigest": "/fd \"SHA384\"",
+        "PageHash": "/PH",
+        "SkipDigestSignSourceFileHash": "true",
+        "SkipDigestSignDestinationFileHash": "true",
+        "SkipDigestSignTempFileCopy": "true",
+      }
+    }
+]

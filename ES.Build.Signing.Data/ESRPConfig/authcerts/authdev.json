@@ -1,0 +1,18 @@
+{
+    "Version": "1.0.0", //Required, default to latest version
+    "AuthenticationType": "AAD_CERT",
+    "EsrpClientId": "7b27c433-96bb-4f79-ac50-9d7b8b604fba",
+    "TenantId": "975f013f-7f24-47e8-a7d3-abc4752bf346", // PME Tenant ID
+    "ClientId": "1c88d805-2d5a-4575-9ea8-a2da0e2ffd1e", // Client ID for WindowsBuildSigning-Dev-1 service principal
+    "AuthCert": {
+        "SubjectName": "WindowsBuildSigning-Dev-1.microsoft.com",
+        "StoreLocation": "CurrentUser",
+        "StoreName": "My",
+        "SendX5c": true
+    },
+    "RequestSigningCert": {
+        "SubjectName": "7b27c433-96bb-4f79-ac50-9d7b8b604fba",
+        "StoreLocation": "CurrentUser",
+        "StoreName": "My"
+    }
+}

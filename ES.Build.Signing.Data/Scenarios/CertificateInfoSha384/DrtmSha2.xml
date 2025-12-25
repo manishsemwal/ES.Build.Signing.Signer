@@ -1,0 +1,24 @@
+﻿<CertificateInfo>
+  <AlgorithmType>Sha2</AlgorithmType>
+  <Architecture>any</Architecture>
+  <Description>Windows DRTM</Description>
+  <EkuType>drtm</EkuType>
+  <Ekus>
+    <EnhancedKeyUsage>
+      <Type>Cs</Type>
+    </EnhancedKeyUsage>
+    <EnhancedKeyUsage>
+      <Type>Wscv</Type>
+    </EnhancedKeyUsage>
+  </Ekus>
+  <HashAlgorithm>Sha384</HashAlgorithm>
+  <RootSubjectName>Microsoft Testing Root Certificate Authority 2010</RootSubjectName>
+  <IssuerSubjectName>Microsoft Testing PCA 2024</IssuerSubjectName>
+  <Subject>
+    <CommonName>Microsoft Windows</CommonName>
+    <CountryOrRegion>US</CountryOrRegion>
+    <Location>Redmond</Location>
+    <Origin>Microsoft Corporation</Origin>
+    <State>Washington</State>
+  </Subject>
+</CertificateInfo>

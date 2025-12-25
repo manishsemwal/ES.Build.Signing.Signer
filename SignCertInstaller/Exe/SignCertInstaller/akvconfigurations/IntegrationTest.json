@@ -1,0 +1,68 @@
+{
+    "Version": "1.0.1",
+    "Owner": "ft_signing_hot",
+    "AreaPath": "OS\\Core\\ES\\BLD-Build\\IDEAS\\Signing",
+    "IncidentTeam": "Windows Build Signing",
+    "IcMLink": "aka.ms/icm",
+    "DocLink": "aka.ms/dochelp",
+    "InstallScenarios": [
+        {
+            "Name": "IntegrationTest-TestCerts",
+            "SetCertificateType": "Test",
+            "SecretsToExclude": [
+                {
+                    "Name": "13ef56ed-7ed8-4996-895d-507499b41203"
+                },
+                {
+                    "Name": "7b27c433-96bb-4f79-ac50-9d7b8b604fba"
+                },
+                {
+                    "Name": "7b27c433-96bb-4f79-ac50-9d7b8b604fba.microsoft.com"
+                },
+                {
+                    "Name": "dc97fabe-bdab-44a1-b900-8edf9df086c4.microsoft.com"
+                }
+            ],
+            "KeyVaultURLs": [
+                "https://es-dev-staging.vault.azure.net/"
+            ],
+            "StoreName": "My",
+            "StoreLocation": "CurrentUser",
+            "AuthenticationSettings": {
+                "AuthCertStoreName": "My",
+                "AuthCertStoreLocation": "CurrentUser",
+                "AuthCertSubjectName": "SignCertInstaller-IntegrationTests.microsoft.com",
+                "ClientID": "ded7f29b-e858-49e7-ba58-6f5befcd905a",
+                "TenantName": "microsoft",
+                "Type": "Certificate"
+            },
+            "InstallDynamicCertChains": "True"
+        },
+        {
+            "Name": "IntegrationTest-AuthCerts",
+            "SetCertificateType": "Test",
+            "SecretsToInstall": [
+                {
+                    "Name": "13ef56ed-7ed8-4996-895d-507499b41203"
+                },
+                {
+                    "Name": "dc97fabe-bdab-44a1-b900-8edf9df086c4.microsoft.com"
+                }
+            ],
+            "KeyVaultURLs": [
+                "https://es-dev-staging.vault.azure.net/"
+            ],
+            "StoreName": "My",
+            "StoreLocation": "CurrentUser",
+            "AuthenticationSettings": {
+                "AuthCertStoreName": "My",
+                "AuthCertStoreLocation": "CurrentUser",
+                "AuthCertSubjectName": "SignCertInstaller-IntegrationTests.microsoft.com",
+                "ClientID": "ded7f29b-e858-49e7-ba58-6f5befcd905a",
+                "TenantName": "microsoft",
+                "Type": "Certificate"
+            },
+            "InstallDynamicCertChains": "True"
+        }
+    ]
+}

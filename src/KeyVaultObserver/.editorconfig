@@ -1,0 +1,8 @@
+﻿[*.cs]
+
+file_header_template = ---------------------------------------------------------------------------\n<copyright file="{fileName}" company="Microsoft">\n    Copyright (c) Microsoft Corporation. All rights reserved.\n</copyright>\n---------------------------------------------------------------------------
+dotnet_sort_system_directives_first = false
+csharp_using_directive_placement = inside_namespace
+
+# CA1707: Identifiers should not contain underscores
+dotnet_diagnostic.CA1707.severity = none

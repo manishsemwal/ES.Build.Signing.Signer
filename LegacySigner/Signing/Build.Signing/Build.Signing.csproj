@@ -1,0 +1,29 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>Library</OutputType>
+		<AssemblyName>Build.Signing</AssemblyName>
+	</PropertyGroup>
+
+	<ItemGroup>
+	  <None Include="SignerErrors.resx">
+	    <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+	  </None>
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Autofac" Version="4.9.2" />
+		<PackageReference Include="Microsoft.Internal.Windows.Tools.Build.Utilities" Version="2.0.250521002" />
+		<PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <ProjectReference Include="..\Build.Common.OsgTools\Build.Common.OsgTools.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <Reference Include="System.IO.Compression" />
+	  <Reference Include="System.Windows.Forms" />
+	</ItemGroup>
+
+</Project>

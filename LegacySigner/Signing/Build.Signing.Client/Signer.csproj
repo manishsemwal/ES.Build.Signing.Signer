@@ -1,0 +1,34 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<Import Project="..\..\..\LegacySigner.targets" />
+	<PropertyGroup>
+		<OutputType>Exe</OutputType>
+		<AssemblyName>signer</AssemblyName>
+		<PlatformTarget>AnyCPU</PlatformTarget>
+	</PropertyGroup>
+	<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+		<Prefer32Bit>True</Prefer32Bit>
+	</PropertyGroup>
+	<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+		<Prefer32Bit>True</Prefer32Bit>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Autofac" Version="4.9.2" />
+		<PackageReference Include="Microsoft.Internal.Windows.Tools.Build.Utilities" Version="2.0.250521002" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="VPack" Version="4.12503.1815.56" />
+		<ProjectReference Include="..\Build.Common.OsgTools\Build.Common.OsgTools.csproj" />
+		<ProjectReference Include="..\Build.Signing.Razzle\Build.Signing.Razzle.csproj" />
+		<ProjectReference Include="..\Build.Signing\Build.Signing.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<None Update="scripts\signer.cmd">
+			<TargetPath>signer.cmd</TargetPath>
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+	</ItemGroup>
+
+</Project>

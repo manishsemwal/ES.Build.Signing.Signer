@@ -1,0 +1,43 @@
+﻿{
+  "Version": "2.0.1",
+  "Owner": "tdbuilddev",
+  "AreaPath": "OS\\Core\\Global\\Foundations\\Core Language Services\\TouchdownBuild",
+  "IncidentTeam": "Touchdown Build DevOps",
+  "IcMLink": "http://aka.ms/tdbuild/logticket",
+  "DocLink": "https://www.osgwiki.com/wiki/Windows_on_Touchdown_Build",
+  "AzureKeyVaultToFile": [
+    {
+      "AuthenticationSettings": {
+        "AuthCertLocations": [
+          {
+            "AuthCertStoreLocation": "CurrentUser",
+            "AuthCertStoreName": "My"
+          }
+        ],
+        "AuthCertSubjectName": "SignCertInstaller-IntegrationTests.microsoft.com",
+        "ClientID": "ded7f29b-e858-49e7-ba58-6f5befcd905a",
+        "TenantName": "microsoft",
+        "Type": "Certificate"
+      },
+      "KeyVaultURLs": [
+        "https://tb-ic-kv1.vault.azure.net/"
+      ],
+      "Name": "Test",
+      "Secrets": [
+        {
+          "FileName": "WinESTdBuildClient.pfx",
+          "Installable": "true",
+          "Name": "WinESTdBuildClient",
+          "Password": {
+            "Algorithm": "FileContent",
+            "FilePath": "%temp%\\SignCertInstaller\\TouchdownIC-Download\\WinESTdBuildClient.certinfo",
+            "Type": "Algorithm"
+          },
+          "RestorePath": "%temp%\\SignCertInstaller\\TouchdownIC-Download",
+          "Type": "Certificate"
+        }
+      ],
+      "SetCertificateType": "Test"
+    }
+  ]
+}

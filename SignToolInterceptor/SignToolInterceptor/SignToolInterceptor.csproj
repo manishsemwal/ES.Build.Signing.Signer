@@ -1,0 +1,50 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <InvariantGlobalization>true</InvariantGlobalization>
+        <LangVersion>latest</LangVersion>
+        <Nullable>enable</Nullable>
+        <OutputType>Exe</OutputType>
+        <RootNamespace>ES.Build.Signing.SignToolInterceptor</RootNamespace>
+        <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+        <TargetFramework>net10.0</TargetFramework>
+    </PropertyGroup>
+
+    <!-- Release configuration -->
+    <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+        <PublishSingleFile>false</PublishSingleFile>
+        <PublishTrimmed>false</PublishTrimmed>
+        <SelfContained>true</SelfContained>
+    </PropertyGroup>
+
+    <!-- Enforce code style and Roslyn rules-->
+    <PropertyGroup>
+        <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+        <CodeAnalysisTreatWarningsAsErrors>true</CodeAnalysisTreatWarningsAsErrors>
+        <EnableNETAnalyzers>true</EnableNETAnalyzers>
+        <AnalysisLevel>latest</AnalysisLevel>
+    </PropertyGroup>
+
+    <!-- only do warnings as errors except during publish -->
+    <!-- remove condition, when we either gets Nuget 5.8 or higher in the pipeline during publish -->
+    <PropertyGroup Condition="'$(TargetOutputDirectory)' == ''">
+        <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+        <NoWarn>NU3037</NoWarn>
+        <!-- removes warnings for nuget packages with expired certs -->
+    </PropertyGroup>
+
+    <ItemGroup>
+        <None Include="..\.editorconfig" Link=".editorconfig" />
+    </ItemGroup>
+
+    <!-- Package references -->
+    <ItemGroup>
+        <PackageReference Include="Microsoft.Internal.Windows.Tools.ToolLocationTransformerLib" />
+        <PackageReference Include="TDK" />
+        <PackageReference Include="TDK.ApplicationInsights" />
+    </ItemGroup>
+    <ItemGroup>
+      <ProjectReference Include="..\..\ES.Build.Signing.Data\ES.Build.Signing.Data.csproj" />
+    </ItemGroup>
+</Project>

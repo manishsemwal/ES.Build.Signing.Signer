@@ -1,0 +1,12 @@
+[
+  {
+    "KeyCode": "CP-232359",
+    "OperationCode": "SigntoolSign",
+    "Parameters": {
+      "OpusName": "Microsoft",
+      "OpusInfo": "http://www.microsoft.com",
+      "FileDigest": "/fd \"SHA256\"",
+      "PageHash": "/NPH"
+    }
+  }
+]

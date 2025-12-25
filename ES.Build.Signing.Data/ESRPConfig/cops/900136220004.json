@@ -1,0 +1,15 @@
+[
+  {
+    "KeyCode": "CP-232370",
+    "OperationCode": "SigntoolSignNoVerify",
+    "Parameters": {
+      "OpusName": "Microsoft",
+      "OpusInfo": "http://www.microsoft.com",
+      "FileDigest": "/fd \"SHA256\"",
+      "PageHash": "/NPH",
+      "SkipDigestSignSourceFileHash": "true",
+      "SkipDigestSignDestinationFileHash": "true",
+      "SkipDigestSignTempFileCopy": "true",
+    }
+  }
+]

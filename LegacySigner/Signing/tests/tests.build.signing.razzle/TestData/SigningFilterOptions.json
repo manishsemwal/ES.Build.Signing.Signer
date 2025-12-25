@@ -1,0 +1,8 @@
+{
+    "Exclusions": [
+            "\\.*$"
+      ],
+      "Inclusions": [
+        "\\.dll$"
+      ]
+  }

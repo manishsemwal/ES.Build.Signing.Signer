@@ -1,0 +1,12 @@
+<Project>
+	<PropertyGroup>
+		<Authors>Microsoft</Authors>
+		<Company>Microsoft</Company>
+		<Copyright>Copyright © Microsoft</Copyright>
+		<TargetFramework>net481</TargetFramework>
+		<Platforms>AnyCPU</Platforms>
+		<Nullable>disable</Nullable>
+		<ImplicitUsings>disable</ImplicitUsings>
+		<GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+	</PropertyGroup>
+</Project>

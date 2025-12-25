@@ -1,0 +1,22 @@
+﻿{
+  "Version": "1.0.1",
+  "Owner": "tdbuilddev",
+  "AreaPath": "OS\\Core\\Global\\Foundations\\Core Language Services\\TouchdownBuild",
+  "IncidentTeam": "Touchdown Build DevOps",
+  "IcMLink": "http://aka.ms/tdbuild/logticket",
+  "DocLink": "https://www.osgwiki.com/wiki/Windows_on_Touchdown_Build",
+  "InstallScenarios": [
+    {
+        "Name": "Touchdown-IC",
+        "SetCertificateType": "Test",
+        "KeyVaultURLs": [
+            "https://tb-ic-kv1.vault.azure.net/",
+            "https://tb-ic-kv2.vault.azure.net/"
+        ],
+        "StoreName": "My",
+        "StoreLocation": "CurrentUser",
+        "LastUpdateUri": "https://public-lastupdate.azurewebsites.net/scaaslastupdate/touchdown-ic.txt",
+        "InstallDynamicCertChains": true
+    }
+  ]
+}

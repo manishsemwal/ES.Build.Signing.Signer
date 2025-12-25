@@ -1,0 +1,50 @@
+- Get all unit tests running or delete unit tests no longer needed.
+
+- Retry around all Process calls
+- Remove direct environment access. Require these to come in thru response file on command line.
+
+- Add variables response that is produced from MSBUILD and can be used for integration tests to mimic as close to possible the OS repo.
+  - Example: We should no longer read the build configuration file directly... have this passed in thru vars from MSBUILD.
+- Remove any hard coded paths. Require these to come in thru response file on command line.
+
+- Add end to end integration tests that are as close to the OS repo as possible (makes service calls).
+
+- Multi-thread and retry the service client calls. Break up the calls to small time based units. For example, a 1 hour call, break it up into 10 minute calls. Probably based on file size and number of files (investigate).
+- Consolidate logger.
+  - Emit telemetry on ALL errors by default
+  - More unique error message and error codes
+  - Move all exception handling to strongly typed exceptions with specific error codes
+- RetryHelper around all file access
+- Limit the amount of package references for exe and tests
+  - If needed have abstraction layer
+- Move all common usings to usings.cs file and make global
+  - LongPath, LongFile, etc.
+- Create FileHelper that does logging, retries, and is the only way to access files to ensure LongPath, LongFile, etc access
+- Remove dead code
+- Add Editor.config (style, fxcop, etc) and error on bug producing issues and suppress noisy stuff that is not a big deal.
+- Add code coverage and build pipeline script to restrict regressing current code coverage.
+- Look into using memory map so each call to this tool does not have to read the same files over and over again and can fetch from memory. Test perf if it is worth the extra complexity.
+- EXE does nothing... but call into libraries.
+- Logic classes and data classes in combined blob... separate them.
+- Folders, enums, constants, etc...
+- Make stuff sealed or private where possible.
+- Every public method should check its params.
+- Look into System.Text.Json vs newtonsoft... 
+- Can we remove more package dependencies?
+- Consolidate logic, standard refactor....
+- Native compilation to improve startup speed (JIT).
+- Plugin model for downlevel different scenarios.
+- Fix naming.
+- Inputs into vpacks for rings or the follow this package.
+- Get rid of low priority ICMs
+
+Summary
+todo
+
+Outcome
+todo
+
+Tasks
+todo
+
+

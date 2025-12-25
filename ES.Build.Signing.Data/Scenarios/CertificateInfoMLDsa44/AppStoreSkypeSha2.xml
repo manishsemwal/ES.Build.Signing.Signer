@@ -1,0 +1,25 @@
+<CertificateInfo>
+  <AlgorithmType>MLDsa44</AlgorithmType>
+  <Architecture>any</Architecture>
+  <Description>Microsoft AppStore (SHA2) Skype</Description>
+  <EkuType>AppStore_Skype</EkuType>
+  <Ekus>
+    <EnhancedKeyUsage>
+      <Type>Cs</Type>
+    </EnhancedKeyUsage>
+    <EnhancedKeyUsage>
+      <Type>AppStore</Type>
+    </EnhancedKeyUsage>
+  </Ekus>
+  <HashAlgorithm>Sha384</HashAlgorithm>
+  <RootSubjectName>MLDSA-L5-TSS-SW-Test-Root-CA</RootSubjectName>
+  <IssuerSubjectName>MLDSA-L3-TSS-SW-Test-ICA</IssuerSubjectName>
+  <Subject>
+    <CommonName>Skype Software Sarl</CommonName>
+    <CountryOrRegion>LU</CountryOrRegion>
+    <Location>Luxembourg</Location>
+    <Origin>Microsoft Corporation</Origin>
+    <State>Luxembourg</State>
+  </Subject>
+  <TemplateName>MSITTestCodeSigningSha2Appstore-CS</TemplateName>
+</CertificateInfo>

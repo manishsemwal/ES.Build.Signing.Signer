@@ -1,0 +1,57 @@
+{
+    "settings": {
+        "subscription": {
+            "name": "Core-ES-Build-Signing-Partners-PME",
+            "id": "72d58ce5-8aac-4a0f-95e4-773aaabddeae"
+        },
+        "accessMode": "Learning"
+    },
+    "Geographies": [
+        {
+            "Name": "United States",
+            "Regions": [
+                {
+                    "Name": "centralus",
+                    "Settings": {
+                        "resources": [
+                            {
+                                // https://portal.azure.com/#resource/subscriptions/72d58ce5-8aac-4a0f-95e4-773aaabddeae/resourcegroups/touchdownbuildvaults/providers/microsoft.keyvault/vaults/pmetb-kv3
+                                "id": "/subscriptions/72d58ce5-8aac-4a0f-95e4-773aaabddeae/resourcegroups/touchdownbuildvaults/providers/microsoft.keyvault/vaults/pmetb-kv3"
+                            },
+                            {
+                                // https://portal.azure.com/#@mspmecloud.onmicrosoft.com/resource/subscriptions/72d58ce5-8aac-4a0f-95e4-773aaabddeae/resourcegroups/scaas-centralus/providers/microsoft.keyvault/vaults/lab-scaas-cus
+                                "id": "/subscriptions/72d58ce5-8aac-4a0f-95e4-773aaabddeae/resourcegroups/scaas-centralus/providers/microsoft.keyvault/vaults/lab-scaas-cus"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "Name": "westus2",
+                    "Settings": {
+                        "resources": [
+                            {
+                                // https://portal.azure.com/#resource/subscriptions/72d58ce5-8aac-4a0f-95e4-773aaabddeae/resourcegroups/touchdownbuildvaults/providers/microsoft.keyvault/vaults/pmetb-kv4
+                                "id": "/subscriptions/72d58ce5-8aac-4a0f-95e4-773aaabddeae/resourcegroups/touchdownbuildvaults/providers/microsoft.keyvault/vaults/pmetb-kv4"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "Name": "westus3",
+                    "Settings": {
+                        "resources": [
+                            {
+                                // https://portal.azure.com/#resource/subscriptions/72d58ce5-8aac-4a0f-95e4-773aaabddeae/resourcegroups/touchdownbuildvaults/providers/microsoft.keyvault/vaults/pmetb-lxp-kv1
+                                "id": "/subscriptions/72d58ce5-8aac-4a0f-95e4-773aaabddeae/resourcegroups/touchdownbuildvaults/providers/microsoft.keyvault/vaults/pmetb-lxp-kv1"
+                            },
+                            {
+                                // https://portal.azure.com/#@mspmecloud.onmicrosoft.com/resource/subscriptions/72d58ce5-8aac-4a0f-95e4-773aaabddeae/resourcegroups/scaas-westus3/providers/microsoft.keyvault/vaults/lab-scaas-wus3
+                                "id": "/subscriptions/72d58ce5-8aac-4a0f-95e4-773aaabddeae/resourcegroups/scaas-westus3/providers/microsoft.keyvault/vaults/lab-scaas-wus3"
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    ]
+}

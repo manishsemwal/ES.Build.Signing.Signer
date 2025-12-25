@@ -1,0 +1,31 @@
+﻿******************************************************************************
+Machine Information
+Machine Name: xxxx
+Machine Ip: xxxx
+Operating System: Microsoft Windows NT 10.0.22000.0
+User Name: xxxx
+Processor Count: 8
+Process Name: EsrpClient
+Process Id: 34520
+Caller Program: EsrpClient.exe
+Identity: xxxx
+Process Version: 1.2.76+Branch.master.Sha.19287260ccc4c8cd0d6fca7dd68777d7150cf963
+Process Bitness: 32 bit
+******************************************************************************
+Commandline received: Sign | -a | c:\repos\os.2020\src\build\config\signing\esrp\authwincbld.json | -c | c:\repos\os.2020\src\build\config\signing\esrp\config.json | -p | c:\repos\os.2020\src\build\config\signing\esrp\Policy_DigestOnly.json | -i | c:\repos\os.2020\out\Temp\amd64fre\DESKTOP-2ERDQ01\v1sjicru.lql | -o | STDOUT | -f | c:\repos\os.2020\out\Temp\amd64fre\DESKTOP-2ERDQ01\dqicqs5q.fa3 | -l | Verbose ESRP session Id is: dcfb3a8c-c136-45a3-8849-72baee6b30f5
+2022-04-07T14:20:52.0355219Z:Command you are trying to use is: Sign
+2022-04-07T14:20:52.0516210Z:Warning: Correlation Vector for this run is empty
+2022-04-07T14:20:52.0526316Z:Warning: Created new Correlation Vector: oD4VYX108k+BhkVreOs4Zw.0
+2022-04-07T14:20:52.0526316Z:GroupId for this run is: 00000000-0000-0000-0000-000000000000
+2022-04-07T14:20:52.0926535Z:Warning: 
+
+2022-04-07T14:20:52.0946560Z:esrp-client-finalTime: 507.5728
+2022-04-07T14:20:52.0956569Z:Final return code is: 1
+2022-04-07T14:20:52.0966558Z:ClientTelemetryDispose started, this is not affecting Exe reliability, only lost telemetry if error happens ***********************
+2022-04-07T14:20:52.1156617Z:event lost number: 0
+2022-04-07T14:20:52.1166533Z:total event processed number: 0
+2022-04-07T14:20:52.1176511Z:total event received number: 0
+2022-04-07T14:20:52.1186555Z:##EsrpClientTelemetry.TotalEventsProcessed##: 0
+2022-04-07T14:20:52.1196720Z:##EsrpClientTelemetry.TotalEventsReceived##: 0
+2022-04-07T14:20:52.1206693Z:##EsrpClientTelemetry.DisposeTimeMilliseconds##: 22
+2022-04-07T14:20:52.1216542Z:ClientTelemetryDispose ended ***********************

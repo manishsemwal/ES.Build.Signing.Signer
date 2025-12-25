@@ -1,0 +1,198 @@
+# This is the build stage for the certificate requester
+parameters:
+  - name: isCI
+    displayName: 'Is CI?'
+    type: boolean
+    default: false
+
+jobs:
+- job: Build
+  cancelTimeoutInMinutes: 1
+  pool:
+    type: windows
+
+  variables:
+  - group: 'OSGToolsBuildSecrets-FIC'
+  - name: nugetConfigPath 
+    value: 'Nuget.config'
+  - name: RevNum
+    value: $[counter(variables['BuildDate'], 1)]
+  - name: certificateConfig
+    value: 'ES.Build.Certificates.Configuration\ES.Build.Certificates.Configuration.csproj'
+  - name: certificateMigrator
+    value: 'ES.Build.Certificates.Migrator\ES.Build.Certificates.Migrator.csproj'
+  - name: certificateRequester
+    value: 'ES.Build.Certificates.Requester\ES.Build.Certificates.Requester.csproj'
+  - name: testProj
+    value: 'ES.Build.Certificates.Tests\ES.Build.Certificates.Tests.csproj'
+  - name: publishDir
+    value: $(Build.SourcesDirectory)\CertificateUtilities
+  - name: migratorPublishDir
+    value: $(publishDir)\CertificateMigrator
+  - name: requesterPublishDir
+    value: $(publishDir)\CertificateRequester
+  - name: ENABLE_PRS_DELAYSIGN
+    value: 1
+  - name: ob_sdl_codeSignValidation_excludes
+    value: '-|**\*.exe;-|**\*.dll;-|**\*.ps1;-|**\*.psm1' # cp_code being used for build tools is an internal certificate and will always cause code sign validation to fail
+  - name: ob_sdl_apiscan_enabled
+    value: false
+
+  # Flags to configure vpack task, only used in official pipeline runs
+  - name: ob_createvpack_enabled
+    value: ${{ parameters.isCI }}
+  - name: ob_outputDirectory
+    value: $(publishDir)
+  - name: ob_createvpack_packagename
+    value: 'ES.Build.Certificates.Utilities'
+  - name: ob_createvpack_description
+    value: 'Tools for securely creating, transfering, and storing Windows test certificates.'
+  - name: ob_createvpack_owneralias
+    value: 'ft_signing@microsoft.com'
+  - name: ob_createvpack_provData
+    value: true
+  - name: ob_createvpack_versionAs
+    value: 'string'
+  - name: ob_createvpack_version
+    value: '$(VersionVpk)'
+  - name: ob_createvpack_metadata
+    value: '$(GIT_COMMIT)'
+
+  steps:
+  - task: PowerShell@2
+    displayName: 'Dump Variables'
+    inputs:
+      targetType: 'inline'
+      script: |
+        gci env:* | sort -Property Name
+
+  - task: PowerShell@2
+    displayName: '[General] SET PACKAGE DATA'
+    inputs:
+      filePath: 'Pipelines\SetPackageData.ps1'
+
+  - task: PowerShell@2
+    displayName: 'Give Permissions for VPack'
+    inputs:
+      pwsh: false
+      targetType: 'inline'
+      script: |
+        $pat = (Get-Item env:VPACK_PAT).Value
+        $patPrefix = $pat.Substring(0, 4)
+        Write-Host "Using pat '$patPrefix'"
+        # fix for onebranch pipelines to allow Install-Module to work
+        [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+        $feedUri = "https://pkgs.dev.azure.com/microsoft/osgtools/_packaging/OSGTools_PublicPackages/nuget/v2"
+        $patToken = $env:SYSTEM_ACCESSTOKEN | ConvertTo-SecureString -AsPlainText -Force
+        $myCredentialsObject = New-Object System.Management.Automation.PSCredential("ONEBRANCH_TOKEN", $patToken)
+        Register-PSRepository -Name PSGalleryUpstream -SourceLocation $feedUri -PublishLocation $feedUri -InstallationPolicy Trusted -Credential $myCredentialsObject
+        Install-Module -Name CredentialManager -RequiredVersion 2.0 -Verbose -Force -AllowClobber  -Repository PSGalleryUpstream -Credential $myCredentialsObject
+        $targets = "vpack:https://microsoft.artifacts.visualstudio.com", "vpack:https://microsoft.vsblob.visualstudio.com", "vcas-cms:https://microsoft.artifacts.visualstudio.com", "vcas-cms:https://microsoft.vsblob.visualstudio.com", "PatForAdoGit:https://microsoft.visualstudio.com"
+        $targets | % {New-StoredCredential -Target $_ -UserName PAT -Password $pat -Persist LOCALMACHINE | Format-List -Property TargetName, Comment, LastWritten, PaswordSize, Persist, UserName }
+    env:
+      VPACK_PAT: $(OSGToolsBuildPAT)
+      SYSTEM_ACCESSTOKEN: $(System.AccessToken)
+
+  - task: UseDotNet@2
+    continueOnError: true
+    inputs:
+      packageType: 'sdk'
+      useGlobalJson: false
+      version: '10.x'
+      performMultiLevelLookup: true
+
+  - task: DotNetCoreCLI@2
+    displayName: 'Restore NuGet'
+    inputs:
+      command: 'restore'
+      feedsToUse: 'config'
+      nugetConfigPath: '$(nugetConfigPath)'
+      projects: 'ES.Build.Certificates.*\**\*.csproj'
+      restoreArguments: '-r win-x64'
+
+  - task: DotNetCoreCLI@2
+    displayName: '🛠️ Build Certificate Config Handler'
+    inputs:
+      command: build
+      arguments: -c Release --no-restore
+      projects: '$(certificateConfig)'
+
+  - task: DotNetCoreCLI@2
+    displayName: '🛠️ Build Certificate Migrator'
+    inputs:
+      command: build
+      arguments: -c Release --no-restore
+      projects: '$(certificateMigrator)'
+
+  - task: DotNetCoreCLI@2
+    displayName: '🛠️ Build Certificate Requester'
+    inputs:
+      command: build
+      arguments: -c Release --no-restore
+      projects: '$(certificateRequester)'
+
+  - task: DotNetCoreCLI@2
+    displayName: '🧪 Test Certificate Utilities'
+    inputs:
+      command: test
+      arguments: -c Release --no-restore
+      publishTestResults: true
+      projects: '$(testProj)'
+
+  - task: DotNetCoreCLI@2
+    displayName: '📦 Publish Certificate Requester'
+    inputs:
+      command: publish
+      modifyOutputPath: true
+      publishWebProjects: false
+      zipAfterPublish: false
+      projects: '$(certificateMigrator)'
+      arguments: '-c Release -r win-x64 --no-restore -p:PublishSingleFile=true -p:PublishTrimmed=false --output $(migratorPublishDir) -p:PublishDirectory=$(migratorPublishDir)' # removed '--self-contained true' so that signatures don't get invalidated'
+
+  - task: DotNetCoreCLI@2
+    displayName: '📦 Publish Certificate Migrator'
+    inputs:
+      command: publish
+      modifyOutputPath: true
+      publishWebProjects: false
+      zipAfterPublish: false
+      projects: '$(certificateRequester)'
+      arguments: '-c Release -r win-x64 --no-restore -p:PublishSingleFile=true -p:PublishTrimmed=false --output $(requesterPublishDir) -p:PublishDirectory=$(requesterPublishDir)' # removed '--self-contained true' so that signatures don't get invalidated'
+
+  - task: CmdLine@2
+    displayName: '🔎 List Binaries'
+    inputs:
+      script: |
+        cd /d $(publishDir)
+        dir /b /a /s
+
+  - task: onebranch.pipeline.signing@1
+    displayName: '✒️ Onebranch Signing'
+    inputs:
+      command: 'sign'
+      signing_environment: 'azure-ado'
+      cp_code: 'CP-458204'
+      files_to_sign: '**\*.exe;**\*.dll'
+      search_root: $(publishDir)
+      disable_strong_name_signing: false
+
+  - task: DotNetCoreCLI@2
+    displayName: 'DotNetCore pack'
+    inputs:
+      command: 'pack'
+      nobuild: true
+      configuration: Release
+      outputDir: $(nugetDir)
+      packagesToPack: $(certificateConfig)
+      versioningScheme: byEnvVar
+      versionEnvVar: VersionNgt
+
+  # Only perform publishing in the CI pipeline
+  - task: DotNetCoreCLI@2
+    displayName: 'DotNetCore push'
+    inputs:
+      command: 'push'
+      packagesToPush: '$(nugetDir)\*.nupkg'
+      nuGetFeedType: 'internal'
+      publishVstsFeed: 'OSGTools'
+    condition: eq(${{ parameters.isCI }}, 'true')

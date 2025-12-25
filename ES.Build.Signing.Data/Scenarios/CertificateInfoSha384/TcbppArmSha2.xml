@@ -1,0 +1,35 @@
+<CertificateInfo>
+    <AlgorithmType>Sha2</AlgorithmType>
+    <Architecture>arm</Architecture>
+    <Description>Microsoft Windows Publisher (SHA2) (WinTCB PP for ARM)</Description>
+    <EkuType>Tcbpp</EkuType>
+    <Ekus>
+        <EnhancedKeyUsage>
+            <Type>Wpp</Type>
+        </EnhancedKeyUsage>
+        <EnhancedKeyUsage>
+            <Type>Tcbpp</Type>
+        </EnhancedKeyUsage>
+        <EnhancedKeyUsage>
+            <Type>Arm</Type>
+        </EnhancedKeyUsage>
+        <EnhancedKeyUsage>
+            <Type>Wscv</Type>
+        </EnhancedKeyUsage>
+        <EnhancedKeyUsage>
+            <Type>Cs</Type>
+        </EnhancedKeyUsage>
+    </Ekus>
+    <HashAlgorithm>Sha384</HashAlgorithm>
+    <KeyLength>4096</KeyLength>
+    <RootSubjectName>Microsoft Testing Root Certificate Authority 2010</RootSubjectName>
+    <IssuerSubjectName>Microsoft Testing PCA 2024</IssuerSubjectName>
+  <Subject>
+        <CommonName>Microsoft Windows Publisher</CommonName>
+        <CountryOrRegion>US</CountryOrRegion>
+        <Location>Redmond</Location>
+        <Origin>Microsoft Corporation</Origin>
+        <State>Washington</State>
+    </Subject>
+    <TemplateName>MSITTestCodeSigningSha2TCBPP-ARM-CS</TemplateName>
+</CertificateInfo>

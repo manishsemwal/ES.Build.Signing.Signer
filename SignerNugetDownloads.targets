@@ -1,0 +1,296 @@
+<!--
+	This file manages copying of VPack and NuGet packages to the external folder.
+
+	VPack is pulled into $(VpackRoot) directory and then copied to the 'external' directory.
+	NuGet package references are added to project, pulled into $(NuGetPackageRoot) directory as part of build which are then copied to the 'external' directory.
+
+	How to add a new tool to external directory?
+		Add a new <Package> entry to the <ItemGroup> with appropriate properties.
+
+	Special case
+		If a tool/package does not fit the vpack or nuget itemgroup pattern (e.g. needs custom logic or multiple steps):
+			1. Add a new <Target> following the pattern of CopySNToOutput or CopyNugetExeToOutput.
+			2. Add the new target's name to the <CopyToOutputTargets> property.
+			3. In your target, use <MSBuild> to call RunRoboCopy or other targets as needed, and pass properties as appropriate.
+
+		See the CopySNToOutput target for a complex example (copying multiple files and folders, plus SBOM/provenance).
+-->
+<Project>
+	<PropertyGroup>
+		<NuGetPackageRoot Condition=" '$(NuGetPackageRoot)' == '' ">$([System.IO.Path]::Combine($(UserProfile), .nuget, packages))</NuGetPackageRoot>
+		<NuGetPackageRoot Condition=" '$(NUGET_PACKAGES)' != '' ">$(NUGET_PACKAGES)</NuGetPackageRoot>
+		<VpackRoot Condition=" '$(VpackRoot)' == '' ">$([System.IO.Path]::Combine($(UserProfile), .vpack, packages))</VpackRoot>
+		<VpackExePath>$([System.IO.Path]::Combine($(NuGetPackageRoot), VPack, $(VPackVersion), content, VPack.exe))</VpackExePath>
+		<VPackPackageTypeName>vpack</VPackPackageTypeName>
+		<NuGetPackageTypeName>nuget</NuGetPackageTypeName>
+		<SbomManifestFolderName>_manifest</SbomManifestFolderName>
+		<ProvenanceFileName>provenance.json</ProvenanceFileName>
+
+		<!-- Update this list when any Target is added/removed/renamed. -->
+		<CopyToOutputTargets>
+			CopyPackagesToOutput;
+			<!-- Other targets which perform special copy handling. -->
+			CopySNToOutput;
+		</CopyToOutputTargets>
+	</PropertyGroup>
+
+	<!--
+		ItemGroup entries defines the list of packages to be copied to the external directory.
+		Each <Package> entry specifies:
+		  - PackageType: The type of package, either 'vpack' or 'nuget'.
+		  - Include: The package name.
+		  - Version: The required version of the package.
+		  - SourceSubDir: The subdirectory inside the package to copy from (blank means root).
+		  - DestSubDir: The subdirectory under 'external' folder to copy to.
+		  - FilesToCopy: (Optional) Restricts which files are copied (default: all).
+		  - SkipSbomAndProvenanceCopy (Optional):
+		      If 'true' skips additional copy operation for SBOM and provenance files, as they are already copied with complete VPack content copy.
+			  By default, SBOM and provenance files are copied in a separate step, since we may only pick specific content from the package.
+		  - DestSbomManifestFolderName / DestProvenanceFileName: (Optional) Custom names for SBOM/provenance files.
+	-->
+	<!-- NuGet -->
+	<!-- Version is defined in Directory.Packages.props -->
+	<ItemGroup>
+		<Package Include="microsoft.esrpclient">
+			<PackageType>$(NuGetPackageTypeName)</PackageType>
+			<Version>$(MicrosoftEsrpClientVersion)</Version>
+			<SourceSubDir>tools</SourceSubDir>
+			<DestSubDir>%(Identity)</DestSubDir>
+		</Package>
+		<Package Include="microsoft.esrpclient.x86">
+			<PackageType>$(NuGetPackageTypeName)</PackageType>
+			<Version>$(MicrosoftEsrpClientVersion)</Version>
+			<SourceSubDir>tools</SourceSubDir>
+			<DestSubDir>%(Identity)</DestSubDir>
+		</Package>
+		<Package Include="Microsoft.VSSDK.VsixSignTool">
+			<PackageType>$(NuGetPackageTypeName)</PackageType>
+			<Version>$(MicrosoftVSSDKVsixSignToolVersion)</Version>
+			<SourceSubDir>$([System.IO.Path]::Combine(tools, vssdk))</SourceSubDir>
+			<DestSubDir>vsixsigntool</DestSubDir>
+		</Package>
+	</ItemGroup>
+
+	<!-- VPack -->
+	<ItemGroup>
+		<Package Include="CoseSignTool-Signed">
+			<PackageType>$(VPackPackageTypeName)</PackageType>
+			<Version>1.3.0</Version>
+			<SourceSubDir>CoseSignTool</SourceSubDir>
+			<DestSubDir>CoseSignTool</DestSubDir>
+		</Package>
+		<Package Include="Microsoft.UniversalStore.HardwareWorkflow">
+			<PackageType>$(VPackPackageTypeName)</PackageType>
+			<Version>[10.12.1]</Version>
+			<SourceSubDir></SourceSubDir> <!-- No subdir in the package, copy everything from root of pulled package directory. -->
+			<DestSubDir>inf2cat</DestSubDir>
+			<SkipSbomAndProvenanceCopy>true</SkipSbomAndProvenanceCopy> <!-- No need to separately copy as it already comes with VPack content being copied. -->
+		</Package>
+		<Package Include="windows.onecore.tools.amd64">
+			<PackageType>$(VPackPackageTypeName)</PackageType>
+			<Version>[0.0.70+bb2f81830166f3b4322b60c218c7f9a174f506fa]</Version>
+			<SourceSubDir>tools</SourceSubDir>
+			<DestSubDir>hashutil</DestSubDir>
+			<FilesToCopy>hashutil.exe</FilesToCopy>
+		</Package>
+		<Package Include="SigningBridgeTools.x86">
+			<PackageType>$(VPackPackageTypeName)</PackageType>
+			<Version>[1.0.0+945478b5d21c9a1443c5df7f19951d8fddc1cfb2]</Version>
+			<SourceSubDir>tools</SourceSubDir>
+			<DestSubDir>DesktopSigningTools</DestSubDir>
+			<DestSbomManifestFolderName>%(Identity)$(SbomManifestFolderName)</DestSbomManifestFolderName>
+			<DestProvenanceFileName>%(Identity)_$(ProvenanceFileName)</DestProvenanceFileName>
+		</Package>
+		<Package Include="SigningBridgeOneCoreTools.x86">
+			<PackageType>$(VPackPackageTypeName)</PackageType>
+			<Version>[1.0.1+20e7973fed763ef2198643761eaf2e233ff29c6f]</Version>
+			<SourceSubDir>tools</SourceSubDir>
+			<DestSubDir>DesktopSigningTools</DestSubDir>
+			<DestSbomManifestFolderName>%(Identity)$(SbomManifestFolderName)</DestSbomManifestFolderName>
+			<DestProvenanceFileName>%(Identity)_$(ProvenanceFileName)</DestProvenanceFileName>
+		</Package>
+		<Package Include="OS.DesktopSigningTools.x86">
+			<PackageType>$(VPackPackageTypeName)</PackageType>
+			<Version>[0.3.0+06404ee9d1fd3726ae315e255869895b564ebe48]</Version>
+			<SourceSubDir>tools</SourceSubDir>
+			<DestSubDir>DesktopSigningTools</DestSubDir>
+			<DestSbomManifestFolderName>%(Identity)$(SbomManifestFolderName)</DestSbomManifestFolderName>
+			<DestProvenanceFileName>%(Identity)_$(ProvenanceFileName)</DestProvenanceFileName>
+		</Package>
+	</ItemGroup>
+
+	<!--
+		This target copies all VPack packages defined in the <Package> ItemGroup to the external directory.
+		Uses MSBuild batching functionality to iterate over each Package entry and invokes the CopyPackageToOutput target by passing the appropriate properties.
+	-->
+	<Target Name="CopyPackagesToOutput" AfterTargets="AfterBuild" BeforeTargets="Publish">
+		<PropertyGroup>
+			<ExternalDirectory>$([System.IO.Path]::Combine($(TargetDir), external))</ExternalDirectory>
+		</PropertyGroup>
+		<MSBuild
+			Projects="$(MSBuildProjectFullPath)"
+			Targets="CopyPackageToOutput"
+			Properties="
+				CurrentTargetName=Copy-%(Package.Identity)-ToOutput;
+				PackageName=%(Package.Identity);
+				PackageVersion=%(Package.Version);
+				PackageType=%(Package.PackageType);
+				SourceSubDir=%(Package.SourceSubDir);
+				DestSubDir=%(Package.DestSubDir);
+				ExternalDirectory=$(ExternalDirectory);
+				FilesToCopy=%(Package.FilesToCopy);
+				SkipSbomAndProvenanceCopy=%(Package.SkipSbomAndProvenanceCopy);
+				DestSbomManifestFolderName=%(Package.DestSbomManifestFolderName);
+				DestProvenanceFileName=%(Package.DestProvenanceFileName);
+			" />
+	</Target>
+
+	<!--
+		This target orchestrates the process of copying files from a package to the output directory and is invoked by the CopyPackagesToOutput target.
+		It performs the following steps:
+		  1. If PackageType is 'vpack' - invokes 'PullVPack' target to ensure the required VPack is available.
+		  2. Calls 'RunRoboCopy' target to copy specified files from the package source directory to the destination directory 'external'.
+		  3. Optionally invokes 'CopySbomAndProvenance' to copy SBOM and provenance files to package in external dir.
+	-->
+	<Target Name="CopyPackageToOutput">
+		<PropertyGroup>
+			<PackageRoot Condition="'$(PackageType)' == '$(VPackPackageTypeName)'">$([System.IO.Path]::Combine($(VpackRoot), $(PackageName), $(PackageVersion)))</PackageRoot>
+			<PackageRoot Condition="'$(PackageType)' == '$(NuGetPackageTypeName)'">$([System.IO.Path]::Combine($(NuGetPackageRoot), $(PackageName), $(PackageVersion)))</PackageRoot>
+			<PackageSourceDirectory>$([System.IO.Path]::Combine($(PackageRoot), $(SourceSubDir)))</PackageSourceDirectory>
+			<PackageDestinationDirectory>$([System.IO.Path]::Combine($(ExternalDirectory), $(DestSubDir)))</PackageDestinationDirectory>
+		</PropertyGroup>
+
+		<MSBuild Condition="'$(PackageType)' == '$(VPackPackageTypeName)'" Projects="$(MSBuildProjectFullPath)"
+             Targets="PullVPack"
+             Properties="CurrentTargetName=$(CurrentTargetName);PackageName=$(PackageName);PackageRoot=$(PackageRoot);PackageVersion=$(PackageVersion)" />
+
+		<MSBuild Projects ="$(MSBuildProjectFullPath)"
+			Properties="CurrentTargetName=$(CurrentTargetName);SourceDirectory=$(PackageSourceDirectory);DestinationDirectory=$(PackageDestinationDirectory);FilesToCopy=$(FilesToCopy)"
+			Targets="RunRoboCopy" />
+
+		<MSBuild Condition="'$(SkipSbomAndProvenanceCopy)' == '' or '$(SkipSbomAndProvenanceCopy)' == 'false'"
+				Projects ="$(MSBuildProjectFullPath)"
+				Properties="PackageRoot=$(PackageRoot);PackageDestinationDirectory=$(PackageDestinationDirectory);DestSbomManifestFolderName=$(DestSbomManifestFolderName);DestProvenanceFileName=$(DestProvenanceFileName)"
+				Targets="CopySbomAndProvenance" />
+	</Target>
+
+	<Target Name="CopySNToOutput" AfterTargets="AfterBuild" BeforeTargets="Publish">
+		<PropertyGroup>
+			<CurrentTargetName>CopySNToOutput</CurrentTargetName>
+			<PackageName>NET_Framework_481_SDK_Package</PackageName>
+			<PackageVersion>[4.8.9037-RTM]</PackageVersion>
+			<PackageRoot>$(VpackRoot)\$(PackageName)\$(PackageVersion)</PackageRoot>
+			<ExternalDirectory>$([System.IO.Path]::Combine($(TargetDir), external))</ExternalDirectory>
+			<SnExternalDirectory>$(ExternalDirectory)\sn</SnExternalDirectory>
+			<Exe32SourceDirectory>$(PackageRoot)\tools\NETFXTools\x86</Exe32SourceDirectory>
+			<Exe32DestinationDirectory>$(SnExternalDirectory)\x86</Exe32DestinationDirectory>
+			<Exe64SourceDirectory>$(PackageRoot)\tools\NETFXTools\x64</Exe64SourceDirectory>
+			<Exe64DestinationDirectory>$(SnExternalDirectory)\x64</Exe64DestinationDirectory>
+			<FilesToCopy>sn.exe*</FilesToCopy>
+			<SubDirectoryToCopy>1033</SubDirectoryToCopy>
+		</PropertyGroup>
+
+		<MSBuild Projects="$(MSBuildProjectFullPath)"
+             Targets="PullVPack"
+             Properties="CurrentTargetName=$(CurrentTargetName);PackageName=$(PackageName);PackageRoot=$(PackageRoot);PackageVersion=$(PackageVersion)" />
+
+		<!-- Copy 32bit sn -->
+		<MSBuild Projects ="$(MSBuildProjectFullPath)"
+			Properties="CurrentTargetName=$(CurrentTargetName);SourceDirectory=$(Exe32SourceDirectory);DestinationDirectory=$(Exe32DestinationDirectory);FilesToCopy=$(FilesToCopy)"
+			Targets="RunRoboCopy" />
+		<!-- then copy the 1033 folder, which sn needs -->
+		<MSBuild Projects ="$(MSBuildProjectFullPath)"
+			Properties="CurrentTargetName=$(CurrentTargetName);SourceDirectory=$(Exe32SourceDirectory)\$(SubDirectoryToCopy);DestinationDirectory=$(Exe32DestinationDirectory)\$(SubDirectoryToCopy)"
+			Targets="RunRoboCopy" />
+
+		<!-- Copy 64bit sn -->
+		<MSBuild Projects ="$(MSBuildProjectFullPath)"
+			Properties="CurrentTargetName=$(CurrentTargetName);SourceDirectory=$(Exe64SourceDirectory);DestinationDirectory=$(Exe64DestinationDirectory);FilesToCopy=$(FilesToCopy)"
+			Targets="RunRoboCopy" />
+		<!-- then copy the 1033 folder, which sn needs -->
+		<MSBuild Projects ="$(MSBuildProjectFullPath)"
+			Properties="CurrentTargetName=$(CurrentTargetName);SourceDirectory=$(Exe64SourceDirectory)\$(SubDirectoryToCopy);DestinationDirectory=$(Exe64DestinationDirectory)\$(SubDirectoryToCopy)"
+			Targets="RunRoboCopy" />
+
+		<!-- Copy SBOM and provenance  -->
+		<MSBuild Projects ="$(MSBuildProjectFullPath)"
+                 Properties="PackageRoot=$(PackageRoot);PackageDestinationDirectory=$(SnExternalDirectory)"
+                 Targets="CopySbomAndProvenance" />
+	</Target>
+
+	<!-- This target only runs for test project and copies nuget.commandline package content to test external folder. -->
+	<Target Name="CopyNugetExeToOutput" Condition="'$(IsTestProject)' == 'true'">
+		<PropertyGroup>
+			<CurrentTargetName>CopyNugetExeToOutput</CurrentTargetName>
+			<PackageName>nuget.commandline</PackageName>
+			<PackageVersion>6.14.0</PackageVersion>
+			<ExternalDirectory>$([System.IO.Path]::Combine($(TargetDir), external))</ExternalDirectory>
+			<PackageDestinationDirectoryName>nuget</PackageDestinationDirectoryName>
+			<PackageSourceDirectory>$([System.IO.Path]::Combine($(NuGetPackageRoot), $(PackageName), $(PackageVersion), tools))</PackageSourceDirectory>
+			<PackageDestinationDirectory>$([System.IO.Path]::Combine($(ExternalDirectory), $(PackageDestinationDirectoryName)))</PackageDestinationDirectory>
+		</PropertyGroup>
+		<MSBuild Projects ="$(MSBuildProjectFullPath)"
+			Properties="CurrentTargetName=$(CurrentTargetName);SourceDirectory=$(PackageSourceDirectory);DestinationDirectory=$(PackageDestinationDirectory)"
+			Targets="RunRoboCopy" />
+	</Target>
+
+	<!-- This target executes vpack pull. -->
+	<Target Name="PullVPack">
+		<Message Importance="High" Text="[$(CurrentTargetName)]: Downloading $(PackageName) package to .vpack directory"/>
+		<Exec Condition="!Exists('$(PackageRoot)')" Command="$(VpackExePath) pull /Name:$(PackageName) /DestinationDirectory:$(PackageRoot) /Version:$(PackageVersion) /Virtualize:False /SbomValidationMode:SbomValidationAll">
+			<Output TaskParameter="ExitCode" PropertyName="VpackDownloadExitCode" />
+		</Exec>
+		<Error Condition="('$(VpackDownloadExitCode)' != '') And ($(VpackDownloadExitCode) &gt; 3)" Text="[$(CurrentTargetName)]: VPACKDOWNLOAD failed [$(VpackDownloadExitCode)]" />
+	</Target>
+
+	<!-- This target copies files from external folder to publish folder which can then be added to TheWays VPack.  -->
+	<Target Name="CopyExternalFiles" Condition="'$(ExternalPublishDirectory)' != ''" AfterTargets="$(CopyToOutputTargets)">
+		<PropertyGroup>
+			<CurrentTargetName>CopyExternalFiles</CurrentTargetName>
+			<SourceDirectory>$([System.IO.Path]::Combine($(TargetDir), external))</SourceDirectory>
+			<DestinationDirectory>$(ExternalPublishDirectory)</DestinationDirectory>
+		</PropertyGroup>
+		<Message Importance="High" Text="[$(CurrentTargetName)]: ROBOCOPY external files to publish directory" />
+		<MSBuild Projects ="$(MSBuildProjectFullPath)"
+			Properties="CurrentTargetName=$(CurrentTargetName);SourceDirectory=$(SourceDirectory);DestinationDirectory=$(DestinationDirectory)"
+			Targets="RunRoboCopy" />
+	</Target>
+
+	<Target Name="RunRoboCopy">
+		<PropertyGroup>
+			<RobocopyMirrorCopyCommand>$(WinDir)\System32\robocopy.exe /E /Z /COPY:DAT /R:2 /W:3</RobocopyMirrorCopyCommand>
+		</PropertyGroup>
+		<Message Importance="High" Text="[$(CurrentTargetName)]" />
+		<Message Importance="High" Text="  SOURCE: $(SourceDirectory)" />
+		<Message Importance="High" Text="  DESTINATION: $(DestinationDirectory)" />
+		<Exec Command="dir /S &quot;$(SourceDirectory)&quot;"  IgnoreExitCode="True">
+			<Output TaskParameter="ExitCode" PropertyName="EnumerateVpackExitCode" />
+		</Exec>
+		<Error Condition="('$(EnumerateVpackExitCode)' != '') And ($(EnumerateVpackExitCode) != 0)" Text="[$(CurrentTargetName)]: DIR /S failed [$(EnumerateVpackExitCode)] on $(SourceDirectory)" />
+		<Exec Command="$(RobocopyMirrorCopyCommand) &quot;$(SourceDirectory)&quot; &quot;$(DestinationDirectory)&quot; &quot;$(FilesToCopy)&quot;" IgnoreExitCode="True">
+			<Output TaskParameter="ExitCode" PropertyName="RobocopyExitCode" />
+		</Exec>
+		<Error Condition="('$(RobocopyExitCode)' != '') And ($(RobocopyExitCode) &gt; 3)" Text="[$(CurrentTargetName)]: ROBOCOPY failed [$(RobocopyExitCode)]" />
+	</Target>
+
+	<Target Name="CopySbomAndProvenance">
+		<PropertyGroup>
+			<DestSbomManifestFolderName Condition="$(DestSbomManifestFolderName) == ''">$(SbomManifestFolderName)</DestSbomManifestFolderName>
+			<DestProvenanceFileName Condition="$(DestProvenanceFileName) == ''">$(ProvenanceFileName)</DestProvenanceFileName>
+		</PropertyGroup>
+
+		<ItemGroup>
+			<SbomFiles Include="$(PackageRoot)\$(SbomManifestFolderName)\**\*.*" />
+		</ItemGroup>
+
+		<Copy SourceFiles="@(SbomFiles)" DestinationFolder="$(PackageDestinationDirectory)\$(DestSbomManifestFolderName)\%(RecursiveDir)">
+			<Output TaskParameter="CopiedFiles" ItemName="CopiedSbomFiles" />
+		</Copy>
+		<Message Importance="High" Text="Copied SBOM file: %(CopiedSbomFiles.OriginalItemSpec) -> %(CopiedSbomFiles.Identity)" />
+
+		<Copy Condition="Exists('$(PackageRoot)\$(ProvenanceFileName)')" SourceFiles="$(PackageRoot)\$(ProvenanceFileName)" DestinationFiles="$(PackageDestinationDirectory)\$(DestProvenanceFileName)">
+			<Output TaskParameter="CopiedFiles" ItemName="CopiedProvenanceFile" />
+		</Copy>
+		<Message Importance="High" Text="Copied Provenance: %(CopiedProvenanceFile.OriginalItemSpec) -> %(CopiedProvenanceFile.Identity)" />
+	</Target>
+</Project>

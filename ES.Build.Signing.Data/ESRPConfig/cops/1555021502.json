@@ -1,0 +1,35 @@
+[
+  {
+    "KeyCode": "CP-231093",
+    "OperationCode": "SigntoolSign",
+    "Parameters": {
+      "PageHash": "/NPH",
+      "FileDigest": "/fd \"SHA256\"",
+      "OpusInfo": "http://www.microsoft.com/windows",
+      "OpusName": "Microsoft Windows",
+      "TimeStamp": "/tr \"http://rfc3161.gtm.corp.microsoft.com/TSS/HttpTspServer\" /td sha256"
+    }
+  },
+  {
+    "KeyCode": "CP-231093",
+    "OperationCode": "SigntoolVerify",
+    "Parameters": {}
+  },
+  {
+    "KeyCode": "CP-405721",
+    "OperationCode": "SigntoolSign",
+    "Parameters": {
+      "PageHash": "/NPH",
+      "Append": "/AS",
+      "FileDigest": "/fd \"SHA256\"",
+      "OpusInfo": "http://www.microsoft.com/windows",
+      "OpusName": "Microsoft Windows",
+      "TimeStamp": "/tr \"http://rfc3161.gtm.corp.microsoft.com/TSS/HttpTspServer\" /td sha256"
+    }
+  },
+  {
+    "KeyCode": "CP-405721",
+    "OperationCode": "SigntoolVerify",
+    "Parameters": {}
+  }
+]

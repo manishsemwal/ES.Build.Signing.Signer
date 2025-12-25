@@ -1,0 +1,44 @@
+﻿{
+    "Version": "2.0.1",
+    "Owner": "tdbuilddev",
+    "AreaPath": "OS\\Core\\Global\\Foundations\\Core Language Services\\TouchdownBuild",
+    "IncidentTeam": "Touchdown Build DevOps",
+    "IcMLink": "http://aka.ms/tdbuild/logticket",
+    "DocLink": "https://www.osgwiki.com/wiki/Windows_on_Touchdown_Build",
+    "FileToCertStore": [
+      {
+        "Name": "Touchdown-IC",
+        "SetCertificateType": "Test",
+        "StoreName": "My",
+        "StoreLocation": "CurrentUser",
+        "MatchCriteria": "SubjectName",
+        "LastUpdateUri": "https://public-lastupdate.azurewebsites.net/scaaslastupdate/touchdown-ic.txt",
+        "AzureKeyVaultToCertStoreFallback": {
+          "Name": "Touchdown-IC",
+          "SetCertificateType": "Test",
+          "StoreName": "My",
+          "StoreLocation": "CurrentUser",
+          "MatchCriteria": "SubjectName",
+          "LastUpdateUri": "https://public-lastupdate.azurewebsites.net/scaaslastupdate/touchdown-ic.txt",
+          "KeyVaultURLs": [
+            "https://tb-ic-kv1.vault.azure.net/",
+            "https://tb-ic-kv2.vault.azure.net/"
+          ]
+        },
+        "Secrets": [
+          {
+            "FileName": "WinESTdBuildClient.pfx",
+            "Installable": "true",
+            "Name": "WinESTdBuildClient",
+            "Password": {
+              "Algorithm": "FileContent",
+              "FilePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\SCaaS\\WinESTdBuildClient.certinfo",
+              "Type": "Algorithm"
+            },
+            "RestorePath": "%OSBuildToolsRoot%\\Ringed\\AngrealVault\\SCaaS",
+            "Type": "Certificate"
+          }
+        ]
+      }
+    ]
+  }

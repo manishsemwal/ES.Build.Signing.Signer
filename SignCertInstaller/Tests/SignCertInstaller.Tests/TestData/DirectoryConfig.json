@@ -1,0 +1,35 @@
+{
+  "Version": "1.0.0",
+  "Owner": "buildsign",
+  "AreaPath": "My_Area_Path",
+  "IncidentTeam": "ICM_Team_Path",
+  "FileWriteScenarios": [
+    {
+      "Name": "TestScenario",
+      "KeyVaultURLs": [
+          "https://es-signing-test-kv1.vault.azure.net/",
+          "https://es-signing-test-kv2.vault.azure.net/",
+          "https://es-signing-test-kv3.vault.azure.net/"
+      ],
+      "Secrets": [
+        {
+          "Name": "Secret1",
+          "Type": "Certificate",
+          "RestorePath": "c:\\somepath",
+          "FileName": "Secret1.cer"
+        },
+        {
+          "Name": "Secret2",
+          "Type": "Secret",
+          "RestorePath": "c:\\somepath\\",
+          "FileName": "Secret2.pfx"
+        },
+        {
+          "Name": "Secret",
+          "RestorePath": "c:\\somepath\\",
+          "FileName": "Secret3.pfx"
+        }
+      ]
+    }
+  ]
+}

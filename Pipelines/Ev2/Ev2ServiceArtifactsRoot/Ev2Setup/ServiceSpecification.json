@@ -1,0 +1,8 @@
+{
+    "providerType": "ServiceTree",
+    "identifier": "34d1112d-5d33-4534-89fc-88a1bab58688",
+    "description": "ES Build Signing",
+    "ownerGroupContactEmail": "ft_signing@microsoft.com",
+    "policyCheckEnabled": true,
+    "contentVersion": "1.0.0.0"
+}

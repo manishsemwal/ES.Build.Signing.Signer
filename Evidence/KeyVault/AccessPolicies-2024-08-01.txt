@@ -1,0 +1,864 @@
+Vault: es-signing-secrets
+ResourceGroup: KeyVaults-Test
+ResourceId: /subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-Test/providers/Microsoft.KeyVault/vaults/es-signing-secrets
+  Access Policies:
+    DisplayName: ==Deleted==
+    ObjectId: 36adaf72-3918-4ec4-8e08-b50a66dd6df4
+    PermsKeys: Get List Update Create Import Delete Recover Backup Restore Purge Rotate GetRotationPolicy SetRotationPolicy
+    PermsSecrets: Get List Set Delete Recover Backup Restore Purge
+    PermsCertificates: Get List Update Create Import Delete Recover Backup Restore ManageContacts ManageIssuers GetIssuers ListIssuers SetIssuers DeleteIssuers Purge
+    PrincipalType: ==Deleted==
+
+
+Vault: es-partner-test-intel
+ResourceGroup: KeyVaults-Test
+ResourceId: /subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-Test/providers/Microsoft.KeyVault/vaults/es-partner-test-intel
+  Access Policies:
+    DisplayName: ==Deleted==
+    ObjectId: b34b4f92-d907-4b85-a52c-c4b4c64dc5bb
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 36adaf72-3918-4ec4-8e08-b50a66dd6df4
+    PermsKeys: Get List Update Create Import Delete Recover Backup Restore Purge Rotate GetRotationPolicy SetRotationPolicy
+    PermsSecrets: Get List Set Delete Recover Backup Restore Purge
+    PermsCertificates: Get List Update Create Import Delete Recover Backup Restore ManageContacts ManageIssuers GetIssuers ListIssuers SetIssuers DeleteIssuers Purge
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 0190e6bd-3ba4-44eb-bb3d-db9c31e13399
+    PermsKeys: List Get
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 673accec-16e0-4136-b3ba-75a10bfa4507
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: e13f59a4-39de-4d6d-9e9e-054f7e4a2bfb
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 9d9f7b33-b130-4670-8cae-fe539db34c7e
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 7c93111c-3240-4a75-81fd-c0ad8ba18fbf
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 00570c67-2c61-409b-803d-bcc6f411374b
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: a34a2c83-625c-4826-aaea-262388addcd3
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 1ab7a01c-3b22-4b4e-94fa-74762e89abea
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: list get
+    PrincipalType: ==Deleted==
+
+
+Vault: elantiguadevfabrt
+ResourceGroup: elantiguadevfab
+ResourceId: /subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/elantiguadevfab/providers/Microsoft.KeyVault/vaults/elantiguadevfabrt
+  Access Policies:
+    DisplayName: ==Deleted==
+    ObjectId: 58d6a3a8-ce69-4771-bfa3-cbd2fbb755d4
+    PermsKeys: Get List Update Create Import Delete Recover Backup Restore Decrypt Encrypt UnwrapKey WrapKey Verify Sign Release Rotate GetRotationPolicy SetRotationPolicy
+    PermsSecrets: Get List Set Delete Recover Backup Restore
+    PermsCertificates: Get List Update Create Import Delete Recover Backup Restore ManageContacts ManageIssuers GetIssuers ListIssuers SetIssuers DeleteIssuers
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: a98844f0-3e73-49e7-8231-43e3e6bf8a73
+    PermsKeys: 
+    PermsSecrets: get
+    PermsCertificates: get
+    PrincipalType: ==Deleted==
+
+
+Vault: elantiguadevfab
+ResourceGroup: elantiguadevfab
+ResourceId: /subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/elantiguadevfab/providers/Microsoft.KeyVault/vaults/elantiguadevfab
+  Access Policies:
+    DisplayName: ==Deleted==
+    ObjectId: 58d6a3a8-ce69-4771-bfa3-cbd2fbb755d4
+    PermsKeys: all
+    PermsSecrets: all
+    PermsCertificates: all
+    PrincipalType: ==Deleted==
+
+
+Vault: es-ic-kv2
+ResourceGroup: KeyVaults-IC
+ResourceId: /subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-IC/providers/Microsoft.KeyVault/vaults/es-ic-kv2
+  Access Policies:
+    DisplayName: ==Deleted==
+    ObjectId: 36adaf72-3918-4ec4-8e08-b50a66dd6df4
+    PermsKeys: Get List Update Create Import Delete Recover Backup Restore Decrypt Encrypt UnwrapKey WrapKey Verify Sign Purge Release Rotate GetRotationPolicy SetRotationPolicy
+    PermsSecrets: Get List Set Delete Recover Backup Restore Purge
+    PermsCertificates: Get List Update Create Import Delete Recover Backup Restore ManageContacts ManageIssuers GetIssuers ListIssuers SetIssuers DeleteIssuers Purge
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: d621b146-740d-40ca-9e8b-31ef1c692953
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: bfef8e75-88ff-49fd-80b5-62991719d0ff
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: ffa24dff-86c5-47b0-90e0-4a7db818dbe2
+    PermsKeys: Get List
+    PermsSecrets: List Get
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: c9efaeb4-bb1b-40df-be50-1d10627f3970
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 6d2beebf-6d2b-4e5e-a26c-81e7d3620763
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 7067f236-6dea-4975-bb74-f940f84418e2
+    PermsKeys: Get List Update Create Import Delete Recover Backup Restore GetRotationPolicy SetRotationPolicy Rotate Encrypt Decrypt UnwrapKey WrapKey Verify Sign Purge Release
+    PermsSecrets: Get List Set Delete Recover Backup Restore Purge
+    PermsCertificates: Get List Update Create Import Delete Recover Backup Restore ManageContacts ManageIssuers GetIssuers ListIssuers SetIssuers DeleteIssuers Purge
+    PrincipalType: ==Deleted==
+
+
+Vault: es-ic-kv1
+ResourceGroup: KeyVaults-IC
+ResourceId: /subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-IC/providers/Microsoft.KeyVault/vaults/es-ic-kv1
+  Access Policies:
+    DisplayName: ==Deleted==
+    ObjectId: 36adaf72-3918-4ec4-8e08-b50a66dd6df4
+    PermsKeys: Get List Update Create Import Delete Recover Backup Restore Decrypt Encrypt UnwrapKey WrapKey Verify Sign Purge Release Rotate GetRotationPolicy SetRotationPolicy
+    PermsSecrets: Get List Set Delete Recover Backup Restore Purge
+    PermsCertificates: Get List Update Create Import Delete Recover Backup Restore ManageContacts ManageIssuers GetIssuers ListIssuers SetIssuers DeleteIssuers Purge
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: d621b146-740d-40ca-9e8b-31ef1c692953
+    PermsKeys: Get List
+    PermsSecrets: List Get
+    PermsCertificates: List Get
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: bfef8e75-88ff-49fd-80b5-62991719d0ff
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: ffa24dff-86c5-47b0-90e0-4a7db818dbe2
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: c9efaeb4-bb1b-40df-be50-1d10627f3970
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 6d2beebf-6d2b-4e5e-a26c-81e7d3620763
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 7067f236-6dea-4975-bb74-f940f84418e2
+    PermsKeys: Get List Update Create Import Delete Recover Backup Restore GetRotationPolicy SetRotationPolicy Rotate Encrypt Decrypt UnwrapKey WrapKey Verify Sign Purge Release
+    PermsSecrets: Get List Set Delete Recover Backup Restore Purge
+    PermsCertificates: Get List Update Create Import Delete Recover Backup Restore ManageContacts ManageIssuers GetIssuers ListIssuers SetIssuers DeleteIssuers Purge
+    PrincipalType: ==Deleted==
+
+
+Vault: tb-ic-kv1
+ResourceGroup: TouchdownBuildVaults
+ResourceId: /subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/TouchdownBuildVaults/providers/Microsoft.KeyVault/vaults/tb-ic-kv1
+  Access Policies:
+    DisplayName: ==Deleted==
+    ObjectId: 93983d98-a90c-46ba-bbd0-fae45397690a
+    PermsKeys: Get List Update Create Import Delete Recover Backup Restore GetRotationPolicy SetRotationPolicy Rotate
+    PermsSecrets: Get List Set Delete Recover Backup Restore
+    PermsCertificates: Get List Update Create Import Delete Recover Backup Restore ManageContacts ManageIssuers GetIssuers ListIssuers SetIssuers DeleteIssuers Purge
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: d621b146-740d-40ca-9e8b-31ef1c692953
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: bfef8e75-88ff-49fd-80b5-62991719d0ff
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: c9efaeb4-bb1b-40df-be50-1d10627f3970
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 2f412d07-c189-4463-acb0-a0cd7cb1dd9c
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 5dc40c33-99d7-48d2-8f88-1f5398228b98
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 6d2beebf-6d2b-4e5e-a26c-81e7d3620763
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipalType: ==Deleted==
+
+
+Vault: tb-ic-kv2
+ResourceGroup: TouchdownBuildVaults
+ResourceId: /subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/TouchdownBuildVaults/providers/Microsoft.KeyVault/vaults/tb-ic-kv2
+  Access Policies:
+    DisplayName: ==Deleted==
+    ObjectId: 93983d98-a90c-46ba-bbd0-fae45397690a
+    PermsKeys: Get List Update Create Import Delete Recover Backup Restore GetRotationPolicy SetRotationPolicy Rotate
+    PermsSecrets: Get List Set Delete Recover Backup Restore
+    PermsCertificates: get list update create import delete recover backup restore managecontacts manageissuers getissuers listissuers setissuers deleteissuers purge
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: d621b146-740d-40ca-9e8b-31ef1c692953
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: bfef8e75-88ff-49fd-80b5-62991719d0ff
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: c9efaeb4-bb1b-40df-be50-1d10627f3970
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 6d2beebf-6d2b-4e5e-a26c-81e7d3620763
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipalType: ==Deleted==
+
+
+Vault: es-ic-ingestion
+ResourceGroup: KeyVaults-IC
+ResourceId: /subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-IC/providers/Microsoft.KeyVault/vaults/es-ic-ingestion
+  Access Policies:
+    DisplayName: ==Deleted==
+    ObjectId: 36adaf72-3918-4ec4-8e08-b50a66dd6df4
+    PermsKeys: Get List Update Create Import Delete Recover Backup Restore GetRotationPolicy SetRotationPolicy Rotate Encrypt Decrypt UnwrapKey WrapKey Verify Sign Purge Release
+    PermsSecrets: Get List Set Delete Recover Backup Restore
+    PermsCertificates: Get List Update Create Import Delete Recover Backup Restore ManageContacts ManageIssuers GetIssuers ListIssuers SetIssuers DeleteIssuers
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: d621b146-740d-40ca-9e8b-31ef1c692953
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: bfef8e75-88ff-49fd-80b5-62991719d0ff
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 5dc40c33-99d7-48d2-8f88-1f5398228b98
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 2f412d07-c189-4463-acb0-a0cd7cb1dd9c
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: c9efaeb4-bb1b-40df-be50-1d10627f3970
+    PermsKeys: List Get
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 6d2beebf-6d2b-4e5e-a26c-81e7d3620763
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 58d6a3a8-ce69-4771-bfa3-cbd2fbb755d4
+    PermsKeys: Get List Update Create Import Delete Recover Backup Restore GetRotationPolicy SetRotationPolicy Rotate
+    PermsSecrets: Get List Set Delete Recover Backup Restore
+    PermsCertificates: Get List Update Create Import Delete Recover Backup Restore ManageContacts ManageIssuers GetIssuers ListIssuers SetIssuers DeleteIssuers
+    PrincipalType: ==Deleted==
+
+
+Vault: es-dev-staging-auth
+ResourceGroup: Dev_Subscription_Resources
+ResourceId: /subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/Dev_Subscription_Resources/providers/Microsoft.KeyVault/vaults/es-dev-staging-auth
+  Access Policies:
+    DisplayName: ==Deleted==
+    ObjectId: 2f412d07-c189-4463-acb0-a0cd7cb1dd9c
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 0619f8de-330c-47af-8e3b-8064507e16d8
+    PermsKeys: Get List Update Create Import Delete Recover Backup Restore GetRotationPolicy SetRotationPolicy Rotate
+    PermsSecrets: Get List Set Delete Recover Backup Restore
+    PermsCertificates: Get List Update Create Import Delete Recover Backup Restore ManageContacts ManageIssuers GetIssuers ListIssuers SetIssuers DeleteIssuers
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 36adaf72-3918-4ec4-8e08-b50a66dd6df4
+    PermsKeys: Get List Update Create Import Delete Recover Backup Restore Decrypt Encrypt UnwrapKey WrapKey Verify Sign Purge Release Rotate GetRotationPolicy SetRotationPolicy
+    PermsSecrets: Get List Set Delete Recover Backup Restore Purge
+    PermsCertificates: Get List Update Create Import Delete Recover Backup Restore ManageContacts ManageIssuers GetIssuers ListIssuers SetIssuers DeleteIssuers Purge
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 1c27b337-ba76-4ef4-a5f7-716f3b13d97b
+    PermsKeys: Get List Update Create Import Delete Recover Backup Restore GetRotationPolicy SetRotationPolicy Rotate
+    PermsSecrets: Get List Set Delete Recover Backup Restore
+    PermsCertificates: Get List Update Create Import Delete Recover Backup Restore ManageContacts ManageIssuers GetIssuers ListIssuers SetIssuers DeleteIssuers
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 63810484-f2b6-4629-8377-00dba8e55311
+    PermsKeys: Get List Update Create Import Delete Recover Backup Restore GetRotationPolicy SetRotationPolicy Rotate
+    PermsSecrets: Get List Set Delete Recover Backup Restore
+    PermsCertificates: Get List Update Create Import Delete Recover Backup Restore ManageContacts ManageIssuers GetIssuers ListIssuers SetIssuers DeleteIssuers
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 58d6a3a8-ce69-4771-bfa3-cbd2fbb755d4
+    PermsKeys: Get List Update Create Import Delete Recover Backup Restore GetRotationPolicy SetRotationPolicy Rotate
+    PermsSecrets: Get List Set Delete Recover Backup Restore
+    PermsCertificates: Get List Update Create Import Delete Recover Backup Restore ManageContacts ManageIssuers GetIssuers ListIssuers SetIssuers DeleteIssuers
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 6a2a48b5-8766-4f00-93aa-059f37120799
+    PermsKeys: Get List Update Create Import Delete Recover Backup Restore GetRotationPolicy SetRotationPolicy Rotate
+    PermsSecrets: Get List Set Delete Recover Backup Restore
+    PermsCertificates: Get List Update Create Import Delete Recover Backup Restore ManageContacts ManageIssuers GetIssuers ListIssuers SetIssuers DeleteIssuers
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 98913da4-c199-4203-a49a-3dad848df591
+    PermsKeys: Get List Get List Update Create Import Delete Recover Backup Restore GetRotationPolicy SetRotationPolicy Rotate
+    PermsSecrets: Get List Get List Set Delete Recover Backup Restore
+    PermsCertificates: Get List Get List Update Create Import Delete Recover Backup Restore ManageContacts ManageIssuers GetIssuers ListIssuers SetIssuers DeleteIssuers
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 39b2dc3a-ef71-4c5f-a17e-7a6740d976a6
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 21774ab5-9613-468d-92f0-ea511be0fdfe
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipalType: ==Deleted==
+
+
+Vault: es-ic-kv3
+ResourceGroup: KeyVaults-IC
+ResourceId: /subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-IC/providers/Microsoft.KeyVault/vaults/es-ic-kv3
+  Access Policies:
+    DisplayName: ==Deleted==
+    ObjectId: 36adaf72-3918-4ec4-8e08-b50a66dd6df4
+    PermsKeys: Get List Get List Update Create Import Delete Recover Backup Restore GetRotationPolicy SetRotationPolicy Rotate Purge Release Encrypt Decrypt UnwrapKey WrapKey Verify Sign
+    PermsSecrets: Get List Get List Set Delete Recover Backup Restore Purge
+    PermsCertificates: List Get Get List Update Create Import Delete Recover Backup Restore ManageContacts ManageIssuers GetIssuers ListIssuers SetIssuers DeleteIssuers Purge
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: d621b146-740d-40ca-9e8b-31ef1c692953
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: bfef8e75-88ff-49fd-80b5-62991719d0ff
+    PermsKeys: List Get
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: ffa24dff-86c5-47b0-90e0-4a7db818dbe2
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: c9efaeb4-bb1b-40df-be50-1d10627f3970
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 6d2beebf-6d2b-4e5e-a26c-81e7d3620763
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 7067f236-6dea-4975-bb74-f940f84418e2
+    PermsKeys: Get List Update Create Import Delete Recover Backup Restore GetRotationPolicy SetRotationPolicy Rotate Encrypt Decrypt UnwrapKey WrapKey Verify Sign Purge Release
+    PermsSecrets: Get List Set Delete Recover Backup Restore Purge
+    PermsCertificates: Get List Update Create Import Delete Recover Backup Restore ManageContacts ManageIssuers GetIssuers ListIssuers SetIssuers DeleteIssuers Purge
+    PrincipalType: ==Deleted==
+
+
+Vault: es-dev-staging
+ResourceGroup: Dev_Subscription_Resources
+ResourceId: /subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/Dev_Subscription_Resources/providers/Microsoft.KeyVault/vaults/es-dev-staging
+  Access Policies:
+    DisplayName: ==Deleted==
+    ObjectId: 5dc40c33-99d7-48d2-8f88-1f5398228b98
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 36adaf72-3918-4ec4-8e08-b50a66dd6df4
+    PermsKeys: Get List Update Create Import Delete Recover Backup Restore Decrypt Encrypt UnwrapKey WrapKey Verify Sign Purge Release Rotate GetRotationPolicy SetRotationPolicy
+    PermsSecrets: Get List Set Delete Recover Backup Restore Purge
+    PermsCertificates: Get List Update Create Import Delete Recover Backup Restore ManageContacts ManageIssuers GetIssuers ListIssuers SetIssuers DeleteIssuers Purge
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 2f412d07-c189-4463-acb0-a0cd7cb1dd9c
+    PermsKeys: Get List
+    PermsSecrets: List Get
+    PermsCertificates: List Get
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 1c27b337-ba76-4ef4-a5f7-716f3b13d97b
+    PermsKeys: Get List Get List Update Create Import Delete Recover Backup Restore GetRotationPolicy SetRotationPolicy Rotate
+    PermsSecrets: Get List Get List Set Delete Recover Backup Restore
+    PermsCertificates: Get List Get List Update Create Import Delete Recover Backup Restore ManageContacts ManageIssuers GetIssuers ListIssuers SetIssuers DeleteIssuers
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 58d6a3a8-ce69-4771-bfa3-cbd2fbb755d4
+    PermsKeys: Get List Update Create Import Backup
+    PermsSecrets: Get List Set Backup
+    PermsCertificates: Get List Import Update Create Recover Backup GetIssuers ListIssuers SetIssuers ManageIssuers
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 39b2dc3a-ef71-4c5f-a17e-7a6740d976a6
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 21774ab5-9613-468d-92f0-ea511be0fdfe
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipalType: ==Deleted==
+
+
+Vault: es-ic-kv4
+ResourceGroup: KeyVaults-IC
+ResourceId: /subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-IC/providers/Microsoft.KeyVault/vaults/es-ic-kv4
+  Access Policies:
+
+Vault: es-ic-kv5
+ResourceGroup: KeyVaults-IC
+ResourceId: /subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-IC/providers/Microsoft.KeyVault/vaults/es-ic-kv5
+  Access Policies:
+
+Vault: es-ic-kv6
+ResourceGroup: KeyVaults-IC
+ResourceId: /subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-IC/providers/Microsoft.KeyVault/vaults/es-ic-kv6
+  Access Policies:
+
+Vault: es-ic-kv7
+ResourceGroup: KeyVaults-IC
+ResourceId: /subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-IC/providers/Microsoft.KeyVault/vaults/es-ic-kv7
+  Access Policies:
+
+Vault: es-ic-kv8
+ResourceGroup: KeyVaults-IC
+ResourceId: /subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-IC/providers/Microsoft.KeyVault/vaults/es-ic-kv8
+  Access Policies:
+
+Vault: tb-ic-kv3
+ResourceGroup: TouchdownBuildVaults
+ResourceId: /subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/TouchdownBuildVaults/providers/Microsoft.KeyVault/vaults/tb-ic-kv3
+  Access Policies:
+
+Vault: tb-ic-kv4
+ResourceGroup: TouchdownBuildVaults
+ResourceId: /subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/TouchdownBuildVaults/providers/Microsoft.KeyVault/vaults/tb-ic-kv4
+  Access Policies:
+
+Vault: tb-ic-kv5
+ResourceGroup: TouchdownBuildVaults
+ResourceId: /subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/TouchdownBuildVaults/providers/Microsoft.KeyVault/vaults/tb-ic-kv5
+  Access Policies:
+
+Vault: tb-ic-kv6
+ResourceGroup: TouchdownBuildVaults
+ResourceId: /subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/TouchdownBuildVaults/providers/Microsoft.KeyVault/vaults/tb-ic-kv6
+  Access Policies:
+
+Vault: tb-ic-kv7
+ResourceGroup: TouchdownBuildVaults
+ResourceId: /subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/TouchdownBuildVaults/providers/Microsoft.KeyVault/vaults/tb-ic-kv7
+  Access Policies:
+
+Vault: tb-ic-kv8
+ResourceGroup: TouchdownBuildVaults
+ResourceId: /subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/TouchdownBuildVaults/providers/Microsoft.KeyVault/vaults/tb-ic-kv8
+  Access Policies:
+
+Vault: es-ic-kv4b
+ResourceGroup: KeyVaults-IC-B
+ResourceId: /subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-IC-B/providers/Microsoft.KeyVault/vaults/es-ic-kv4b
+  Access Policies:
+
+Vault: es-ic-kv3b
+ResourceGroup: KeyVaults-IC-B
+ResourceId: /subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-IC-B/providers/Microsoft.KeyVault/vaults/es-ic-kv3b
+  Access Policies:
+    DisplayName: ==Deleted==
+    ObjectId: 36adaf72-3918-4ec4-8e08-b50a66dd6df4
+    PermsKeys: Get List Get List Update Create Import Delete Recover Backup Restore GetRotationPolicy SetRotationPolicy Rotate Purge Release Encrypt Decrypt UnwrapKey WrapKey Verify Sign
+    PermsSecrets: Get List Get List Set Delete Recover Backup Restore Purge
+    PermsCertificates: List Get Get List Update Create Import Delete Recover Backup Restore ManageContacts ManageIssuers GetIssuers ListIssuers SetIssuers DeleteIssuers Purge
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: d621b146-740d-40ca-9e8b-31ef1c692953
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: bfef8e75-88ff-49fd-80b5-62991719d0ff
+    PermsKeys: List Get
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: ffa24dff-86c5-47b0-90e0-4a7db818dbe2
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: c9efaeb4-bb1b-40df-be50-1d10627f3970
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 6d2beebf-6d2b-4e5e-a26c-81e7d3620763
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 58d6a3a8-ce69-4771-bfa3-cbd2fbb755d4
+    PermsKeys: Get List Update Create Import Delete Recover Backup Restore GetRotationPolicy SetRotationPolicy Rotate Encrypt Decrypt UnwrapKey WrapKey Verify Sign
+    PermsSecrets: Get List Set Delete Recover Backup Restore
+    PermsCertificates: Get List Update Create Import Delete Recover Backup Restore ManageContacts ManageIssuers GetIssuers ListIssuers SetIssuers DeleteIssuers
+    PrincipalType: ==Deleted==
+
+
+Vault: es-ic-kv1b
+ResourceGroup: KeyVaults-IC-B
+ResourceId: /subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-IC-B/providers/Microsoft.KeyVault/vaults/es-ic-kv1b
+  Access Policies:
+    DisplayName: ==Deleted==
+    ObjectId: 36adaf72-3918-4ec4-8e08-b50a66dd6df4
+    PermsKeys: Get List Update Create Import Delete Recover Backup Restore Decrypt Encrypt UnwrapKey WrapKey Verify Sign Purge Release Rotate GetRotationPolicy SetRotationPolicy
+    PermsSecrets: Get List Set Delete Recover Backup Restore Purge
+    PermsCertificates: Get List Update Create Import Delete Recover Backup Restore ManageContacts ManageIssuers GetIssuers ListIssuers SetIssuers DeleteIssuers Purge
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: d621b146-740d-40ca-9e8b-31ef1c692953
+    PermsKeys: Get List
+    PermsSecrets: List Get
+    PermsCertificates: List Get
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: bfef8e75-88ff-49fd-80b5-62991719d0ff
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: ffa24dff-86c5-47b0-90e0-4a7db818dbe2
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: c9efaeb4-bb1b-40df-be50-1d10627f3970
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 6d2beebf-6d2b-4e5e-a26c-81e7d3620763
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 58d6a3a8-ce69-4771-bfa3-cbd2fbb755d4
+    PermsKeys: Get List Update Create Import Delete Recover Backup Restore GetRotationPolicy SetRotationPolicy Rotate Encrypt Decrypt UnwrapKey WrapKey Verify Sign
+    PermsSecrets: Get List Set Delete Recover Backup Restore
+    PermsCertificates: Get List Update Create Import Delete Recover Backup Restore ManageContacts ManageIssuers GetIssuers ListIssuers SetIssuers DeleteIssuers
+    PrincipalType: ==Deleted==
+
+
+Vault: es-ic-kv2b
+ResourceGroup: KeyVaults-IC-B
+ResourceId: /subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-IC-B/providers/Microsoft.KeyVault/vaults/es-ic-kv2b
+  Access Policies:
+    DisplayName: ==Deleted==
+    ObjectId: 36adaf72-3918-4ec4-8e08-b50a66dd6df4
+    PermsKeys: Get List Update Create Import Delete Recover Backup Restore Decrypt Encrypt UnwrapKey WrapKey Verify Sign Purge Release Rotate GetRotationPolicy SetRotationPolicy
+    PermsSecrets: Get List Set Delete Recover Backup Restore Purge
+    PermsCertificates: Get List Update Create Import Delete Recover Backup Restore ManageContacts ManageIssuers GetIssuers ListIssuers SetIssuers DeleteIssuers Purge
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: d621b146-740d-40ca-9e8b-31ef1c692953
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: bfef8e75-88ff-49fd-80b5-62991719d0ff
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: ffa24dff-86c5-47b0-90e0-4a7db818dbe2
+    PermsKeys: Get List
+    PermsSecrets: List Get
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: c9efaeb4-bb1b-40df-be50-1d10627f3970
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 6d2beebf-6d2b-4e5e-a26c-81e7d3620763
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 58d6a3a8-ce69-4771-bfa3-cbd2fbb755d4
+    PermsKeys: Get List Update Create Import Delete Recover Backup Restore GetRotationPolicy SetRotationPolicy Rotate Encrypt Decrypt UnwrapKey WrapKey Verify Sign
+    PermsSecrets: Get List Set Delete Recover Backup Restore
+    PermsCertificates: Get List Update Create Import Delete Recover Backup Restore ManageContacts ManageIssuers GetIssuers ListIssuers SetIssuers DeleteIssuers
+    PrincipalType: ==Deleted==
+
+
+Vault: es-ic-kv8b
+ResourceGroup: KeyVaults-IC-B
+ResourceId: /subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-IC-B/providers/Microsoft.KeyVault/vaults/es-ic-kv8b
+  Access Policies:
+
+Vault: es-ic-kv6b
+ResourceGroup: KeyVaults-IC-B
+ResourceId: /subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-IC-B/providers/Microsoft.KeyVault/vaults/es-ic-kv6b
+  Access Policies:
+
+Vault: es-ic-kv7b
+ResourceGroup: KeyVaults-IC-B
+ResourceId: /subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-IC-B/providers/Microsoft.KeyVault/vaults/es-ic-kv7b
+  Access Policies:
+
+Vault: es-ic-kv5b
+ResourceGroup: KeyVaults-IC-B
+ResourceId: /subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-IC-B/providers/Microsoft.KeyVault/vaults/es-ic-kv5b
+  Access Policies:
+
+Vault: observer-kv1
+ResourceGroup: CertificateObserver-Dev
+ResourceId: /subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/CertificateObserver-Dev/providers/Microsoft.KeyVault/vaults/observer-kv1
+  Access Policies:
+    DisplayName: ==Deleted==
+    ObjectId: d138dbc6-56e2-4585-a164-930620c93764
+    PermsKeys: Get List Update Create Import Delete Recover Backup Restore Decrypt Encrypt UnwrapKey WrapKey Verify Sign Purge Release Rotate GetRotationPolicy SetRotationPolicy
+    PermsSecrets: Get List Set Delete Recover Backup Restore Purge
+    PermsCertificates: Get List Update Create Import Delete Recover Backup Restore ManageContacts ManageIssuers GetIssuers ListIssuers SetIssuers DeleteIssuers Purge
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: eb6a5ce2-cc97-48ec-a353-a2ec84e4b607
+    PermsKeys: Get List Update Create Import Delete Recover Backup Restore Decrypt Encrypt UnwrapKey WrapKey Verify Sign Purge Release Rotate GetRotationPolicy SetRotationPolicy
+    PermsSecrets: Get List Set Delete Recover Backup Restore Purge
+    PermsCertificates: Get List Update Create Import Delete Recover Backup Restore ManageContacts ManageIssuers GetIssuers ListIssuers SetIssuers DeleteIssuers Purge
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 1ea45eb2-2632-4c42-9189-e34bea6b7bf2
+    PermsKeys: Get List Update Create Import Delete Recover Backup Restore GetRotationPolicy SetRotationPolicy Rotate
+    PermsSecrets: Get List Set Delete Recover Backup Restore
+    PermsCertificates: Get List Update Create Import Delete Recover Backup Restore ManageContacts ManageIssuers GetIssuers ListIssuers SetIssuers DeleteIssuers
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 4a530b9c-dc21-4f9f-b6cb-b60152c4d014
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipalType: ==Deleted==
+
+
+Vault: CertProviderTestVault
+ResourceGroup: TEST-CertificateProvider-FA
+ResourceId: /subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/TEST-CertificateProvider-FA/providers/Microsoft.KeyVault/vaults/CertProviderTestVault
+  Access Policies:
+    DisplayName: ==Deleted==
+    ObjectId: 58d6a3a8-ce69-4771-bfa3-cbd2fbb755d4
+    PermsKeys: Get List Update Create Import Delete Recover Backup Restore GetRotationPolicy SetRotationPolicy Rotate
+    PermsSecrets: Get List Set Delete Recover Backup Restore
+    PermsCertificates: Get List Update Create Import Delete Recover Backup Restore ManageContacts ManageIssuers GetIssuers ListIssuers SetIssuers DeleteIssuers
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 58d6a3a8-ce69-4771-bfa3-cbd2fbb755d4
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipalType: ==Deleted==
+
+    DisplayName: ==Deleted==
+    ObjectId: 129693fe-9260-4d20-acfc-190e35dab55c
+    PermsKeys: 
+    PermsSecrets: List Get
+    PermsCertificates: 
+    PrincipalType: ==Deleted==
+

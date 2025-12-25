@@ -1,0 +1,27 @@
+{
+    "settings": {
+        "subscription": {
+            "name": "Core-ES-Signing-Dev",
+            "id": "3f01c831-e426-4e17-99dd-de39d98c4ead"
+        },
+        "accessMode": "Learning"
+    },
+    "Geographies": [
+        {
+            "Name": "Europe",
+            "Regions": [
+                {
+                    "Name": "westeurope",
+                    "Settings": {
+                        "resources": [
+                            {
+                                // https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/keyvault-fast-westeur/providers/Microsoft.KeyVault/vaults/fast-test-we/properties
+                                "id": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/keyvault-fast-westeur/providers/Microsoft.KeyVault/vaults/fast-test-we"
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    ]
+}

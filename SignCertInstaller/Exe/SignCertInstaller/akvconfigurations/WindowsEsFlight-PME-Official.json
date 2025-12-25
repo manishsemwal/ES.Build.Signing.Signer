@@ -1,0 +1,50 @@
+{
+    "Version": "1.0.1",
+    "Owner": "ft_signing_hot",
+    "AreaPath": "OS\\Core\\ES\\BLD-Build\\IDEAS\\Signing",
+    "IncidentTeam": "Windows Build Signing",
+    "InstallScenarios": [
+        {
+            "Name": "Test-PME",
+            "SetCertificateType": "Test",
+            "KeyVaultURLs": [
+                "https://pmees-test-kv1.vault.azure.net/",
+                "https://pmees-test-kv2.vault.azure.net/",
+                "https://pmees-test-kv3.vault.azure.net/"
+            ],
+            "StoreName": "My",
+            "StoreLocation": "CurrentUser",
+            "LastUpdateUri": "https://public-lastupdate.azurewebsites.net/certificatelastupdate/estest.txt",
+            "AuthenticationSettings": {
+                "AllowInteractive": "False",
+                "AuthCertStoreName": "My",
+                "AuthCertStoreLocation": "LocalMachine",
+                "AuthCertSubjectName": "BFSignCertInstaller-FlightId.BuildClient.microsoft.com",
+                "ClientID": "0deed14a-efdf-4294-9cfe-e4afedf11305",
+                "TenantName": "pme",
+                "Type": "Certificate"
+            },
+            "InstallDynamicCertChains": "True"
+        },
+        {
+            "Name": "Flight-ESRP-PME",
+            "KeyVaultURLs": [
+                "https://pmees-flight-kv1.vault.azure.net/",
+                "https://pmees-flight-kv2.vault.azure.net/"
+            ],
+            "StoreName": "My",
+            "StoreLocation": "CurrentUser",
+            "LastUpdateUri": "https://public-lastupdate.azurewebsites.net/certificatelastupdate/esflight.txt",
+            "AuthenticationSettings": {
+                "AllowInteractive": "False",
+                "AuthCertStoreName": "My",
+                "AuthCertStoreLocation": "CurrentUser",
+                "AuthCertSubjectName": "BFSignCertInstaller-FlightId.BuildClient.microsoft.com",
+                "ClientID": "0deed14a-efdf-4294-9cfe-e4afedf11305",
+                "TenantName": "pme",
+                "Type": "Certificate"
+            },
+            "InstallDynamicCertChains": "True"
+        }
+    ]
+}

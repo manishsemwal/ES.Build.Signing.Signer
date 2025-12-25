@@ -1,0 +1,17 @@
+{
+    "Version": "1.0.0", //Required, default to latest version
+    "AuthenticationType": "AAD_CERT",
+    // App: WindowsBuildLabEsrpReleaseProduction
+    "ClientId": "5bc4d759-431d-40c3-8ffb-1b09981823e3",
+    "AuthCert": {
+        "SubjectName": "5bc4d759-431d-40c3-8ffb-1b09981823e3.microsoft.com",
+        "StoreLocation": "CurrentUser",
+        "StoreName": "My",
+        "SendX5c": true
+    },
+    "RequestSigningCert": {
+        "SubjectName": "5bc4d759-431d-40c3-8ffb-1b09981823e3",
+        "StoreLocation": "CurrentUser",
+        "StoreName": "My"
+    }
+}

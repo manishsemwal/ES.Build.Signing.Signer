@@ -1,0 +1,28 @@
+<CertificateInfo>
+    <AlgorithmType>MLDsa44</AlgorithmType>
+    <Architecture>any</Architecture>
+    <Description>Microsoft Corporation (SHA2 Standard Root) (Anti-malware) (x86/x64)</Description>
+    <EkuType>Amppl</EkuType>
+    <Ekus>
+        <EnhancedKeyUsage>
+            <Type>Amppl</Type>
+        </EnhancedKeyUsage>
+        <EnhancedKeyUsage>
+            <Type>Cs</Type>
+        </EnhancedKeyUsage>
+        <EnhancedKeyUsage>
+            <Type>Mp</Type>
+        </EnhancedKeyUsage>
+    </Ekus>
+    <HashAlgorithm>Sha384</HashAlgorithm>
+  <RootSubjectName>MLDSA-L5-TSS-SW-Test-Root-CA</RootSubjectName>
+  <IssuerSubjectName>MLDSA-L3-TSS-SW-Test-ICA</IssuerSubjectName>
+  <Subject>
+        <CommonName>Microsoft Corporation</CommonName>
+        <CountryOrRegion>US</CountryOrRegion>
+        <Location>Redmond</Location>
+        <Origin>Microsoft Corporation</Origin>
+        <State>Washington</State>
+    </Subject>
+    <TemplateName>MSITTestCodeSigningSha2AM-CS</TemplateName>
+</CertificateInfo>

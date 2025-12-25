@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <GenerateDocumentationFile>True</GenerateDocumentationFile>
+    <Description>A tool to securely create, request, and store Windows test certificates.</Description>
+    <RepositoryUrl>https://microsoft.visualstudio.com/OSGTools/_git/ES.Build.Signing.Signer</RepositoryUrl>
+      <AnalysisLevel>latest</AnalysisLevel>
+      <CodeAnalysisTreatWarningsAsErrors>true</CodeAnalysisTreatWarningsAsErrors>
+      <EnableNETAnalyzers>true</EnableNETAnalyzers>
+      <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+      <InvariantGlobalization>true</InvariantGlobalization>
+      <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ES.Build.Certificate.Requests\ES.Build.Certificate.Requests.Lib.csproj" />
+  </ItemGroup>
+</Project>

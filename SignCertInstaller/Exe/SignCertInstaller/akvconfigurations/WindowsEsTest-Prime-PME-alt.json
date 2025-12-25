@@ -1,0 +1,29 @@
+{
+    "Version": "1.0.1",
+    "Owner": "primehot",
+    "AreaPath": "OS\\Core\\ES\\BLD-Build\\CI Execution",
+    "IncidentTeam": "CI Execution DevOps (Prime)",
+    "InstallScenarios": [
+        {
+            "Name": "Test-PME",
+            "SetCertificateType": "Test",
+            "KeyVaultURLs": [
+                "https://pmees-prime-test-kv1.vault.azure.net/",
+                "https://pmees-prime-test-kv2.vault.azure.net/",
+                "https://pmees-prime-test-kv3.vault.azure.net/"
+            ],
+            "StoreName": "ES_Test",
+            "StoreLocation": "CurrentUser",
+            "AuthenticationSettings": {
+                "AllowInteractive": "False",
+                "AuthCertStoreName": "Q Secrets",
+                "AuthCertStoreLocation": "CurrentUser",
+                "AuthCertSubjectName": "Prime-SignCertInstaller-Test.microsoft.com",
+                "ClientID": "2a8e71ca-3d65-40a1-aa32-3636cc94bf45",
+                "TenantName": "pme",
+                "Type": "Certificate"
+            },
+            "InstallDynamicCertChains": "True"
+        }
+    ]
+}

@@ -1,0 +1,65 @@
+{
+    "$schema": "https://ev2schema.azure.net/schemas/2020-04-01/RegionAgnosticRolloutSpecification.json",
+    "contentVersion": "1.0.0",
+    "rolloutMetadata": {
+      "serviceModelPath": "ServiceModel.jsonc",
+      "scopeBindingsPath": "ScopeBindings.jsonc",
+      "name": "Global ES.Build.Signing AKV Rollout",
+      "buildSource": {
+        "parameters": {
+          // All deployment artifacts must be versioned so they can be saved by Ev2 services for 
+          // recovery purposes. This file is a required artifact for the rollout, but in practice 
+          // we override it with the ADO pipeline build number. For a break-glass DRI manual rollout,
+          // we would need to update this file. 
+          // https://ev2docs.azure.net/features/service-artifacts/version.html?q=version
+          "versionFile": "version.txt"
+        }
+      },
+      "notification": {
+        "email": {
+          "to": "elantigua@microsoft.com"
+        }
+      },
+      "configuration": {
+        "serviceGroupScope": {
+          "specPath": "RolloutinfraConfig\\Microsoft.ES.Build.Signing.$rolloutinfra().jsonc"
+        },
+        // Ring names are registered with a set of regions
+        // that may be deployed as part of that ring.
+        // The akv configuration for dev rings are largely all the same.
+        // At time of writing, all dev deployment regions should contain
+        // one test certificate vault, and one touchdown vault.
+        // https://ev2docs.azure.net/features/rollout-orchestration/progression.html?tabs=rings#tabpanel_nskVrHxiL7_rings
+        "ringScope": [
+          { 
+            "ring": "DevCanary",
+            "ServiceGroupLevelSpecPath": "RingConfigs\\akv-dev-canary.jsonc"
+          },
+          { 
+            "ring": "DevPilot",
+            "ServiceGroupLevelSpecPath": "RingConfigs\\akv-dev-pilot.jsonc"
+          },
+          {
+            "ring": "DevHeavy",
+            "ServiceGroupLevelSpecPath": "RingConfigs\\akv-dev-heavy.jsonc"
+          }
+        ]
+      }
+    },
+    // https://ev2docs.azure.net/features/rollout-orchestration/overview.html?q=orchestration
+    "orchestratedSteps": [
+      {
+        "name":"keyVault",
+        "targetType": "ServiceResourceDefinition",
+        "targetName": "keyvaultResourceDefinition",
+        "actions": ["deploy"]
+      },
+      {
+        "dependsOn": ["keyVault"],
+        "name":"akvNsp",
+        "targetType": "ServiceResourceDefinition",
+        "targetName": "akvNspResourceDefinition",
+        "actions": ["deploy"]
+      }
+    ]
+  }

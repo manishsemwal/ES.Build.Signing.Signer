@@ -1,0 +1,41 @@
+﻿<CertificateInfo xmlns:i="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.datacontract.org/2004/07/Microsoft.Build.Signing">
+  <AlgorithmType>Sha2</AlgorithmType>
+  <Architecture>any</Architecture>
+  <Description>Microsoft Corp (SHA2)</Description>
+  <EkuType>Cs</EkuType>
+  <Ekus>
+    <EnhancedKeyUsage>
+      <Type>Cs</Type>
+    </EnhancedKeyUsage>
+  </Ekus>
+  <FileAllowList>
+    <AllowListFile>
+      <Description>Part of the anti-malware file set.</Description>
+      <File>*.exe</File>
+      <Owner>jaimew</Owner>
+    </AllowListFile>
+    <AllowListFile>
+      <Description>Part of the anti-malware file set.</Description>
+      <File>fake/*/foo.exe</File>
+      <Owner>jaimew</Owner>
+    </AllowListFile>
+  </FileAllowList>
+  <FlightCertificateDetails>
+    <SignToolCommandArguments>/a /dlib "%RazzleToolPath%\x86\FssLib.dll" /fd SHA256 /du "http://microsoft.com/windows" /d "Microsoft Windows"</SignToolCommandArguments>
+  </FlightCertificateDetails>
+  <HashAlgorithm>Sha256</HashAlgorithm>
+  <Subject>
+    <CommonName>Microsoft Corporation</CommonName>
+    <Country>US</Country>
+    <Location>Redmond</Location>
+    <Origin>Microsoft Corporation</Origin>
+    <State>Washington</State>
+  </Subject>
+  <TemplateName>MSITTestCodeSigningSha2-CS</TemplateName>
+  <TestCertificateDetails>
+    <Thumbprint>FC688C531D6A77ED9434A466333592137F333B10</Thumbprint>
+    <GenerateP7>true</GenerateP7>
+    <P7co>1.3.6.1.4.1.311.79.3</P7co>
+    <UpdateMethod>Manual</UpdateMethod>
+  </TestCertificateDetails>
+</CertificateInfo>

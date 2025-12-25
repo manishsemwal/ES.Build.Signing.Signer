@@ -1,0 +1,36 @@
+{
+    "Version": "1.0.1",
+    "Owner": "ft_signing_hot",
+    "AreaPath": "OS\\Core\\ES\\BLD-Build\\IDEAS\\Signing",
+    "IncidentTeam": "Windows Build Signing",
+    "InstallScenarios": [
+        {
+            "Name": "Test-Fast-Ingest-PME",
+            "SetCertificateType": "Test",
+            "KeyVaultURLs": [
+                "https://pmees-fast-test-ingest.vault.azure.net/"
+            ],
+            "StoreName": "My",
+            "StoreLocation": "CurrentUser",
+            "InstallDynamicCertChains": "True"
+        },
+        {
+            "Name": "Flight-ESRP-Ingest-PME",
+            "KeyVaultURLs": [
+                "https://pmees-flight-ingest.vault.azure.net/"
+            ],
+            "StoreName": "My",
+            "StoreLocation": "CurrentUser",
+            "InstallDynamicCertChains": "True"
+        },
+        {
+            "Name": "Prod-ESRP-Ingest-PME",
+            "KeyVaultURLs": [
+                "https://pmees-prod-ingest.vault.azure.net/"
+            ],
+            "StoreName": "My",
+            "StoreLocation": "CurrentUser",
+            "InstallDynamicCertChains": "True"
+        }
+    ]
+}

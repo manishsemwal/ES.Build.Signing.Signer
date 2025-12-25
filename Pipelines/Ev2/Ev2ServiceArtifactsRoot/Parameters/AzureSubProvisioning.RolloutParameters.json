@@ -1,0 +1,12 @@
+{
+    "$schema": "https://ev2schema.azure.net/schemas/2020-01-01/rolloutParameters.json",
+    "contentVersion": "1.0.0.0",
+    "subscriptions": [
+        {
+            "name": "SubscriptionProvisioning",
+            "displayName": "__SUBSCRIPTION_NAME__",
+            "backfilledSubscriptionId": "__SUBSCRIPTION_ID__",
+            "isServiceScope": "false"
+        }
+    ]
+}

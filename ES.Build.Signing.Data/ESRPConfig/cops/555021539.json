@@ -1,0 +1,18 @@
+[
+  {
+    "KeyCode" : "CP-231184",
+    "OperationCode" : "OpcSign",
+    "Parameters" : {
+      "FileDigest" : "/fd \"SHA256\""
+    },
+    "ToolName" : "sign",
+    "ToolVersion" : "1.0"
+  },
+  {
+    "KeyCode" : "CP-231184",
+    "OperationCode" : "OpcVerify",
+    "Parameters" : {},
+    "ToolName" : "sign",
+    "ToolVersion" : "1.0"
+  }
+]

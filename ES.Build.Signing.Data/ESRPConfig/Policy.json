@@ -1,0 +1,8 @@
+{
+  "Version": "1.0.0", //Required, default to latest version
+  "Intent": "ProdRelease",
+  "ContentType": "Apps",
+  "ContentOrigin": "1st Party",
+  "ProductState": "Current",
+  "Audience": "Internal Broad"
+}

@@ -1,0 +1,7 @@
+﻿<ArrayOfFlightIDMap xmlns="http://schemas.datacontract.org/2004/07/Microsoft.Build.Signing" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+  <FlightIDMap>
+    <Id>1234</Id>
+    <Cert>TestCert.p7b</Cert>
+    <Name>RandomCertName</Name>
+  </FlightIDMap>
+</ArrayOfFlightIDMap>

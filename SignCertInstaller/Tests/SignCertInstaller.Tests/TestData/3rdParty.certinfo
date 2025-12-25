@@ -1,0 +1,14 @@
+{
+  "Algorithm": "sha256RSA",
+  "Issuer": "CN=Microsoft Testing PCA 2010, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+  "SerialNumber": "33000005A2CC54F186BF5D17440001000005A2",
+  "Subject": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+  "Tags": {
+    "CertificateType": "Leaf"
+  },
+  "Thumbprint": "9973DA8C8BBD6D63E61A97844E2B8B7D440E4BD3",
+  "UpdatedOn": "2023-03-29T22:47:30+00:00",
+  "ValidFrom": "2023-02-16T10:34:54-08:00",
+  "ValidTo": "2024-05-16T11:34:54-07:00",
+  "VaultUri": "https://es-ic-ingestion.vault.azure.net/"
+}

@@ -1,0 +1,34 @@
+<CertificateInfo>
+    <AlgorithmType>MLDsa44</AlgorithmType>
+    <Architecture>arm</Architecture>
+    <Description>Microsoft Windows Publisher (SHA2) (TCB PPL) (ARM)</Description>
+    <EkuType>Tcbppl</EkuType>
+    <Ekus>
+        <EnhancedKeyUsage>
+            <Type>Tcbpp</Type>
+        </EnhancedKeyUsage>
+        <EnhancedKeyUsage>
+            <Type>Ppl</Type>
+        </EnhancedKeyUsage>
+        <EnhancedKeyUsage>
+            <Type>Arm</Type>
+        </EnhancedKeyUsage>
+        <EnhancedKeyUsage>
+            <Type>Wscv</Type>
+        </EnhancedKeyUsage>
+        <EnhancedKeyUsage>
+            <Type>Cs</Type>
+        </EnhancedKeyUsage>
+    </Ekus>
+    <HashAlgorithm>Sha384</HashAlgorithm>
+  <RootSubjectName>MLDSA-L5-TSS-SW-Test-Root-CA</RootSubjectName>
+  <IssuerSubjectName>MLDSA-L3-TSS-SW-Test-ICA</IssuerSubjectName>
+  <Subject>
+        <CommonName>Microsoft Windows Publisher</CommonName>
+        <CountryOrRegion>US</CountryOrRegion>
+        <Location>Redmond</Location>
+        <Origin>Microsoft Corporation</Origin>
+        <State>Washington</State>
+    </Subject>
+    <TemplateName>MSITTestCodeSigningSha2WinTCBPPL-ARM-CS</TemplateName>
+</CertificateInfo>

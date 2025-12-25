@@ -1,0 +1,20 @@
+{
+    "Version": "1.0.0", //Required, default to latest version
+    "AuthenticationType": "AAD_CERT",
+    // App: CSD_FlightSigning_ESRPClientID
+    "EsrpClientId": "14cf7180-c630-479b-b9d8-b1d22f291cd9",
+    "ClientId": "f9b08990-6e3e-44c5-923a-cebe3c61b0cf",
+    // Tenant: PME
+    "TenantId": "975f013f-7f24-47e8-a7d3-abc4752bf346",
+    "AuthCert": {
+        "SubjectName": "WindowsBuildSigning-Flight-1.microsoft.com",
+        "StoreLocation": "CurrentUser",
+        "StoreName": "My",
+        "SendX5c": true
+    },
+    "RequestSigningCert": {
+        "SubjectName": "14cf7180-c630-479b-b9d8-b1d22f291cd9",
+        "StoreLocation": "CurrentUser",
+        "StoreName": "My"
+    }
+}

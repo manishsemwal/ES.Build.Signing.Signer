@@ -1,0 +1,146 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="Microsoft.Build.Signing.Razzle.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="EkuValuesFilePath" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">%RazzleToolPath%\builddata\certificates\EkuValues.xml</Value>
+    </Setting>
+    <Setting Name="CertificateInfoFolderPath" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">%RazzleToolPath%\builddata\certificates</Value>
+    </Setting>
+    <Setting Name="ScenariosFilePath" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">%RazzleToolPath%\builddata\certificates\scenarios.xml</Value>
+    </Setting>
+    <Setting Name="DefaultCertificateRoot" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">product</Value>
+    </Setting>
+    <Setting Name="SignToolPath" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">%OSBUILDTOOLSROOT%\signing\signtool.exe</Value>
+    </Setting>
+    <Setting Name="PrsSignPath" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">%RazzleToolPath%\urtrun.cmd</Value>
+    </Setting>
+    <Setting Name="MaxPrsFiles" Type="System.Int32" Scope="Application">
+      <Value Profile="(Default)">100</Value>
+    </Setting>
+    <Setting Name="TimeStampFlagValue" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">http://timestamp.verisign.com/scripts/timestamp.dll</Value>
+    </Setting>
+    <Setting Name="SnPathFormat" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">%RazzleToolPath%\managed\{0}\</Value>
+    </Setting>
+    <Setting Name="UrtOneCertId" Type="System.Int32" Scope="Application">
+      <Value Profile="(Default)">35</Value>
+    </Setting>
+    <Setting Name="UrtAboveOneCertId" Type="System.Int32" Scope="Application">
+      <Value Profile="(Default)">72</Value>
+    </Setting>
+    <Setting Name="DefaultUrtVersion" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">4.5</Value>
+    </Setting>
+    <Setting Name="StrongNameTestSignExecutable" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">sn.exe</Value>
+    </Setting>
+    <Setting Name="VersionsFilePath" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">%RazzleDataPath%\versions.xml</Value>
+    </Setting>
+    <Setting Name="WindowsAlternateKey" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">insecure</Value>
+    </Setting>
+    <Setting Name="FlightCertLocation" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">%RazzleToolPath%\builddata\flightcerts</Value>
+    </Setting>
+    <Setting Name="FlightIDMappingPath" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">%RazzleToolPath%\builddata\certificates\FlightIDMapping.xml</Value>
+    </Setting>
+    <Setting Name="DigestToolPath" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">%OsBuildToolsRoot%\signing\digsign.cmd</Value>
+    </Setting>
+    <Setting Name="MaxPrsRetries" Type="System.Int32" Scope="Application">
+      <Value Profile="(Default)">4</Value>
+    </Setting>
+    <Setting Name="MaxPrsRetryWaitTime" Type="System.Int32" Scope="Application">
+      <Value Profile="(Default)">60</Value>
+    </Setting>
+    <Setting Name="SigningWiki" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">https://osgwiki.com/wiki/Postbuild_Conversion_Signing</Value>
+    </Setting>
+    <Setting Name="InstrumentationPrefixes" Type="System.Collections.Specialized.StringCollection" Scope="Application">
+      <Value Profile="(Default)">&lt;?xml version="1.0" encoding="utf-16"?&gt;
+&lt;ArrayOfString xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"&gt;
+  &lt;string&gt;bbt-instr&lt;/string&gt;
+  &lt;string&gt;coverage&lt;/string&gt;
+  &lt;string&gt;nopogo&lt;/string&gt;
+  &lt;string&gt;pogo\pgi&lt;/string&gt;
+  &lt;string&gt;pgo\pgi&lt;/string&gt;
+&lt;/ArrayOfString&gt;</Value>
+    </Setting>
+    <Setting Name="PrsSignAuthenticodeFormat" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">4.6.2 %OSBUILDTOOLSROOT%\signing\submittoprs.exe -authenticodeCert:{0} -url:"{1}" -displayname:"{2}" {3}</Value>
+    </Setting>
+    <Setting Name="PrsSignFileListFormat" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">{0} -signlist:{1}</Value>
+    </Setting>
+    <Setting Name="PrsSignStrongNameFormat" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">4.6.2 %OSBUILDTOOLSROOT%\signing\submittoprs.exe -strongnameCert:{0} -url:"{1}" -displayname:"{2}"</Value>
+    </Setting>
+    <Setting Name="GenerateSignInfoFiles" Type="System.Boolean" Scope="Application">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="RootPrefixes" Type="System.Collections.Specialized.StringCollection" Scope="Application">
+      <Value Profile="(Default)">&lt;?xml version="1.0" encoding="utf-16"?&gt;
+&lt;ArrayOfString xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"&gt;
+  &lt;string&gt;%OBJECT_ROOT%&lt;/string&gt;
+  &lt;string&gt;%SDXROOT%&lt;/string&gt;
+  &lt;string&gt;%_NTTREE_BAK%.dep&lt;/string&gt;
+  &lt;string&gt;%_NTTREE%&lt;/string&gt;
+&lt;/ArrayOfString&gt;</Value>
+    </Setting>
+    <Setting Name="BinaryRoot" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">%_NTTREE%</Value>
+    </Setting>
+    <Setting Name="BuildConfigs" Type="System.Collections.Specialized.StringCollection" Scope="Application">
+      <Value Profile="(Default)">&lt;?xml version="1.0" encoding="utf-16"?&gt;
+&lt;ArrayOfString xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"&gt;
+  &lt;string&gt;%BUILD_CONFIG_FILE%&lt;/string&gt;
+  &lt;string&gt;%OSBUILDTOOLSROOT%\timebuild\timebuild-merged.config&lt;/string&gt;
+  &lt;string&gt;%OBJECT_ROOT%\%_BuildAlt%\build-exe-merged.config&lt;/string&gt;
+  &lt;string&gt;%RazzleToolPath%\build-default.config&lt;/string&gt;
+&lt;/ArrayOfString&gt;</Value>
+    </Setting>
+    <Setting Name="PrsSignListFileLineFormat" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">{0}|{1}|{2}</Value>
+    </Setting>
+    <Setting Name="RootCertificates" Type="System.Collections.Specialized.StringCollection" Scope="Application">
+      <Value Profile="(Default)">&lt;?xml version="1.0" encoding="utf-16"?&gt;
+&lt;ArrayOfString xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"&gt;
+  &lt;string&gt;testroot.cer&lt;/string&gt;
+  &lt;string&gt;flight-root.cer&lt;/string&gt;
+  &lt;string&gt;OEM_Root_CA.cer&lt;/string&gt;
+  &lt;string&gt;sha2-testroot.cer&lt;/string&gt;
+&lt;/ArrayOfString&gt;</Value>
+    </Setting>
+    <Setting Name="IntermediateCertificates" Type="System.Collections.Specialized.StringCollection" Scope="Application">
+      <Value Profile="(Default)">&lt;?xml version="1.0" encoding="utf-16"?&gt;
+&lt;ArrayOfString xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"&gt;
+  &lt;string&gt;testpca_2020.cer&lt;/string&gt;
+  &lt;string&gt;sha2-intermediate.cer&lt;/string&gt;
+&lt;/ArrayOfString&gt;</Value>
+    </Setting>
+    <Setting Name="RootAndIntermediateCertificatesFolderPath" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">%RazzleToolPath%\builddata\testcerts\RootsIntermediates</Value>
+    </Setting>
+    <Setting Name="TestCertificatesFolderPath" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">%RazzleToolPath%\builddata\testcerts</Value>
+    </Setting>
+    <Setting Name="TestCertificateExpirationWarningDays" Type="System.Int32" Scope="Application">
+      <Value Profile="(Default)">30</Value>
+    </Setting>
+    <Setting name="SigningFilterOptionsFilePath" serializeAs="String">
+      <Value Profile="(Default)">%RazzleToolPath%\signing\delayed\SigningFilterOptions.json</Value>
+    </Setting>
+    <Setting name="ThumbprintsFolderPath" serializeAs="String">
+      <Value Profile="(Default)">%OSBuildToolsRoot%\.machinedata\thumbprints</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

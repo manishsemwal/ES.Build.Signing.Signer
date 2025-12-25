@@ -1,0 +1,17 @@
+[
+  {
+    "KeyCode": "CP-231196",
+    "OperationCode": "SigntoolSignNoVerify",
+    "Parameters": {
+      "FileDigest": "/fd \"SHA256\"",
+      "PageHash": "/NPH",
+      "OpusInfo": "http://www.microsoft.com/windows",
+      "OpusName": "Microsoft Windows",
+      "SkipDigestSignSourceFileHash": "true",
+      "SkipDigestSignDestinationFileHash": "true",
+      "SkipDigestSignTempFileCopy": "true",
+    },
+    "ToolName": "sign",
+    "ToolVersion": "1.0"
+  }
+]

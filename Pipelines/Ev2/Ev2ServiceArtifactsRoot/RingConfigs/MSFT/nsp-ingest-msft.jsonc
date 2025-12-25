@@ -1,0 +1,81 @@
+{
+    "settings": {
+        "subscription": {
+            "name": "Core-ES-Signing-Dev",
+            "id": "3f01c831-e426-4e17-99dd-de39d98c4ead"
+        },
+        "accessMode": "Learning"
+    },
+    "Geographies": [
+        {
+            "Name": "United States",
+            "Regions": [
+                {
+                    "Name": "westus",
+                    "Settings": {
+                        "resources": [
+                            {
+                                // https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/TestCertificateOps/providers/Microsoft.KeyVault/vaults/ic-test-stage/properties
+                                "id": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/TestCertificateOps/providers/Microsoft.KeyVault/vaults/ic-test-stage"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "Name": "westus2",
+                    "Settings": {
+                        "resources": [
+                            {
+                                // https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/keyvault-ic-westus3/providers/Microsoft.KeyVault/vaults/es-ic-ingestion/properties
+                                "id": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/keyvault-ic-westus3/providers/Microsoft.KeyVault/vaults/es-ic-ingestion"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "Name": "westus3",
+                    "Settings": {
+                        "resources": [
+                            {
+                                // https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/Dev_Subscription_Resources/providers/Microsoft.KeyVault/vaults/es-dev-staging/properties
+                                "id": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/Dev_Subscription_Resources/providers/Microsoft.KeyVault/vaults/es-dev-staging"
+                            },
+                            {
+                                // https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/Dev_Subscription_Resources/providers/Microsoft.KeyVault/vaults/es-dev-staging-auth/properties
+                                "id": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/Dev_Subscription_Resources/providers/Microsoft.KeyVault/vaults/es-dev-staging-auth"
+                            },
+                            {
+                                // https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourcegroups/keyvaults-test/providers/microsoft.keyvault/vaults/es-partner-test-intel/properties
+                                "id": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourcegroups/keyvaults-test/providers/microsoft.keyvault/vaults/es-partner-test-intel"
+                            },
+                            {
+                                // https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourcegroups/dev-scaas-us3/providers/microsoft.keyvault/vaults/dev-scaas-us3/properties
+                                "id": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourcegroups/dev-scaas-us3/providers/microsoft.keyvault/vaults/dev-scaas-us3"
+                            },
+                            {
+                                // https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourcegroups/certificateobserver-dev/providers/microsoft.keyvault/vaults/observer-kv1/properties
+                                "id": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourcegroups/certificateobserver-dev/providers/microsoft.keyvault/vaults/observer-kv1"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "Name": "Europe",
+            "Regions": [
+                {
+                    "Name": "westeurope",
+                    "Settings": {
+                        "resources": [
+                            {
+                                // https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/keyvault-fast-westeur/providers/Microsoft.KeyVault/vaults/fast-test-ingest/properties
+                                "id": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/keyvault-fast-westeur/providers/Microsoft.KeyVault/vaults/fast-test-ingest"
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    ]
+}

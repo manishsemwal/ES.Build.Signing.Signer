@@ -1,0 +1,28 @@
+<CertificateInfo>
+  <AlgorithmType>MLDsa65</AlgorithmType>
+  <Architecture>any</Architecture>
+  <Description>Windows Phone App Store - 3rd Party Apps</Description>
+  <EkuType>AppStore_Wpb_Mktplace</EkuType>
+  <Ekus>
+    <EnhancedKeyUsage>
+      <Type>AppStoreWp</Type>
+    </EnhancedKeyUsage>
+    <EnhancedKeyUsage>
+      <Type>AppStoreWpMktplace</Type>
+    </EnhancedKeyUsage>
+    <EnhancedKeyUsage>
+      <Type>Cs</Type>
+    </EnhancedKeyUsage>
+  </Ekus>
+  <HashAlgorithm>Sha384</HashAlgorithm>
+  <RootSubjectName>MLDSA-L5-TSS-SW-Test-Root-CA</RootSubjectName>
+  <IssuerSubjectName>MLDSA-L3-TSS-SW-Test-ICA</IssuerSubjectName>
+  <Subject>
+    <CommonName>Microsoft Corporation</CommonName>
+    <CountryOrRegion>US</CountryOrRegion>
+    <Location>Redmond</Location>
+    <Origin>Microsoft Corporation</Origin>
+    <State>Washington</State>
+  </Subject>
+  <TemplateName>MSITTestCodeSigningSha2Store3rdParty-WP-CS</TemplateName>
+</CertificateInfo>

@@ -1,0 +1,9 @@
+{
+    "instanceUrl": "https://microsoft.visualstudio.com",
+    "projectName": "OS",
+    "areaPath": "OS\\Core\\ES\\BLD-Build\\Tool Benders\\Signing",
+    "iterationPath": "OS\\Future",
+    "notificationAliases": [ "ft_signing@microsoft.com" ],
+    "ignoreBranchName": true,
+    "codebaseName": "ES.Build.Signing.Signer"
+}

@@ -1,0 +1,28 @@
+<CertificateInfo>
+  <AlgorithmType>Sha2</AlgorithmType>
+  <Architecture>any</Architecture>
+  <Description>Microsoft Corp (SHA2)</Description>
+  <EkuType>uap_second_party</EkuType>
+  <Ekus>
+    <EnhancedKeyUsage>
+      <Type>Cs</Type>
+    </EnhancedKeyUsage>
+    <EnhancedKeyUsage>
+      <Type>AppstoreWpOem</Type>
+    </EnhancedKeyUsage>
+    <EnhancedKeyUsage>
+      <Type>AppStore</Type>
+    </EnhancedKeyUsage>
+  </Ekus>
+  <HashAlgorithm>Sha256</HashAlgorithm>
+  <RootSubjectName>Microsoft Testing Root Certificate Authority 2010</RootSubjectName>
+  <IssuerSubjectName>Microsoft Testing PCA 2010</IssuerSubjectName>
+  <Subject>
+    <CommonName>Microsoft Corporation</CommonName>
+    <CountryOrRegion>US</CountryOrRegion>
+    <Location>Redmond</Location>
+    <Origin>Microsoft Corporation</Origin>
+    <State>Washington</State>
+  </Subject>
+  <TemplateName>MSITTestCodeSigningSha2Store2ndParty-WP-WS-CS</TemplateName>
+</CertificateInfo>

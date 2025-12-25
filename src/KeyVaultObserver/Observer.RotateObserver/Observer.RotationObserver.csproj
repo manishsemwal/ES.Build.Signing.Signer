@@ -1,0 +1,40 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<LangVersion>latest</LangVersion>
+		<AzureFunctionsVersion>v4</AzureFunctionsVersion>
+		<UserSecretsId>571d0f62-1b5c-469a-9c0a-e6180ebc4df5</UserSecretsId>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+	<ItemGroup>
+		<PackageReference Include="Azure.Identity" Version="1.13.0-beta.1" />
+		<PackageReference Include="Azure.Messaging.ServiceBus" Version="7.18.1" />
+		<PackageReference Include="Azure.Security.KeyVault.Secrets" Version="4.6.0" />
+		<PackageReference Include="Azure.Storage.Blobs" Version="12.22.0-beta.1" />
+		<PackageReference Include="Microsoft.AspNetCore.Mvc" Version="2.2.0" />
+		<PackageReference Include="Microsoft.Azure.Functions.Extensions" Version="1.1.0" />
+		<PackageReference Include="Microsoft.Azure.Functions.Worker.Extensions.Storage.Queues" Version="5.5.0" />
+		<PackageReference Include="Microsoft.Azure.WebJobs.Extensions.Storage" Version="5.3.1" />
+		<PackageReference Include="Microsoft.Extensions.Configuration.UserSecrets" Version="9.0.0-preview.7.24405.7" />
+		<PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="9.0.0-preview.7.24405.7" />
+		<PackageReference Include="Microsoft.Extensions.Http" Version="9.0.0-preview.7.24405.7" />
+		<PackageReference Include="Microsoft.NET.Sdk.Functions" Version="4.4.1" />
+		<PackageReference Include="Microsoft.Owin" Version="4.2.3-preview.1.23478.1" />
+		<PackageReference Include="Owin" Version="1.0.1" />
+		<PackageReference Include="System.Security.Cryptography.Xml" Version="9.0.0-preview.7.24405.7" />
+		<PackageReference Include="TDK" Version="4.2.0" />
+		<PackageReference Include="TDK.ApplicationInsights" Version="4.2.0" />
+	</ItemGroup>
+	<ItemGroup>
+		<ProjectReference Include="..\Observer.Common\Observer.Common.csproj" />
+	</ItemGroup>
+	<ItemGroup>
+		<None Update="host.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="local.settings.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+			<CopyToPublishDirectory>Never</CopyToPublishDirectory>
+		</None>
+	</ItemGroup>
+</Project>

@@ -1,0 +1,50 @@
+{
+    "Version": "1.0.1",
+    "Owner": "primehot",
+    "AreaPath": "OS\\Core\\ES\\BLD-Build\\CI Execution",
+    "IncidentTeam": "CI Execution DevOps (Prime)",
+    "InstallScenarios": [
+        {
+            "Name": "Test-PME",
+            "SetCertificateType": "Test",
+            "KeyVaultURLs": [
+                "https://pmees-prime-test-kv1.vault.azure.net/",
+                "https://pmees-prime-test-kv2.vault.azure.net/",
+                "https://pmees-prime-test-kv3.vault.azure.net/"
+            ],
+            "StoreName": "My",
+            "StoreLocation": "CurrentUser",
+            "AuthenticationSettings": {
+                "AllowInteractive": "False",
+                "AuthCertStoreName": "Q Secrets",
+                "AuthCertStoreLocation": "CurrentUser",
+                "AuthCertSubjectName": "Prime-SignCertInstaller-Flight.microsoft.com",
+                "ClientID": "95271522-835b-4390-a9d0-a706ced49aba",
+                "TenantName": "pme",
+                "Type": "Certificate"
+            },
+            "InstallDynamicCertChains": "True"
+        },
+        {
+            "Name": "Flight-ESRP-PME",
+            "KeyVaultURLs": [
+                "https://pmees-flight-kv1.vault.azure.net/",
+                "https://pmees-flight-kv2.vault.azure.net/"
+            ],
+            "StoreName": "My",
+            "StoreLocation": "CurrentUser",
+            "MatchCriteria": "SubjectName",
+            "LastUpdateUri": "https://public-lastupdate.azurewebsites.net/certificatelastupdate/esflight.txt",
+            "AuthenticationSettings": {
+                "AllowInteractive": "False",
+                "AuthCertStoreName": "Q Secrets",
+                "AuthCertStoreLocation": "CurrentUser",
+                "AuthCertSubjectName": "Prime-SignCertInstaller-Flight.microsoft.com",
+                "ClientID": "95271522-835b-4390-a9d0-a706ced49aba",
+                "TenantName": "pme",
+                "Type": "Certificate"
+            },
+            "InstallDynamicCertChains": "True"
+        }
+    ]
+}

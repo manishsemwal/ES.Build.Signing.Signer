@@ -1,0 +1,18 @@
+[
+  {
+    "KeyCode": "CP-229746",
+    "OperationCode": "SigntoolSign",
+    "Parameters": {
+      "PageHash": "/NPH",
+      "FileDigest": "/fd SHA1",
+      "OpusInfo": "http://www.microsoft.com/windows",
+      "OpusName": "Microsoft Windows",
+      "TimeStamp": "/tr \"http://rfc3161.gtm.corp.microsoft.com/TSS/HttpTspServer\""
+    }
+  },
+  {
+    "KeyCode": "CP-229746",
+    "OperationCode": "SigntoolVerify",
+    "Parameters": {}
+  }
+]

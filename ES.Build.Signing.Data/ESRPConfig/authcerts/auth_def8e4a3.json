@@ -1,0 +1,17 @@
+{
+    "Version": "1.0.0", //Required, default to latest version
+    "AuthenticationType": "AAD_CERT",
+    // App: defunct
+    "ClientId": "def8e4a3-fbc0-4e24-86d1-28735b955340",
+    "AuthCert": {
+        "SubjectName": "def8e4a3-fbc0-4e24-86d1-28735b955340.microsoft.com",
+        "StoreLocation": "CurrentUser",
+        "StoreName": "My",
+        "SendX5c": true
+    },
+    "RequestSigningCert": {
+        "SubjectName": "def8e4a3-fbc0-4e24-86d1-28735b955340",
+        "StoreLocation": "CurrentUser",
+        "StoreName": "My"
+    }
+}

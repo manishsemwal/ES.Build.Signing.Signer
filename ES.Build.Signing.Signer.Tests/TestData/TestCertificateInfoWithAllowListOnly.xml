@@ -1,0 +1,8 @@
+﻿<CertificateInfo>
+  <FileAllowList>
+    <AllowListFile>
+      <Description>This is a test allow list file.</Description>
+      <File>foo.exe</File>
+    </AllowListFile>
+  </FileAllowList>
+</CertificateInfo>

@@ -1,0 +1,34 @@
+{
+    "Version": "1.0.2",
+    "Owner": "ft_signing_hot",
+    "AreaPath": "OS\\Core\\ES\\BLD-Build\\IDEAS\\Signing",
+    "IncidentTeam": "Windows Build Signing",
+    "IcMLink": "aka.ms/icm",
+    "DocLink": "aka.ms/dochelp",
+    "InstallScenarios": [
+        {
+            "Name": "IntegrationTest",
+            "KeyVaultURLs": [
+                "https://es-dev-staging.vault.azure.net/"
+            ],
+            "StoreName": "ES_Test",
+            "StoreLocation": "CurrentUser",
+            "AuthenticationSettings": {
+                "AuthCertSubjectName": "SignCertInstaller-IntegrationTests.microsoft.com",
+                "AuthCertLocations": [
+                    {
+                        "AuthCertStoreLocation": "CurrentUser",
+                        "AuthCertStoreName": "My"
+                    },
+                    {
+                        "AuthCertStoreLocation": "LocalMachine",
+                        "AuthCertStoreName": "My"
+                    }
+                ],
+                "ClientID": "ded7f29b-e858-49e7-ba58-6f5befcd905a",
+                "TenantName": "microsoft",
+                "Type": "Certificate"
+            }
+        }
+    ]
+}

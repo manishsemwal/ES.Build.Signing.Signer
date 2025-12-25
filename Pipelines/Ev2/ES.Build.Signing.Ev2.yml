@@ -1,0 +1,173 @@
+#################################################################################
+#                               OneBranch Pipelines                             #
+# This pipeline was created by EasyStart from a sample located at:              #
+#   https://aka.ms/obpipelines/easystart/samples                                #
+# Documentation:  https://aka.ms/obpipelines                                    #
+# Yaml Schema:    https://aka.ms/obpipelines/yaml/schema                        #
+# Retail Tasks:   https://aka.ms/obpipelines/tasks                              #
+# Support:        https://aka.ms/onebranchsup                                   #
+#################################################################################
+
+trigger: none  # https://aka.ms/obpipelines/triggers
+
+# global parameteres are configured here and show up in AzDO UI in build queue time. Required for MSBuild and .NET.
+# learn more at https://aka.ms/obpipelines/parameters
+# parameters:
+# - name: 'debug'
+#  displayName: 'Enable debug output'
+#  type: boolean
+#  default: false
+
+variables:
+  CDP_DEFINITION_BUILD_COUNT: $[counter('', 0)]  # needed for onebranch.pipeline.version task https://aka.ms/obpipelines/versioning
+  WindowsContainerImage: 'onebranch.azurecr.io/windows/ltsc2019/vse2022:latest' # Docker image which is used to build the project https://aka.ms/obpipelines/containers
+
+  ### Specify container image and other global variables in this section! ###
+  # https://aka.ms/obpipelines/variables
+
+resources:
+  repositories:
+  - repository: templates
+    type: git
+    name: OneBranch.Pipelines/GovernedTemplates
+    ref: refs/heads/main
+
+parameters:
+- name: 'rings'
+  displayName: 'Deployment Rings - See https://ev2docs.azure.net/features/rollout-orchestration/progression.html#select-rings-in-rollout'
+  type: string
+  default: 'rings(*)'
+
+- name: 'rolloutType'
+  displayName: 'SDP rollout type'
+  type: string
+  default: 'normal'
+  values:
+    - normal
+    - emergency
+    - globaloutage
+
+- name: 'overrideManagedValidationDuration'
+  displayName: 'Override standard SDP duration?'
+  type: boolean
+  default: false 
+
+- name: 'managedValidationDurationInHours'
+  displayName: 'Override standard SDP duration (in hours)'
+  type: number
+  default: 0
+
+- name: 'icmIncidentId'
+  displayName: 'IcM Incident Id'
+  type: number
+  default: 0
+
+- name: 'forceArtifacts'
+  displayName: 'Force Artifact Registration?'
+  type: boolean
+  default: false 
+
+extends:
+  template: v2/OneBranch.Official.CrossPlat.yml@templates
+  parameters:
+    ev2ManagedSdpRolloutConfig:
+      rolloutType: ${{parameters.rolloutType}}
+      overrideManagedValidationDuration: ${{parameters.overrideManagedValidationDuration}} 
+      managedValidationOverrideDurationInHours: ${{parameters.managedValidationDurationInHours}} 
+      icmIncidentId: ${{parameters.icmIncidentId}}
+
+    stages:
+    - stage: 'Build_Stage'
+      displayName: 'Build Stage'
+      jobs:
+      - job: Build
+        displayName: 'Build'
+        pool:          
+          type: windows # read more about custom job types at https://aka.ms/obpipelines/yaml/jobs  
+        variables:
+          ob_outputDirectory: $(Build.SourcesDirectory)/Pipelines
+          bicepConverter: $(Build.SourcesDirectory)/Pipelines/Ev2/Ev2ServiceArtifactsRoot/BicepToArmConverter/BicepToArmConverter.csproj
+        steps:       
+
+        # Required initial task by PackageES.
+        - task: UseDotNet@2
+          continueOnError: true
+          inputs:
+            packageType: 'sdk'
+            useGlobalJson: false
+            version: '8.x'
+            performMultiLevelLookup: true
+
+        - task: DotNetCoreCLI@2
+          displayName: 'Build'
+          inputs:
+            command: 'build'
+            projects: '$(bicepConverter)'
+
+        - task: onebranch.pipeline.signing@1
+          displayName: 'Sign output'
+          inputs:
+            command: 'sign'
+            signing_environment: 'azure-ado'
+            files_to_sign: '**/*.exe;**/*.dll;**/*.ps1;**/*.psm1'
+            search_root: '$(Build.SourcesDirectory)/Pipelines'
+
+        - task: CmdLine@2
+          displayName: '[Malkier] DIR Pipelines directory'
+          inputs:
+            script: |
+              cd /d $(Build.SourcesDirectory)/Pipelines
+              dir /b /a /s
+    # Test
+    - stage: 'TEST_Managed_SDP_NSP'
+      displayName: 'TEST: Managed SDP'
+      variables:
+        ob_release_environment: TEST
+      jobs:
+      - job: TEST_NSP_Deploy
+        displayName: 'TEST_NSP_Deploy'
+        pool:          
+          type: release # read more about custom job types at https://aka.ms/obpipelines/yaml/jobs        
+        steps:       
+          - download: current
+          - task: vsrm-ev2.ev2-rollout.ev2-rollout-task.Ev2RARollout@2
+            displayName: 'Ev2 Managed SDP Rollout'
+            inputs:
+              EndpointProviderType: Ev2Endpoint
+              ConnectedServiceName: Ev2-Core-ES-Signing-Dev
+              TaskAction: RegisterAndRollout
+              SkipRegistrationIfExists: false
+              ArtifactsVersionOverride: $(Build.BuildNumber)
+              ForceRegistration: ${{parameters.forceArtifacts}}
+              ServiceRootPath: $(Pipeline.Workspace)/drop_Build_Stage_Build/Ev2/Ev2ServiceArtifactsRoot
+              RolloutSpecPath: $(Pipeline.Workspace)/drop_Build_Stage_Build/Ev2/Ev2ServiceArtifactsRoot/RolloutSpecs/nsp.RolloutSpec.jsonc
+              StageMapName: 'Microsoft.ES.Build.Signing.NonProd'
+              Select: ${{parameters.rings}}
+
+    # Prod
+    - stage: 'Prod_Managed_SDP_NSP'
+      displayName: 'Prod: Managed SDP'
+      variables:
+        ob_release_environment: Production
+      jobs:
+      - job: Prod_NSP_Deploy
+        displayName: 'Prod_NSP_Deploy'
+        pool:          
+          type: release # read more about custom job types at https://aka.ms/obpipelines/yaml/jobs        
+        steps:       
+          - download: current
+          - task: vsrm-ev2.ev2-rollout.ev2-rollout-task.Ev2RARollout@2
+            displayName: 'Ev2 Managed SDP Rollout'
+            inputs:
+              EndpointProviderType: ApprovalService
+              ApprovalServiceEnvironment: Production
+              TaskAction: RegisterAndRollout
+              SkipRegistrationIfExists: false
+              ArtifactsVersionOverride: $(Build.BuildNumber)
+              ForceRegistration: ${{parameters.forceArtifacts}}
+              ServiceRootPath: $(Pipeline.Workspace)/drop_Build_Stage_Build/Ev2/Ev2ServiceArtifactsRoot
+              RolloutSpecPath: $(Pipeline.Workspace)/drop_Build_Stage_Build/Ev2/Ev2ServiceArtifactsRoot/RolloutSpecs/nsp.RolloutSpec.jsonc
+              StageMapName: 'Microsoft.ES.Build.Signing.Prod'
+              Select: ${{parameters.rings}}
+
+## For info and instructions on CloudTest, see https://aka.ms/obpipelines/cloudtest

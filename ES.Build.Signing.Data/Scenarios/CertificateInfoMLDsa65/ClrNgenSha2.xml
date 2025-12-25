@@ -1,0 +1,25 @@
+<CertificateInfo>
+  <AlgorithmType>MLDsa65</AlgorithmType>
+  <Architecture>any</Architecture>
+  <Description>Microsoft Code Signing NGEN (SHA2)</Description>
+  <EkuType>clr_ngen</EkuType>
+  <Ekus>
+    <EnhancedKeyUsage>
+      <Type>Cs</Type>
+    </EnhancedKeyUsage>
+    <EnhancedKeyUsage>
+      <Type>DynamicCodeGen</Type>
+    </EnhancedKeyUsage>
+  </Ekus>
+  <HashAlgorithm>Sha384</HashAlgorithm>
+  <RootSubjectName>MLDSA-L5-TSS-SW-Test-Root-CA</RootSubjectName>
+  <IssuerSubjectName>MLDSA-L3-TSS-SW-Test-ICA</IssuerSubjectName>
+  <Subject>
+    <CommonName>Microsoft Dynamic Code Publisher</CommonName>
+    <CountryOrRegion>US</CountryOrRegion>
+    <Location>Redmond</Location>
+    <Origin>Microsoft Corporation</Origin>
+    <State>Washington</State>
+  </Subject>
+  <TemplateName>MSITDynamicCodeSignerSHA2-CS</TemplateName>
+</CertificateInfo>

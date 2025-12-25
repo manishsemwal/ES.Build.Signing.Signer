@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>Library</OutputType>
+		<AssemblyName>Build.Signing.Razzle</AssemblyName>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Autofac" Version="4.9.2" />
+		<PackageReference Include="Microsoft.Diagnostics.Tracing.EventSource.Redist" Version="6.0.0" />
+		<PackageReference Include="Microsoft.EsrpClient.Contract" Version="1.2.87" />
+		<PackageReference Include="Microsoft.Extensions.FileSystemGlobbing" Version="9.0.5" />
+		<PackageReference Include="Microsoft.Internal.Windows.Tools.ToolLocationTransformerLib" Version="1.2.0" ExcludeAssets="Compile" />
+		<Reference Include="ToolLocationTransformerLib">
+			<HintPath>$(NuGetPackageRoot)\Microsoft.Internal.Windows.Tools.ToolLocationTransformerLib\1.2.0\lib\netstandard21\ToolLocationTransformerLib.dll</HintPath>
+		</Reference>
+	</ItemGroup>
+
+	<ItemGroup>
+	  <ProjectReference Include="..\Build.Common.OsgTools\Build.Common.OsgTools.csproj" />
+	  <ProjectReference Include="..\Build.Signing\Build.Signing.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <Reference Include="System.DirectoryServices" />
+	</ItemGroup>
+
+</Project>

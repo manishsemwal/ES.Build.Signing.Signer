@@ -1,0 +1,985 @@
+<ArrayOfScenario xmlns="http://schemas.datacontract.org/2004/07/Microsoft.Build.Signing" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+            <a:string>KitSha2</a:string>
+        </CertificateInfos>
+        <EkuType>Kit</EkuType>
+        <Hash>Page</Hash>
+        <Name>WindowsKitsPage</Name>
+    </Scenario>
+
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+            <a:string>WhdvKitSha2</a:string>
+        </CertificateInfos>
+        <EkuType>whdv</EkuType>
+        <Hash>File</Hash>
+        <Name>WHDVWindowsKitsSha2</Name>
+    </Scenario>
+
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+            <a:string>WhdvKitSha2</a:string>
+        </CertificateInfos>
+        <EkuType>whdv</EkuType>
+        <Hash>Page</Hash>
+        <Name>WhdvPage</Name>
+    </Scenario>
+
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+            <a:string>WhdvKitSha2</a:string>
+        </CertificateInfos>
+        <EkuType>whdv</EkuType>
+        <Hash>Page</Hash>
+        <Name>WhdvBioIum</Name>
+        <SignedAttributes xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+            <a:string>1.3.6.1.4.1.311.10.3.37 1</a:string>
+            <a:string>1.3.6.1.4.1.311.10.3.41 1</a:string>
+        </SignedAttributes>
+    </Scenario>
+
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+            <a:string>WhdvKitSha2</a:string>
+        </CertificateInfos>
+        <EkuType>whdv</EkuType>
+        <Hash>Page</Hash>
+        <Name>WhdvIum</Name>
+        <SignedAttributes xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+            <a:string>1.3.6.1.4.1.311.10.3.37 1</a:string>
+        </SignedAttributes>
+    </Scenario>
+
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+            <a:string>WhdvKitSha2</a:string>
+        </CertificateInfos>
+        <EkuType>whdv</EkuType>
+        <Hash>Page</Hash>
+        <Name>WhdvBio</Name>
+        <SignedAttributes xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+            <a:string>1.3.6.1.4.1.311.10.3.41 1</a:string>
+        </SignedAttributes>
+    </Scenario>
+
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+          <a:string>WhdvKitSha2</a:string>
+        </CertificateInfos>
+        <EkuType>Whdv</EkuType>
+        <Hash>File</Hash>
+        <Name>WindowsKitsPublisherSha2</Name>
+     </Scenario>
+
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+          <a:string>3rdParty</a:string>
+        </CertificateInfos>
+        <EkuType>3rdParty</EkuType>
+        <Hash>File</Hash>
+        <Name>Win3rdPartyComp</Name>
+     </Scenario>
+
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+            <a:string>KitSha2</a:string>
+        </CertificateInfos>
+        <EkuType>Kit</EkuType>
+        <Hash>File</Hash>
+        <Name>WindowsKits</Name>
+    </Scenario>
+
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+            <a:string>HalSha2</a:string>
+        </CertificateInfos>
+        <EkuType>Tphal</EkuType>
+        <Hash>File</Hash>
+        <Name>ThirdPartyHalExtension</Name>
+    </Scenario>
+
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <ArchitectureCertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+            <a:KeyValueOfstringArrayOfstringty7Ep6D1>
+                <a:Key>arm</a:Key>
+                <a:Value>
+                    <a:string>WscvArmSha2</a:string>
+                </a:Value>
+            </a:KeyValueOfstringArrayOfstringty7Ep6D1>
+        </ArchitectureCertificateInfos>
+        <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+            <a:string>WscvSha2</a:string>
+        </CertificateInfos>
+        <EkuType>wscv_socdriver</EkuType>
+        <Hash>Page</Hash>
+        <Name>WindowsSOCDriverPagehash</Name>
+    </Scenario>
+
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <ArchitectureCertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+            <a:KeyValueOfstringArrayOfstringty7Ep6D1>
+                <a:Key>arm</a:Key>
+                <a:Value>
+                    <a:string>WscvArmSha2</a:string>
+                </a:Value>
+            </a:KeyValueOfstringArrayOfstringty7Ep6D1>
+        </ArchitectureCertificateInfos>
+        <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+            <a:string>WscvSha2</a:string>
+        </CertificateInfos>
+        <EkuType>wscv_socdriver</EkuType>
+        <Hash>File</Hash>
+        <Name>WindowsSOCDriver</Name>
+    </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>WscvAppstore</a:string>
+    </CertificateInfos>
+    <EkuType>wscvappstore</EkuType>
+    <Hash>File</Hash>
+    <Name>WindowsSystemComponentAppStore</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <ArchitectureCertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:KeyValueOfstringArrayOfstringty7Ep6D1>
+        <a:Key>arm</a:Key>
+        <a:Value>
+          <a:string>WscvArmSha2</a:string>
+        </a:Value>
+      </a:KeyValueOfstringArrayOfstringty7Ep6D1>
+    </ArchitectureCertificateInfos>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>WscvSha2</a:string>
+    </CertificateInfos>
+    <EkuType>wscv</EkuType>
+    <Hash>File</Hash>
+    <Name>WindowsSystemComponent</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>WscvSha2</a:string>
+    </CertificateInfos>
+    <EkuType>wscv</EkuType>
+    <Hash>File</Hash>
+    <Name>WindowsSystemComponentFlightSetupAuthorized</Name>
+    <SignedAttributes xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+        <a:string>1.3.6.1.4.1.311.10.3.27 1</a:string>
+    </SignedAttributes>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>WscvSha2p7</a:string>
+    </CertificateInfos>
+    <EkuType>wscvp7</EkuType>
+    <Hash>Block</Hash>
+    <Name>WindowsSystemComponentP7</Name>
+  </Scenario>
+  
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>SBOMSha2</a:string>
+    </CertificateInfos>
+    <EkuType>SBOM</EkuType>
+    <Hash>File</Hash>
+    <Name>SBOM</Name>
+    <SigningTool>CoseSignTool</SigningTool>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>PlatformManifest</a:string>
+    </CertificateInfos>
+    <EkuType>PlatformManifest</EkuType>
+    <Hash>Block</Hash>
+    <Name>PlatformManifest</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>WscvMSCorpSysAppSha2</a:string>
+    </CertificateInfos>
+    <EkuType>Wscv_MSCorpSystemApp</EkuType>
+    <Hash>File</Hash>
+    <Name>WscvMSCorpSystemApp</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>WscvMSCorpSysAppSha2</a:string>
+    </CertificateInfos>
+    <EkuType>Wscv_MSCorpSystemApp</EkuType>
+    <Hash>Page</Hash>
+    <Name>WscvMSCorpSystemAppPageHash</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <ArchitectureCertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:KeyValueOfstringArrayOfstringty7Ep6D1>
+        <a:Key>arm</a:Key>
+        <a:Value>
+          <a:string>SlsArmSha2</a:string>
+        </a:Value>
+      </a:KeyValueOfstringArrayOfstringty7Ep6D1>
+    </ArchitectureCertificateInfos>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>SlsSha2</a:string>
+    </CertificateInfos>
+    <EkuType>sls</EkuType>
+    <Hash>File</Hash>
+    <Name>WindowsLicenses</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <ArchitectureCertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:KeyValueOfstringArrayOfstringty7Ep6D1>
+        <a:Key>arm</a:Key>
+        <a:Value>
+          <a:string>SlsArmSha2</a:string>
+        </a:Value>
+      </a:KeyValueOfstringArrayOfstringty7Ep6D1>
+    </ArchitectureCertificateInfos>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>SlsSha2</a:string>
+    </CertificateInfos>
+    <EkuType>pkc</EkuType>
+    <Hash>File</Hash>
+    <Name>WindowsLicensesPKeyConfig</Name>
+  </Scenario>
+
+
+  <!-- This SHA1 scenario should no longer be used. If for some reason its absense breaks a build, undo
+      the comment and investigate
+  <Scenario>
+    <Algorithm>Sha1</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>WscvSha1</a:string>
+    </CertificateInfos>
+    <EkuType>wscv</EkuType>
+    <Hash>File</Hash>
+    <Name>WindowsSystemComponentSha1</Name>
+  </Scenario>
+  -->
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <ArchitectureCertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:KeyValueOfstringArrayOfstringty7Ep6D1>
+        <a:Key>arm</a:Key>
+        <a:Value>
+          <a:string>WscvArmSha2</a:string>
+        </a:Value>
+      </a:KeyValueOfstringArrayOfstringty7Ep6D1>
+    </ArchitectureCertificateInfos>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>WscvSha2</a:string>
+    </CertificateInfos>
+    <EkuType>wscv</EkuType>
+    <Hash>Page</Hash>
+    <Name>WindowsSystemComponentPagehash</Name>
+  </Scenario>
+
+    <!-- This scenario shouldn't be used anymore except by some non-OS-branch tools.
+      Will gather telemetry bassed on usage and then remove once tool references are gone.
+   -->
+    <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>WscvSha2</a:string>
+    </CertificateInfos>
+    <EkuType>wscv</EkuType>
+    <Hash>File</Hash>
+    <Name>WindowsSystemComponentDualSigned</Name>
+  </Scenario>
+
+  <!-- This scenario shouldn't be used anymore except by some non-OS-branch tools.
+      Will gather telemetry bassed on usage and then remove once tool references are gone.
+   -->
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+            <a:string>WscvSha2</a:string>
+        </CertificateInfos>
+        <EkuType>wscv</EkuType>
+        <Hash>Page</Hash>
+        <Name>WindowsSystemComponentDualSignedPageHash</Name>
+    </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>AppStoreSha2</a:string>
+    </CertificateInfos>
+    <EkuType>AppStore</EkuType>
+    <Hash>Block</Hash>
+    <Name>AppStoreSha2</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>AppStoreSkypeSha2</a:string>
+    </CertificateInfos>
+    <EkuType>AppStore_skype</EkuType>
+    <Hash>Block</Hash>
+    <Name>AppStoreSkypeSha2</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>ElamSha2</a:string>
+    </CertificateInfos>
+    <EkuType>Elam</EkuType>
+    <Hash>File</Hash>
+    <Name>EarlyLaunchAntiMalware</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>HalSha2</a:string>
+    </CertificateInfos>
+    <EkuType>Hal</EkuType>
+    <Hash>File</Hash>
+    <Name>HalExtension</Name>
+  </Scenario>
+
+  <!--
+    This SHA1 scenario should no longer be used. If for some reason its absense breaks a build, undo
+    the comment and investigate.
+  <Scenario>
+    <Algorithm>Sha1</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>CsSha1</a:string>
+    </CertificateInfos>
+    <EkuType>Cs</EkuType>
+    <Hash>File</Hash>
+    <Name>MicrosoftCorporationSha1</Name>
+  </Scenario>
+  -->
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>CsSha2</a:string>
+    </CertificateInfos>
+    <EkuType>Cs</EkuType>
+    <Hash>File</Hash>
+    <Name>MicrosoftCorporation</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>CsSha2</a:string>
+    </CertificateInfos>
+    <EkuType>Cs</EkuType>
+    <Hash>File</Hash>
+    <Name>MicrosoftCorporationDualSigned</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>CsSha2</a:string>
+    </CertificateInfos>
+    <EkuType>Cs</EkuType>
+    <Hash>Page</Hash>
+    <Name>MicrosoftCorporationPageHash</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>CsSha2</a:string>
+    </CertificateInfos>
+    <EkuType>Cs</EkuType>
+    <Hash>Block</Hash>
+    <Name>MicrosoftCorporationBlockHash</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>CsSha2</a:string>
+    </CertificateInfos>
+    <EkuType>Cs</EkuType>
+    <Hash>Page</Hash>
+    <Name>MicrosoftCorporationDualSignedPageHash</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>CsSha2</a:string>
+    </CertificateInfos>
+    <EkuType>Cs</EkuType>
+    <Hash>File</Hash>
+    <Name>MicrosoftCorporationInternalContentForArm</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>OpcVsixSha2</a:string>
+    </CertificateInfos>
+    <EkuType>Opc</EkuType>
+    <Hash>File</Hash>
+    <Name>OpcVsix</Name>
+    <SigningTool>VsixSignTool</SigningTool>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>NugetSha2</a:string>
+    </CertificateInfos>
+    <EkuType>Nuget</EkuType>
+    <Hash>File</Hash>
+    <Name>Nuget</Name>
+    <SigningTool>Nuget</SigningTool>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>TrustedAppSha2</a:string>
+    </CertificateInfos>
+    <EkuType>TrustedApp</EkuType>
+    <Hash>Page</Hash>
+    <Name>TrustedApp</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>TrustedAppUnsecuredSha2</a:string>
+    </CertificateInfos>
+    <EkuType>TrustedAppUnsecured</EkuType>
+    <Hash>Page</Hash>
+    <Name>TrustedAppUnsecured</Name>
+  </Scenario>
+
+    <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>TrustedAppPrivilegedSha2</a:string>
+    </CertificateInfos>
+    <EkuType>TrustedAppPrivileged</EkuType>
+    <Hash>Page</Hash>
+    <Name>TrustedAppPrivileged</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>TrustedAppSKExtensionSha2</a:string>
+    </CertificateInfos>
+    <EkuType>TrustedAppSKExtension</EkuType>
+    <Hash>Page</Hash>
+    <Name>TrustedAppSKExtension</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <ArchitectureCertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:KeyValueOfstringArrayOfstringty7Ep6D1>
+        <a:Key>arm</a:Key>
+        <a:Value>
+          <a:string>WscvArmSha2</a:string>
+        </a:Value>
+      </a:KeyValueOfstringArrayOfstringty7Ep6D1>
+    </ArchitectureCertificateInfos>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>WscvSha2</a:string>
+    </CertificateInfos>
+    <EkuType>wscv</EkuType>
+    <Hash>File</Hash>
+    <Name>WindowsSystemComponentSoCPartner</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <ArchitectureCertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:KeyValueOfstringArrayOfstringty7Ep6D1>
+        <a:Key>arm</a:Key>
+        <a:Value>
+          <a:string>WscvArmSha2</a:string>
+        </a:Value>
+      </a:KeyValueOfstringArrayOfstringty7Ep6D1>
+    </ArchitectureCertificateInfos>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>WscvSha2</a:string>
+    </CertificateInfos>
+    <EkuType>wscv</EkuType>
+    <Hash>Page</Hash>
+    <Name>WindowsSystemComponentSoCPartnerPagehash</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <ArchitectureCertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:KeyValueOfstringArrayOfstringty7Ep6D1>
+        <a:Key>arm</a:Key>
+        <a:Value>
+          <a:string>AmpplArmSha2</a:string>
+        </a:Value>
+      </a:KeyValueOfstringArrayOfstringty7Ep6D1>
+    </ArchitectureCertificateInfos>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>AmpplSha2</a:string>
+    </CertificateInfos>
+    <EkuType>amppl</EkuType>
+    <Hash>Page</Hash>
+    <Name>AntiMalwareProtectedProcessLight</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <ArchitectureCertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:KeyValueOfstringArrayOfstringty7Ep6D1>
+        <a:Key>arm</a:Key>
+        <a:Value>
+          <a:string>TcbppArmSha2</a:string>
+        </a:Value>
+      </a:KeyValueOfstringArrayOfstringty7Ep6D1>
+    </ArchitectureCertificateInfos>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>TcbppSha2</a:string>
+    </CertificateInfos>
+    <EkuType>Tcbpp</EkuType>
+    <Hash>Page</Hash>
+    <Name>TCBProtectedProcess</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <ArchitectureCertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:KeyValueOfstringArrayOfstringty7Ep6D1>
+        <a:Key>arm</a:Key>
+        <a:Value>
+          <a:string>TcbpplArmSha2</a:string>
+        </a:Value>
+      </a:KeyValueOfstringArrayOfstringty7Ep6D1>
+    </ArchitectureCertificateInfos>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>TcbpplSha2</a:string>
+    </CertificateInfos>
+    <EkuType>tcbppl</EkuType>
+    <Hash>Page</Hash>
+    <Name>TCBProtectedProcessLight</Name>
+  </Scenario>
+
+    <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>TcbppCsWpSha2</a:string>
+    </CertificateInfos>
+    <EkuType>Tcb_pp_cs_wp</EkuType>
+    <Hash>File</Hash>
+    <Name>TCBProtectedProcessCsWP</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <ArchitectureCertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:KeyValueOfstringArrayOfstringty7Ep6D1>
+        <a:Key>arm</a:Key>
+        <a:Value>
+          <a:string>WppArmSha2</a:string>
+        </a:Value>
+      </a:KeyValueOfstringArrayOfstringty7Ep6D1>
+    </ArchitectureCertificateInfos>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>WppSha2</a:string>
+    </CertificateInfos>
+    <EkuType>Wpp</EkuType>
+    <Hash>Page</Hash>
+    <Name>WindowsProtectedProcess</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <ArchitectureCertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:KeyValueOfstringArrayOfstringty7Ep6D1>
+        <a:Key>arm</a:Key>
+        <a:Value>
+          <a:string>WpplArmSha2</a:string>
+        </a:Value>
+      </a:KeyValueOfstringArrayOfstringty7Ep6D1>
+    </ArchitectureCertificateInfos>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>WpplSha2</a:string>
+    </CertificateInfos>
+    <EkuType>Wppl</EkuType>
+    <Hash>Page</Hash>
+    <Name>WindowsProtectedProcessLight</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>WtpacSha2</a:string>
+    </CertificateInfos>
+    <EkuType>Wtpac</EkuType>
+    <Hash>File</Hash>
+    <Name>WindowsThirdPartyApplicationComponent</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>CsSha2</a:string>
+    </CertificateInfos>
+    <EkuType>Wss</EkuType>
+    <Hash>File</Hash>
+    <Name>WindowsStoreSetup</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>WpStore1CsSha2</a:string>
+    </CertificateInfos>
+    <EkuType>appstore_wpb_ms</EkuType>
+    <Hash>Block</Hash>
+    <Name>AppStorewpbmsSha2</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>WpStore3CsSha2</a:string>
+    </CertificateInfos>
+    <EkuType>appstore_wpb_mktplace</EkuType>
+    <Hash>Block</Hash>
+    <Name>AppStorewpbmktplaceSha2</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>WpStore2CsSha2</a:string>
+    </CertificateInfos>
+    <EkuType>appstore_wpb_oem</EkuType>
+    <Hash>Block</Hash>
+    <Name>AppStorewpboemSha2</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>TcbpplWpSha2</a:string>
+    </CertificateInfos>
+    <EkuType>tcb_ppl_cs_wp</EkuType>
+    <Hash>File</Hash>
+    <Name>TCBProtectedProcessLightWPFileHash</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>PplWpSha2</a:string>
+    </CertificateInfos>
+    <EkuType>ppl_cs_wp</EkuType>
+    <Hash>File</Hash>
+    <Name>ProtectedProcessLightWPFileHash</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>CsWp2Sha2</a:string>
+    </CertificateInfos>
+    <EkuType>cs_wp2</EkuType>
+    <Hash>File</Hash>
+    <Name>CSWP2FileHash</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>WscvWpSha2</a:string>
+    </CertificateInfos>
+    <EkuType>wscv_wp</EkuType>
+    <Hash>File</Hash>
+    <Name>WscvWpFileHash</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>WscvWpSha2</a:string>
+    </CertificateInfos>
+    <EkuType>wscv_wp</EkuType>
+    <Hash>Page</Hash>
+    <Name>WscvWpPageHash</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>HalWpSha2</a:string>
+    </CertificateInfos>
+    <EkuType>hal_wp</EkuType>
+    <Hash>File</Hash>
+    <Name>HalWP</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>UapFirstSha2</a:string>
+    </CertificateInfos>
+    <EkuType>uap_first_party</EkuType>
+    <Hash>Block</Hash>
+    <Name>UapFirstParty</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>UapSecondSha2</a:string>
+    </CertificateInfos>
+    <EkuType>uap_second_party</EkuType>
+    <Hash>Block</Hash>
+    <Name>UapSecondParty</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>UapThirdSha2</a:string>
+    </CertificateInfos>
+    <EkuType>uap_third_party</EkuType>
+    <Hash>Block</Hash>
+    <Name>UapThirdParty</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>UapFirstPplSha2</a:string>
+    </CertificateInfos>
+    <EkuType>uap_first_party_ppl</EkuType>
+    <Hash>Block</Hash>
+    <Name>UapFirstPartyPPL</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>UapSecondPplSha2</a:string>
+    </CertificateInfos>
+    <EkuType>uap_second_party_ppl</EkuType>
+    <Hash>Block</Hash>
+    <Name>UapSecondPartyPPL</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>UapThirdPplSha2</a:string>
+    </CertificateInfos>
+    <EkuType>uap_third_party_ppl</EkuType>
+    <Hash>Block</Hash>
+    <Name>UapThirdPartyPPL</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>CsSha2</a:string>
+    </CertificateInfos>
+    <EkuType>wss_preprod</EkuType>
+    <Hash>File</Hash>
+    <Name>WindowsUpdateBox</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>PPISha2</a:string>
+    </CertificateInfos>
+    <EkuType>ppi</EkuType>
+    <Hash>File</Hash>
+    <Name>SurfaceHubSystemComponent</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>ClrNgenSha2</a:string>
+    </CertificateInfos>
+    <EkuType>clr_ngen</EkuType>
+    <Hash>File</Hash>
+    <Name>ClrNgen</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>ClrNgenSha2</a:string>
+    </CertificateInfos>
+    <EkuType>clr_ngen</EkuType>
+    <Hash>Page</Hash>
+    <Name>ClrNgenPageHash</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <ArchitectureCertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:KeyValueOfstringArrayOfstringty7Ep6D1>
+        <a:Key>arm</a:Key>
+        <a:Value>
+          <a:string>TcbppArmSha2</a:string>
+        </a:Value>
+      </a:KeyValueOfstringArrayOfstringty7Ep6D1>
+    </ArchitectureCertificateInfos>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>IumTcbppSha2</a:string>
+    </CertificateInfos>
+    <EkuType>IumTcbpp</EkuType>
+    <Hash>Page</Hash>
+    <Name>IUMTCBProtectedProcess</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>IumTcbppSha2</a:string>
+    </CertificateInfos>
+    <EkuType>IumTcbpp</EkuType>
+    <Hash>Page</Hash>
+    <Name>IUMTCBProtectedProcessFlightSetupAuthorized</Name>
+    <SignedAttributes xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+        <a:string>1.3.6.1.4.1.311.10.3.27 1</a:string>
+    </SignedAttributes>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <ArchitectureCertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:KeyValueOfstringArrayOfstringty7Ep6D1>
+        <a:Key>arm</a:Key>
+        <a:Value>
+          <a:string>IumppArmSha2</a:string>
+        </a:Value>
+      </a:KeyValueOfstringArrayOfstringty7Ep6D1>
+    </ArchitectureCertificateInfos>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>IumppSha2</a:string>
+    </CertificateInfos>
+    <EkuType>Iumpp</EkuType>
+    <Hash>Page</Hash>
+    <Name>IUMProtectedProcess</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>WpOemSha2</a:string>
+    </CertificateInfos>
+    <EkuType>wp_oem</EkuType>
+    <Hash>File</Hash>
+    <Name>WpOem</Name>
+  </Scenario>
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>WpOemSha2</a:string>
+    </CertificateInfos>
+    <EkuType>wp_oem</EkuType>
+    <Hash>Page</Hash>
+    <Name>WpOemPageHash</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>WscvOobSha2</a:string>
+    </CertificateInfos>
+    <EkuType>WscvOob</EkuType>
+    <Hash>File</Hash>
+    <Name>WindowsOutOfBand</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>WscvDevToolSha2</a:string>
+    </CertificateInfos>
+    <EkuType>WscvDevTool</EkuType>
+    <Hash>File</Hash>
+    <Name>WindowsDevTool</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>CsSha2</a:string>
+    </CertificateInfos>
+    <EkuType>WinCloud</EkuType>
+    <Hash>File</Hash>
+    <Name>WindowsCloud</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Ecc</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>DrtmEcc</a:string>
+    </CertificateInfos>
+    <EkuType>drtm</EkuType>
+    <Hash>File</Hash>
+    <Name>Drtm</Name>
+  </Scenario>
+
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>WscvSha2</a:string>
+    </CertificateInfos>
+    <EkuType>azcatalog</EkuType>
+    <Hash>File</Hash>
+    <Name>AzCatlog</Name>
+  </Scenario>
+  
+  <Scenario>
+    <Algorithm>Sha2</Algorithm>
+    <!-- use wscvsha2 for test signing until we determine if we need a test cert for this -->
+    <CertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>WscvSha2</a:string>
+    </CertificateInfos>
+    <EkuType>osbuildtools</EkuType>
+    <Hash>File</Hash>
+    <Name>OsBuildTools</Name>
+  </Scenario>  
+
+</ArrayOfScenario>

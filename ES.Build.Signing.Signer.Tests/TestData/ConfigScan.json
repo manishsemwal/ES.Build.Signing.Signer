@@ -1,0 +1,7 @@
+{
+    //preprod - https://ess-gateway-ppe.trafficmanager.net/api/v1/
+    //prod - https://api.esrp.microsoft.com/api/v1/
+	"EsrpApiBaseUri":"https://api.esrp.microsoft.com/api/v1/",
+	"EsrpSessionTimeoutInSec":3600,
+	"Parameters":{}
+}

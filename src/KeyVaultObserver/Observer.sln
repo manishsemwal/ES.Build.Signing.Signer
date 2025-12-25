@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.32126.317
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Observer.RotationObserver", "Observer.RotateObserver\Observer.RotationObserver.csproj", "{658F7015-D205-4B73-B134-26D14502E163}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Observer.ObserverChainUpdater", "Observer.ObserverChainUpdater\Observer.ObserverChainUpdater.csproj", "{9D8718F7-337B-49A4-AB3E-02A6839E15E7}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Configs", "Configs", "{3CC06947-2A2E-43B6-B52D-68618FE6CCA9}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+		NuGet.config = NuGet.config
+	EndProjectSection
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Observer.Common", "Observer.Common\Observer.Common.csproj", "{476CB7D0-D497-498B-803B-4438BA3A3941}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ObserverTests", "ObserverTests\ObserverTests.csproj", "{FD4B1824-5665-4FAA-818C-22FDD2A97E9A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{658F7015-D205-4B73-B134-26D14502E163}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{658F7015-D205-4B73-B134-26D14502E163}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{658F7015-D205-4B73-B134-26D14502E163}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{658F7015-D205-4B73-B134-26D14502E163}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9D8718F7-337B-49A4-AB3E-02A6839E15E7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9D8718F7-337B-49A4-AB3E-02A6839E15E7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9D8718F7-337B-49A4-AB3E-02A6839E15E7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9D8718F7-337B-49A4-AB3E-02A6839E15E7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{476CB7D0-D497-498B-803B-4438BA3A3941}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{476CB7D0-D497-498B-803B-4438BA3A3941}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{476CB7D0-D497-498B-803B-4438BA3A3941}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{476CB7D0-D497-498B-803B-4438BA3A3941}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FD4B1824-5665-4FAA-818C-22FDD2A97E9A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FD4B1824-5665-4FAA-818C-22FDD2A97E9A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FD4B1824-5665-4FAA-818C-22FDD2A97E9A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FD4B1824-5665-4FAA-818C-22FDD2A97E9A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {075D5962-9046-4C5E-9690-CBAFB8F927B8}
+	EndGlobalSection
+EndGlobal

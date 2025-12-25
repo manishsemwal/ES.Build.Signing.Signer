@@ -1,0 +1,145 @@
+#################################################################################
+#                         OneBranch Pipelines - Official                        #
+# Signing-App-Refresher Pipeline                                                #
+# This pipeline refreshes app sign-ins to prevent soft deletion of unused apps #
+# Documentation:  https://aka.ms/obpipelines                                    #
+#################################################################################
+
+trigger: none # Manual trigger only
+
+schedules:
+- cron: "0 0 * * 0" # Run weekly on Sunday at midnight UTC
+  displayName: Weekly App Refresh
+  branches:
+    include:
+    - main
+  always: true
+
+parameters:
+- name: 'debug'
+  displayName: 'Enable debug output'
+  type: boolean
+  default: false
+
+name: $(BuildDefinitionName)_$(date:yyMM).$(date:dd)$(rev:rrr)
+
+variables:
+  CDP_DEFINITION_BUILD_COUNT: $[counter('', 0)]
+  system.debug: ${{ parameters.debug }}
+  WindowsContainerImage: 'onebranch.azurecr.io/windows/ltsc2022/vse2022:latest' # Docker image which is used to build the project https://aka.ms/obpipelines/containers
+
+resources:
+  repositories: 
+    - repository: templates
+      type: git
+      name: OneBranch.Pipelines/GovernedTemplates
+      ref: refs/heads/main
+
+extends:
+  template: v2/Microsoft.Official.yml@templates
+  parameters:
+    platform:
+      name: 'windows_undocked'
+      product: 'build_tools'
+    featureFlags:
+      WindowsHostVersion:
+        Network: KS3
+        Version: 2022
+    cloudvault:
+      enabled: false
+    globalSdl:
+      binskim:
+        preReleaseVersion: '4.3.1'
+    
+    stages:
+    - stage: RefreshApps
+      displayName: 'Refresh App Sign-Ins'
+      jobs:
+      - job: RefreshApps
+        displayName: 'Refresh Tenant Apps'
+        pool:
+          type: windows
+        variables:
+          ob_outputDirectory: $(Build.ArtifactStagingDirectory)\output
+        steps:
+        - task: AzureCLI@2
+          displayName: '🔄️ Refresh PME App Sign-In'
+          inputs:
+            azureSubscription: Signing-App-Refresh-PME
+            scriptType: ps
+            scriptLocation: inlineScript
+            addSpnToEnvironment: true
+            inlineScript: |
+              Set-PSDebug -Trace 1
+              az --version
+              cd $(Pipeline.Workspace)
+              
+              # Read and parse azure-clients.json directly
+              Write-Host "Reading azure-clients.json..."
+              $jsonPath = "$(Build.SourcesDirectory)\Pipelines\azure-clients.json"
+              $jsonContent = Get-Content $jsonPath -Raw
+              
+              # Remove comments from JSON
+              $jsonContent = $jsonContent -replace '//.*', ''
+              $config = $jsonContent | ConvertFrom-Json
+              
+              # Find PME tenant
+              $pmeTenant = $config.Tenants | Where-Object { $_.id -eq "975f013f-7f24-47e8-a7d3-abc4752bf346" }
+              
+              if ($pmeTenant -and $pmeTenant.clients -and $pmeTenant.clients.Count -gt 0) {
+                  Write-Host "Refreshing sign-in for $($pmeTenant.clients.Count) PME client(s)..."
+                  foreach ($clientId in $pmeTenant.clients) {
+                      Write-Host "Logging in with client: $clientId"
+                      az login --service-principal --tenant "975f013f-7f24-47e8-a7d3-abc4752bf346" --username $clientId --federated-token $env:idToken
+                      
+                      if ($LASTEXITCODE -eq 0) {
+                          Write-Host "✅ Successfully refreshed sign-in for client: $clientId"
+                      } else {
+                          Write-Warning "⚠️ Failed to refresh sign-in for client: $clientId"
+                      }
+                  }
+              } else {
+                  Write-Host "No clients to refresh in PME tenant"
+              }
+        
+        # NOTE: The following task is commented out until the Signing-App-Refresh-MSFT service connection is created.
+        # This service connection will need to be created once we have at least one MSFT application that needs to be refreshed.
+        # - task: AzureCLI@2
+        #   displayName: '🔄️ Refresh MSFT App Sign-In'
+        #   inputs:
+        #     azureSubscription: Signing-App-Refresh-MSFT
+        #     scriptType: ps
+        #     scriptLocation: inlineScript
+        #     addSpnToEnvironment: true
+        #     inlineScript: |
+        #       Set-PSDebug -Trace 1
+        #       az --version
+        #       cd $(Pipeline.Workspace)
+        #       
+        #       # Read and parse azure-clients.json directly
+        #       Write-Host "Reading azure-clients.json..."
+        #       $jsonPath = "$(Build.SourcesDirectory)\Pipelines\azure-clients.json"
+        #       $jsonContent = Get-Content $jsonPath -Raw
+        #       
+        #       # Remove comments from JSON
+        #       $jsonContent = $jsonContent -replace '//.*', ''
+        #       $config = $jsonContent | ConvertFrom-Json
+        #       
+        #       # Find MSFT tenant
+        #       $msftTenant = $config.Tenants | Where-Object { $_.id -eq "72f988bf-86f1-41af-91ab-2d7cd011db47" }
+        #       
+        #       if ($msftTenant -and $msftTenant.clients -and $msftTenant.clients.Count -gt 0) {
+        #           Write-Host "Refreshing sign-in for $($msftTenant.clients.Count) MSFT client(s)..."
+        #           foreach ($clientId in $msftTenant.clients) {
+        #               Write-Host "Logging in with client: $clientId"
+        #               az login --service-principal --tenant "72f988bf-86f1-41af-91ab-2d7cd011db47" --username $clientId --federated-token $env:idToken
+        #               
+        #               if ($LASTEXITCODE -eq 0) {
+        #                   Write-Host "✅ Successfully refreshed sign-in for client: $clientId"
+        #               } else {
+        #                   Write-Warning "⚠️ Failed to refresh sign-in for client: $clientId"
+        #               }
+        #           }
+        #       } else {
+        #           Write-Host "No clients to refresh in MSFT tenant"
+        #       }

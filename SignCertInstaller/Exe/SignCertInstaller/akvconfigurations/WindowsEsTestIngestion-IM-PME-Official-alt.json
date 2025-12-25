@@ -1,0 +1,27 @@
+{
+    "Version": "1.0.1",
+    "Owner": "ft_signing_hot",
+    "AreaPath": "OS\\Core\\ES\\BLD-Build\\IDEAS\\Signing",
+    "IncidentTeam": "Windows Build Signing",
+    "InstallScenarios": [
+        {
+            "Name": "Test-IM-PME",
+            "SetCertificateType": "Test",
+            "KeyVaultURLs": [
+                "https://pmees-im-test-ingest.vault.azure.net/"
+            ],
+            "StoreName": "ES_Test",
+            "StoreLocation": "CurrentUser",
+            "AuthenticationSettings": {
+                "AllowInteractive": "False",
+                "AuthCertStoreName": "My",
+                "AuthCertStoreLocation": "LocalMachine",
+                "AuthCertSubjectName": "BFSignCertInstaller-TestId.BuildClient.microsoft.com",
+                "ClientID": "eca32f00-fecd-4b80-b4d4-e7264a86b271",
+                "TenantName": "pme",
+                "Type": "Certificate"
+            },
+            "InstallDynamicCertChains": "True"
+        }
+    ]
+}

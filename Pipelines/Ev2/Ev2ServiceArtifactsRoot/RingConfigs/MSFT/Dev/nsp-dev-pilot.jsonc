@@ -1,0 +1,59 @@
+{
+    "settings": {
+        "subscription": {
+            "name": "Core-ES-Signing-Dev",
+            "id": "3f01c831-e426-4e17-99dd-de39d98c4ead"
+        },
+        "accessMode": "Learning"
+    },
+    "Geographies": [
+        {
+            "Name": "Germany",
+            "Regions": [
+                {
+                    "Name": "germanywestcentral",
+                    "Settings": {
+                        "resources": [
+                            {
+                                // https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-IC-B/providers/Microsoft.KeyVault/vaults/es-ic-kv3b/properties
+                                "id": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-IC-B/providers/Microsoft.KeyVault/vaults/es-ic-kv3b"
+                            },
+                            {
+                                // https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/keyvault-ic-germanywestcentral/providers/Microsoft.KeyVault/vaults/es-ic-kv3/properties
+                                "id": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/keyvault-ic-germanywestcentral/providers/Microsoft.KeyVault/vaults/es-ic-kv3"
+                            },
+                            {
+                                // https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/TouchdownBuildVaults/providers/Microsoft.KeyVault/vaults/tb-ic-kv3/properties
+                                "id": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/TouchdownBuildVaults/providers/Microsoft.KeyVault/vaults/tb-ic-kv3"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "Name": "India",
+            "Regions": [
+                {
+                    "Name": "centralindia",
+                    "Settings": {
+                        "resources": [
+                            {
+                                // https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-IC-B/providers/Microsoft.KeyVault/vaults/es-ic-kv6b/properties
+                                "id": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/KeyVaults-IC-B/providers/Microsoft.KeyVault/vaults/es-ic-kv6b"
+                            },
+                            {
+                                // https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/keyvault-ic-centralindia/providers/Microsoft.KeyVault/vaults/es-ic-kv6/properties
+                                "id": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/keyvault-ic-centralindia/providers/Microsoft.KeyVault/vaults/es-ic-kv6"
+                            },
+                            {
+                                // https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/TouchdownBuildVaults/providers/Microsoft.KeyVault/vaults/tb-ic-kv6/properties
+                                "id": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/resourceGroups/TouchdownBuildVaults/providers/Microsoft.KeyVault/vaults/tb-ic-kv6"
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    ]
+}

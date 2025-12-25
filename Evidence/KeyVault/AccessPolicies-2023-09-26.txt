@@ -1,0 +1,2543 @@
+Vault: pmees-cb-test-kv1
+ResourceGroup: CertificateVaults
+ResourceId: /subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults/providers/Microsoft.KeyVault/vaults/pmees-cb-test-kv1
+  Access Policies:
+    DisplayName: CloudBuildCustomerVaultPrincipalAme
+    ObjectId: fa21fefa-b5fc-42a7-b213-a78bd4b0b333
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: CloudBuildCBTestCustomerVaultPrincipal
+    ObjectId: 603b1a5e-7971-4947-89b1-867973a91d7b
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: WdgPrimeSignCertInstaller
+    ObjectId: eeeb4e51-4c3d-41d9-94fa-3a2a3dccc8ed
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+
+Vault: pmees-flight-ingest
+ResourceGroup: CertificateVaults
+ResourceId: /subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults/providers/Microsoft.KeyVault/vaults/pmees-flight-ingest
+  Access Policies:
+    DisplayName: BuildFoundationSignCertInstaller-FlightIdentity
+    ObjectId: aa2dc715-d000-4a40-b847-c2720b687906
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-ProdIdentity
+    ObjectId: d835a6df-0d94-4f07-9c3d-bb2a5578bd3c
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Prime-SignCertInstaller-Flight
+    ObjectId: 9a55e86c-c33c-465d-a4df-1745ca4fe4f1
+    PermsKeys: Get List
+    PermsSecrets: List Get
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Prime-SignCertInstaller-Prod
+    ObjectId: eb3ca9f8-2693-4428-8762-c1f74a92fa47
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: ==Deleted==
+    ObjectId: 943ee3c0-5d71-4179-a8cb-bc670b03bbf4
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: ==Deleted==
+
+    DisplayName: MediaCreation-hulk-BuildMediaTool
+    ObjectId: c98a04d2-2439-4b63-aeb2-5f8ecce58e05
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hawkeye-BuildMediaTool
+    ObjectId: 42aa7b54-c40a-43ca-b284-6361c3968dd7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-ironman-BuildMediaTool
+    ObjectId: ac4e93af-d1c2-4da8-9106-df22526e2bdb
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-thor-BuildMediaTool
+    ObjectId: e0fa8433-82d6-4185-96e6-7e33047f4911
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-captainamerica-BuildMediaTool
+    ObjectId: 46055d2e-2909-4a01-b7ec-8fb20df63294
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+
+Vault: pmees-flight-kv1
+ResourceGroup: CertificateVaults
+ResourceId: /subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults/providers/Microsoft.KeyVault/vaults/pmees-flight-kv1
+  Access Policies:
+    DisplayName: BuildFoundationSignCertInstaller-FlightIdentity
+    ObjectId: aa2dc715-d000-4a40-b847-c2720b687906
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-ProdIdentity
+    ObjectId: d835a6df-0d94-4f07-9c3d-bb2a5578bd3c
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Prime-SignCertInstaller-Flight
+    ObjectId: 9a55e86c-c33c-465d-a4df-1745ca4fe4f1
+    PermsKeys: Get List
+    PermsSecrets: List Get
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Prime-SignCertInstaller-Prod
+    ObjectId: eb3ca9f8-2693-4428-8762-c1f74a92fa47
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: List Get
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hulk-BuildMediaTool
+    ObjectId: c98a04d2-2439-4b63-aeb2-5f8ecce58e05
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hawkeye-BuildMediaTool
+    ObjectId: 42aa7b54-c40a-43ca-b284-6361c3968dd7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-ironman-BuildMediaTool
+    ObjectId: ac4e93af-d1c2-4da8-9106-df22526e2bdb
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-thor-BuildMediaTool
+    ObjectId: e0fa8433-82d6-4185-96e6-7e33047f4911
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-captainamerica-BuildMediaTool
+    ObjectId: 46055d2e-2909-4a01-b7ec-8fb20df63294
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+
+Vault: pmees-flight-kv2
+ResourceGroup: CertificateVaults
+ResourceId: /subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults/providers/Microsoft.KeyVault/vaults/pmees-flight-kv2
+  Access Policies:
+    DisplayName: BuildFoundationSignCertInstaller-FlightIdentity
+    ObjectId: aa2dc715-d000-4a40-b847-c2720b687906
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-ProdIdentity
+    ObjectId: d835a6df-0d94-4f07-9c3d-bb2a5578bd3c
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Prime-SignCertInstaller-Flight
+    ObjectId: 9a55e86c-c33c-465d-a4df-1745ca4fe4f1
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Prime-SignCertInstaller-Prod
+    ObjectId: eb3ca9f8-2693-4428-8762-c1f74a92fa47
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: List Get
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hulk-BuildMediaTool
+    ObjectId: c98a04d2-2439-4b63-aeb2-5f8ecce58e05
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hawkeye-BuildMediaTool
+    ObjectId: 42aa7b54-c40a-43ca-b284-6361c3968dd7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-ironman-BuildMediaTool
+    ObjectId: ac4e93af-d1c2-4da8-9106-df22526e2bdb
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-thor-BuildMediaTool
+    ObjectId: e0fa8433-82d6-4185-96e6-7e33047f4911
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-captainamerica-BuildMediaTool
+    ObjectId: 46055d2e-2909-4a01-b7ec-8fb20df63294
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+
+Vault: pmees-prod-ingest
+ResourceGroup: CertificateVaults
+ResourceId: /subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults/providers/Microsoft.KeyVault/vaults/pmees-prod-ingest
+  Access Policies:
+    DisplayName: ==Deleted==
+    ObjectId: 943ee3c0-5d71-4179-a8cb-bc670b03bbf4
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: ==Deleted==
+
+    DisplayName: MediaCreation-hulk-BuildMediaTool
+    ObjectId: c98a04d2-2439-4b63-aeb2-5f8ecce58e05
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hawkeye-BuildMediaTool
+    ObjectId: 42aa7b54-c40a-43ca-b284-6361c3968dd7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-ironman-BuildMediaTool
+    ObjectId: ac4e93af-d1c2-4da8-9106-df22526e2bdb
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-thor-BuildMediaTool
+    ObjectId: e0fa8433-82d6-4185-96e6-7e33047f4911
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-ProdIdentity
+    ObjectId: d835a6df-0d94-4f07-9c3d-bb2a5578bd3c
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+
+Vault: pmees-prod-kv1
+ResourceGroup: CertificateVaults
+ResourceId: /subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults/providers/Microsoft.KeyVault/vaults/pmees-prod-kv1
+  Access Policies:
+    DisplayName: MediaCreation-hulk-BuildMediaTool
+    ObjectId: c98a04d2-2439-4b63-aeb2-5f8ecce58e05
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hawkeye-BuildMediaTool
+    ObjectId: 42aa7b54-c40a-43ca-b284-6361c3968dd7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-ironman-BuildMediaTool
+    ObjectId: ac4e93af-d1c2-4da8-9106-df22526e2bdb
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-thor-BuildMediaTool
+    ObjectId: e0fa8433-82d6-4185-96e6-7e33047f4911
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-ProdIdentity
+    ObjectId: d835a6df-0d94-4f07-9c3d-bb2a5578bd3c
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+
+Vault: pmees-prod-kv2
+ResourceGroup: CertificateVaults
+ResourceId: /subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults/providers/Microsoft.KeyVault/vaults/pmees-prod-kv2
+  Access Policies:
+    DisplayName: MediaCreation-hulk-BuildMediaTool
+    ObjectId: c98a04d2-2439-4b63-aeb2-5f8ecce58e05
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hawkeye-BuildMediaTool
+    ObjectId: 42aa7b54-c40a-43ca-b284-6361c3968dd7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-ironman-BuildMediaTool
+    ObjectId: ac4e93af-d1c2-4da8-9106-df22526e2bdb
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-thor-BuildMediaTool
+    ObjectId: e0fa8433-82d6-4185-96e6-7e33047f4911
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-ProdIdentity
+    ObjectId: d835a6df-0d94-4f07-9c3d-bb2a5578bd3c
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+
+Vault: pmees-test-ingest
+ResourceGroup: CertificateVaults
+ResourceId: /subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults/providers/Microsoft.KeyVault/vaults/pmees-test-ingest
+  Access Policies:
+    DisplayName: GSP Build Kit Automation Service
+    ObjectId: 82482ada-2fa5-43f8-99b8-5ba18164741d
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: SignCertInstaller-PME
+    ObjectId: dcf86b74-b1d8-42e8-8fb3-ce15cbb98ac5
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-TestIdentity
+    ObjectId: 9a5caec6-d5e5-496a-90c6-78522ccb3236
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: List Get
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-FlightIdentity
+    ObjectId: aa2dc715-d000-4a40-b847-c2720b687906
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-ProdIdentity
+    ObjectId: d835a6df-0d94-4f07-9c3d-bb2a5578bd3c
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: ap-pme-analog
+    ObjectId: 6f6e1592-507e-48bc-a567-8ba2e253740d
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: VSEng-DotNetWindowsTestCertsPME
+    ObjectId: 3848729a-892d-4e5e-82ef-f2dfd5eccdf7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Prime-SignCertInstaller-Test
+    ObjectId: e8e9ea82-2ec2-4d38-b507-90c37b98d396
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Prime-SignCertInstaller-Flight
+    ObjectId: 9a55e86c-c33c-465d-a4df-1745ca4fe4f1
+    PermsKeys: Get List
+    PermsSecrets: List Get
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Prime-SignCertInstaller-Prod
+    ObjectId: eb3ca9f8-2693-4428-8762-c1f74a92fa47
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: WaveSpaces DevEnv Creator (PME)
+    ObjectId: 2a7cb8a4-098e-43e2-bd92-54cb2fc7204b
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: ==Deleted==
+    ObjectId: 943ee3c0-5d71-4179-a8cb-bc670b03bbf4
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: ==Deleted==
+
+    DisplayName: MediaCreation-thor-BuildMediaTool
+    ObjectId: e0fa8433-82d6-4185-96e6-7e33047f4911
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-ironman-BuildMediaTool
+    ObjectId: ac4e93af-d1c2-4da8-9106-df22526e2bdb
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hulk-BuildMediaTool
+    ObjectId: c98a04d2-2439-4b63-aeb2-5f8ecce58e05
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hawkeye-BuildMediaTool
+    ObjectId: 42aa7b54-c40a-43ca-b284-6361c3968dd7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-captainamerica-BuildMediaTool
+    ObjectId: 46055d2e-2909-4a01-b7ec-8fb20df63294
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: WDClient-Razzle-PME
+    ObjectId: bee6f546-1c0f-4080-b661-333f37476210
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: XboxEsPme
+    ObjectId: ffc08c3e-96fc-478c-bc74-f735ab9992fc
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipleType: Application
+
+
+Vault: pmees-test-kv1
+ResourceGroup: CertificateVaults
+ResourceId: /subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults/providers/Microsoft.KeyVault/vaults/pmees-test-kv1
+  Access Policies:
+    DisplayName: GSP Build Kit Automation Service
+    ObjectId: 82482ada-2fa5-43f8-99b8-5ba18164741d
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: List Get
+    PrincipleType: Application
+
+    DisplayName: SignCertInstaller-PME
+    ObjectId: dcf86b74-b1d8-42e8-8fb3-ce15cbb98ac5
+    PermsKeys: List Get
+    PermsSecrets: List Get
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-TestIdentity
+    ObjectId: 9a5caec6-d5e5-496a-90c6-78522ccb3236
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-FlightIdentity
+    ObjectId: aa2dc715-d000-4a40-b847-c2720b687906
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-ProdIdentity
+    ObjectId: d835a6df-0d94-4f07-9c3d-bb2a5578bd3c
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: ap-pme-analog
+    ObjectId: 6f6e1592-507e-48bc-a567-8ba2e253740d
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: List Get
+    PrincipleType: Application
+
+    DisplayName: VSEng-DotNetWindowsTestCertsPME
+    ObjectId: 3848729a-892d-4e5e-82ef-f2dfd5eccdf7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Prime-SignCertInstaller-Test
+    ObjectId: e8e9ea82-2ec2-4d38-b507-90c37b98d396
+    PermsKeys: Get List
+    PermsSecrets: List Get
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Prime-SignCertInstaller-Flight
+    ObjectId: 9a55e86c-c33c-465d-a4df-1745ca4fe4f1
+    PermsKeys: Get List
+    PermsSecrets: List Get
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Prime-SignCertInstaller-Prod
+    ObjectId: eb3ca9f8-2693-4428-8762-c1f74a92fa47
+    PermsKeys: Get List
+    PermsSecrets: List Get
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: ==Deleted==
+    ObjectId: 943ee3c0-5d71-4179-a8cb-bc670b03bbf4
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: ==Deleted==
+
+    DisplayName: WDClient-Razzle-PME
+    ObjectId: bee6f546-1c0f-4080-b661-333f37476210
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: XboxEsPme
+    ObjectId: ffc08c3e-96fc-478c-bc74-f735ab9992fc
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipleType: Application
+
+    DisplayName: WaveSpaces DevEnv Creator (PME)
+    ObjectId: 2a7cb8a4-098e-43e2-bd92-54cb2fc7204b
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hulk-BuildMediaTool
+    ObjectId: c98a04d2-2439-4b63-aeb2-5f8ecce58e05
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hawkeye-BuildMediaTool
+    ObjectId: 42aa7b54-c40a-43ca-b284-6361c3968dd7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-ironman-BuildMediaTool
+    ObjectId: ac4e93af-d1c2-4da8-9106-df22526e2bdb
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-thor-BuildMediaTool
+    ObjectId: e0fa8433-82d6-4185-96e6-7e33047f4911
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-blackwidow-BuildMediaTool
+    ObjectId: dcb388c7-2c21-4016-a5ee-0ae555ad1aca
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-captainamerica-BuildMediaTool
+    ObjectId: 46055d2e-2909-4a01-b7ec-8fb20df63294
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Partner Source Scheduler
+    ObjectId: 1a924a63-e166-4010-8213-6dcb23e1767c
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+
+Vault: pmees-test-kv2
+ResourceGroup: CertificateVaults
+ResourceId: /subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults/providers/Microsoft.KeyVault/vaults/pmees-test-kv2
+  Access Policies:
+    DisplayName: GSP Build Kit Automation Service
+    ObjectId: 82482ada-2fa5-43f8-99b8-5ba18164741d
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: SignCertInstaller-PME
+    ObjectId: dcf86b74-b1d8-42e8-8fb3-ce15cbb98ac5
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-TestIdentity
+    ObjectId: 9a5caec6-d5e5-496a-90c6-78522ccb3236
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-FlightIdentity
+    ObjectId: aa2dc715-d000-4a40-b847-c2720b687906
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-ProdIdentity
+    ObjectId: d835a6df-0d94-4f07-9c3d-bb2a5578bd3c
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: ap-pme-analog
+    ObjectId: 6f6e1592-507e-48bc-a567-8ba2e253740d
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: VSEng-DotNetWindowsTestCertsPME
+    ObjectId: 3848729a-892d-4e5e-82ef-f2dfd5eccdf7
+    PermsKeys: Get List
+    PermsSecrets: List Get
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Prime-SignCertInstaller-Test
+    ObjectId: e8e9ea82-2ec2-4d38-b507-90c37b98d396
+    PermsKeys: Get List
+    PermsSecrets: List Get
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Prime-SignCertInstaller-Flight
+    ObjectId: 9a55e86c-c33c-465d-a4df-1745ca4fe4f1
+    PermsKeys: Get List
+    PermsSecrets: List Get
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Prime-SignCertInstaller-Prod
+    ObjectId: eb3ca9f8-2693-4428-8762-c1f74a92fa47
+    PermsKeys: Get List
+    PermsSecrets: List Get
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: WDClient-Razzle-PME
+    ObjectId: bee6f546-1c0f-4080-b661-333f37476210
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: XboxEsPme
+    ObjectId: ffc08c3e-96fc-478c-bc74-f735ab9992fc
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipleType: Application
+
+    DisplayName: WaveSpaces DevEnv Creator (PME)
+    ObjectId: 2a7cb8a4-098e-43e2-bd92-54cb2fc7204b
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hulk-BuildMediaTool
+    ObjectId: c98a04d2-2439-4b63-aeb2-5f8ecce58e05
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hawkeye-BuildMediaTool
+    ObjectId: 42aa7b54-c40a-43ca-b284-6361c3968dd7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-ironman-BuildMediaTool
+    ObjectId: ac4e93af-d1c2-4da8-9106-df22526e2bdb
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-thor-BuildMediaTool
+    ObjectId: e0fa8433-82d6-4185-96e6-7e33047f4911
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-blackwidow-BuildMediaTool
+    ObjectId: dcb388c7-2c21-4016-a5ee-0ae555ad1aca
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-captainamerica-BuildMediaTool
+    ObjectId: 46055d2e-2909-4a01-b7ec-8fb20df63294
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Partner Source Scheduler
+    ObjectId: 1a924a63-e166-4010-8213-6dcb23e1767c
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+
+Vault: pmees-test-kv3
+ResourceGroup: CertificateVaults
+ResourceId: /subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults/providers/Microsoft.KeyVault/vaults/pmees-test-kv3
+  Access Policies:
+    DisplayName: GSP Build Kit Automation Service
+    ObjectId: 82482ada-2fa5-43f8-99b8-5ba18164741d
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: SignCertInstaller-PME
+    ObjectId: dcf86b74-b1d8-42e8-8fb3-ce15cbb98ac5
+    PermsKeys: List Get
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-TestIdentity
+    ObjectId: 9a5caec6-d5e5-496a-90c6-78522ccb3236
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-FlightIdentity
+    ObjectId: aa2dc715-d000-4a40-b847-c2720b687906
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-ProdIdentity
+    ObjectId: d835a6df-0d94-4f07-9c3d-bb2a5578bd3c
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: ap-pme-analog
+    ObjectId: 6f6e1592-507e-48bc-a567-8ba2e253740d
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: VSEng-DotNetWindowsTestCertsPME
+    ObjectId: 3848729a-892d-4e5e-82ef-f2dfd5eccdf7
+    PermsKeys: Get List
+    PermsSecrets: List Get
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Prime-SignCertInstaller-Test
+    ObjectId: e8e9ea82-2ec2-4d38-b507-90c37b98d396
+    PermsKeys: List Get
+    PermsSecrets: List Get
+    PermsCertificates: List Get
+    PrincipleType: Application
+
+    DisplayName: Prime-SignCertInstaller-Flight
+    ObjectId: 9a55e86c-c33c-465d-a4df-1745ca4fe4f1
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Prime-SignCertInstaller-Prod
+    ObjectId: eb3ca9f8-2693-4428-8762-c1f74a92fa47
+    PermsKeys: Get List
+    PermsSecrets: List Get
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: WDClient-Razzle-PME
+    ObjectId: bee6f546-1c0f-4080-b661-333f37476210
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: XboxEsPme
+    ObjectId: ffc08c3e-96fc-478c-bc74-f735ab9992fc
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipleType: Application
+
+    DisplayName: WaveSpaces DevEnv Creator (PME)
+    ObjectId: 2a7cb8a4-098e-43e2-bd92-54cb2fc7204b
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hulk-BuildMediaTool
+    ObjectId: c98a04d2-2439-4b63-aeb2-5f8ecce58e05
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hawkeye-BuildMediaTool
+    ObjectId: 42aa7b54-c40a-43ca-b284-6361c3968dd7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-ironman-BuildMediaTool
+    ObjectId: ac4e93af-d1c2-4da8-9106-df22526e2bdb
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-thor-BuildMediaTool
+    ObjectId: e0fa8433-82d6-4185-96e6-7e33047f4911
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-blackwidow-BuildMediaTool
+    ObjectId: dcb388c7-2c21-4016-a5ee-0ae555ad1aca
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-captainamerica-BuildMediaTool
+    ObjectId: 46055d2e-2909-4a01-b7ec-8fb20df63294
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Partner Source Scheduler
+    ObjectId: 1a924a63-e166-4010-8213-6dcb23e1767c
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+
+Vault: pmees-im-flight-ingest
+ResourceGroup: CertificateVaults-InMarket
+ResourceId: /subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-im-flight-ingest
+  Access Policies:
+    DisplayName: fastbuild-production-sign-certinstaller
+    ObjectId: 82e5fbfe-4956-47e6-8d70-f78f1be6686b
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: fastbuild-flight-sign-certinstaller
+    ObjectId: 022d0170-6892-4290-8e23-c80c5ccc7b83
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: ==Deleted==
+    ObjectId: 943ee3c0-5d71-4179-a8cb-bc670b03bbf4
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: ==Deleted==
+
+    DisplayName: MediaCreation-hulk-BuildMediaTool
+    ObjectId: c98a04d2-2439-4b63-aeb2-5f8ecce58e05
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hawkeye-BuildMediaTool
+    ObjectId: 42aa7b54-c40a-43ca-b284-6361c3968dd7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-ironman-BuildMediaTool
+    ObjectId: ac4e93af-d1c2-4da8-9106-df22526e2bdb
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-thor-BuildMediaTool
+    ObjectId: e0fa8433-82d6-4185-96e6-7e33047f4911
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-captainamerica-BuildMediaTool
+    ObjectId: 46055d2e-2909-4a01-b7ec-8fb20df63294
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-FlightIdentity
+    ObjectId: aa2dc715-d000-4a40-b847-c2720b687906
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-ProdIdentity
+    ObjectId: d835a6df-0d94-4f07-9c3d-bb2a5578bd3c
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+
+Vault: pmees-im-flight-kv1
+ResourceGroup: CertificateVaults-InMarket
+ResourceId: /subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-im-flight-kv1
+  Access Policies:
+    DisplayName: fastbuild-flight-sign-certinstaller
+    ObjectId: 022d0170-6892-4290-8e23-c80c5ccc7b83
+    PermsKeys: Get List
+    PermsSecrets: List Get
+    PermsCertificates: List Get
+    PrincipleType: Application
+
+    DisplayName: fastbuild-production-sign-certinstaller
+    ObjectId: 82e5fbfe-4956-47e6-8d70-f78f1be6686b
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hulk-BuildMediaTool
+    ObjectId: c98a04d2-2439-4b63-aeb2-5f8ecce58e05
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hawkeye-BuildMediaTool
+    ObjectId: 42aa7b54-c40a-43ca-b284-6361c3968dd7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-ironman-BuildMediaTool
+    ObjectId: ac4e93af-d1c2-4da8-9106-df22526e2bdb
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-thor-BuildMediaTool
+    ObjectId: e0fa8433-82d6-4185-96e6-7e33047f4911
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-captainamerica-BuildMediaTool
+    ObjectId: 46055d2e-2909-4a01-b7ec-8fb20df63294
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-FlightIdentity
+    ObjectId: aa2dc715-d000-4a40-b847-c2720b687906
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-ProdIdentity
+    ObjectId: d835a6df-0d94-4f07-9c3d-bb2a5578bd3c
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+
+Vault: pmees-im-flight-kv2
+ResourceGroup: CertificateVaults-InMarket
+ResourceId: /subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-im-flight-kv2
+  Access Policies:
+    DisplayName: fastbuild-production-sign-certinstaller
+    ObjectId: 82e5fbfe-4956-47e6-8d70-f78f1be6686b
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: fastbuild-flight-sign-certinstaller
+    ObjectId: 022d0170-6892-4290-8e23-c80c5ccc7b83
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hulk-BuildMediaTool
+    ObjectId: c98a04d2-2439-4b63-aeb2-5f8ecce58e05
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hawkeye-BuildMediaTool
+    ObjectId: 42aa7b54-c40a-43ca-b284-6361c3968dd7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-ironman-BuildMediaTool
+    ObjectId: ac4e93af-d1c2-4da8-9106-df22526e2bdb
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-thor-BuildMediaTool
+    ObjectId: e0fa8433-82d6-4185-96e6-7e33047f4911
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-captainamerica-BuildMediaTool
+    ObjectId: 46055d2e-2909-4a01-b7ec-8fb20df63294
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-FlightIdentity
+    ObjectId: aa2dc715-d000-4a40-b847-c2720b687906
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-ProdIdentity
+    ObjectId: d835a6df-0d94-4f07-9c3d-bb2a5578bd3c
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+
+Vault: pmees-im-prod-ingest
+ResourceGroup: CertificateVaults-InMarket
+ResourceId: /subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-im-prod-ingest
+  Access Policies:
+    DisplayName: fastbuild-production-sign-certinstaller
+    ObjectId: 82e5fbfe-4956-47e6-8d70-f78f1be6686b
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: ==Deleted==
+    ObjectId: 943ee3c0-5d71-4179-a8cb-bc670b03bbf4
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: ==Deleted==
+
+    DisplayName: MediaCreation-thor-BuildMediaTool
+    ObjectId: e0fa8433-82d6-4185-96e6-7e33047f4911
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-ironman-BuildMediaTool
+    ObjectId: ac4e93af-d1c2-4da8-9106-df22526e2bdb
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hulk-BuildMediaTool
+    ObjectId: c98a04d2-2439-4b63-aeb2-5f8ecce58e05
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hawkeye-BuildMediaTool
+    ObjectId: 42aa7b54-c40a-43ca-b284-6361c3968dd7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-ProdIdentity
+    ObjectId: d835a6df-0d94-4f07-9c3d-bb2a5578bd3c
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+
+Vault: pmees-im-prod-kv1
+ResourceGroup: CertificateVaults-InMarket
+ResourceId: /subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-im-prod-kv1
+  Access Policies:
+    DisplayName: fastbuild-production-sign-certinstaller
+    ObjectId: 82e5fbfe-4956-47e6-8d70-f78f1be6686b
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hulk-BuildMediaTool
+    ObjectId: c98a04d2-2439-4b63-aeb2-5f8ecce58e05
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hawkeye-BuildMediaTool
+    ObjectId: 42aa7b54-c40a-43ca-b284-6361c3968dd7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-ironman-BuildMediaTool
+    ObjectId: ac4e93af-d1c2-4da8-9106-df22526e2bdb
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-thor-BuildMediaTool
+    ObjectId: e0fa8433-82d6-4185-96e6-7e33047f4911
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-ProdIdentity
+    ObjectId: d835a6df-0d94-4f07-9c3d-bb2a5578bd3c
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+
+Vault: pmees-im-prod-kv2
+ResourceGroup: CertificateVaults-InMarket
+ResourceId: /subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-im-prod-kv2
+  Access Policies:
+    DisplayName: fastbuild-production-sign-certinstaller
+    ObjectId: 82e5fbfe-4956-47e6-8d70-f78f1be6686b
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hulk-BuildMediaTool
+    ObjectId: c98a04d2-2439-4b63-aeb2-5f8ecce58e05
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hawkeye-BuildMediaTool
+    ObjectId: 42aa7b54-c40a-43ca-b284-6361c3968dd7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-ironman-BuildMediaTool
+    ObjectId: ac4e93af-d1c2-4da8-9106-df22526e2bdb
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-thor-BuildMediaTool
+    ObjectId: e0fa8433-82d6-4185-96e6-7e33047f4911
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-ProdIdentity
+    ObjectId: d835a6df-0d94-4f07-9c3d-bb2a5578bd3c
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+
+Vault: pmees-im-test-ingest
+ResourceGroup: CertificateVaults-InMarket
+ResourceId: /subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-im-test-ingest
+  Access Policies:
+    DisplayName: GSP Build Kit Automation Service
+    ObjectId: 82482ada-2fa5-43f8-99b8-5ba18164741d
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: fastbuild-test-sign-certinstaller
+    ObjectId: 4415dbdb-2233-4a7b-b2de-13e58fe4153d
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: fastbuild-flight-sign-certinstaller
+    ObjectId: 022d0170-6892-4290-8e23-c80c5ccc7b83
+    PermsKeys: Get List
+    PermsSecrets: List Get
+    PermsCertificates: List Get
+    PrincipleType: Application
+
+    DisplayName: fastbuild-production-sign-certinstaller
+    ObjectId: 82e5fbfe-4956-47e6-8d70-f78f1be6686b
+    PermsKeys: Get List
+    PermsSecrets: List Get
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: ap-pme-analog
+    ObjectId: 6f6e1592-507e-48bc-a567-8ba2e253740d
+    PermsKeys: List Get
+    PermsSecrets: Get List
+    PermsCertificates: List Get
+    PrincipleType: Application
+
+    DisplayName: VSEng-DotNetWindowsTestCertsPME
+    ObjectId: 3848729a-892d-4e5e-82ef-f2dfd5eccdf7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Microsoft.Servicing.Packaging.CertificateInstaller.Dev
+    ObjectId: e2021205-627c-4d8a-a1f7-671860ab1a9f
+    PermsKeys: List Get
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Microsoft.Servicing.Packaging.CertificateInstaller.PPE
+    ObjectId: 85bcd838-6db1-4ccb-8346-f5a2df9a3db4
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Microsoft.Servicing.Packaging.CertificateInstaller.PROD
+    ObjectId: b8e84aee-0e56-45d8-bac4-c7c4b201fb90
+    PermsKeys: List Get
+    PermsSecrets: Get List
+    PermsCertificates: List Get
+    PrincipleType: Application
+
+    DisplayName: ==Deleted==
+    ObjectId: 943ee3c0-5d71-4179-a8cb-bc670b03bbf4
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: ==Deleted==
+
+    DisplayName: MediaCreation-thor-BuildMediaTool
+    ObjectId: e0fa8433-82d6-4185-96e6-7e33047f4911
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-ironman-BuildMediaTool
+    ObjectId: ac4e93af-d1c2-4da8-9106-df22526e2bdb
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hulk-BuildMediaTool
+    ObjectId: c98a04d2-2439-4b63-aeb2-5f8ecce58e05
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hawkeye-BuildMediaTool
+    ObjectId: 42aa7b54-c40a-43ca-b284-6361c3968dd7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-captainamerica-BuildMediaTool
+    ObjectId: 46055d2e-2909-4a01-b7ec-8fb20df63294
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: XboxEsPme
+    ObjectId: ffc08c3e-96fc-478c-bc74-f735ab9992fc
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipleType: Application
+
+
+Vault: pmees-im-test-kv1
+ResourceGroup: CertificateVaults-InMarket
+ResourceId: /subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-im-test-kv1
+  Access Policies:
+    DisplayName: GSP Build Kit Automation Service
+    ObjectId: 82482ada-2fa5-43f8-99b8-5ba18164741d
+    PermsKeys: Get List
+    PermsSecrets: List Get
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: fastbuild-production-sign-certinstaller
+    ObjectId: 82e5fbfe-4956-47e6-8d70-f78f1be6686b
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: fastbuild-flight-sign-certinstaller
+    ObjectId: 022d0170-6892-4290-8e23-c80c5ccc7b83
+    PermsKeys: Get List
+    PermsSecrets: List Get
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: fastbuild-test-sign-certinstaller
+    ObjectId: 4415dbdb-2233-4a7b-b2de-13e58fe4153d
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-FlightIdentity
+    ObjectId: aa2dc715-d000-4a40-b847-c2720b687906
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-TestIdentity
+    ObjectId: 9a5caec6-d5e5-496a-90c6-78522ccb3236
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-ProdIdentity
+    ObjectId: d835a6df-0d94-4f07-9c3d-bb2a5578bd3c
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: ap-pme-analog
+    ObjectId: 6f6e1592-507e-48bc-a567-8ba2e253740d
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: VSEng-DotNetWindowsTestCertsPME
+    ObjectId: 3848729a-892d-4e5e-82ef-f2dfd5eccdf7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: List Get
+    PrincipleType: Application
+
+    DisplayName: Microsoft.Servicing.Packaging.CertificateInstaller.Dev
+    ObjectId: e2021205-627c-4d8a-a1f7-671860ab1a9f
+    PermsKeys: Get List
+    PermsSecrets: List Get
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Microsoft.Servicing.Packaging.CertificateInstaller.PPE
+    ObjectId: 85bcd838-6db1-4ccb-8346-f5a2df9a3db4
+    PermsKeys: Get List
+    PermsSecrets: List Get
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Microsoft.Servicing.Packaging.CertificateInstaller.PROD
+    ObjectId: b8e84aee-0e56-45d8-bac4-c7c4b201fb90
+    PermsKeys: Get List
+    PermsSecrets: List Get
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-thor-BuildMediaTool
+    ObjectId: e0fa8433-82d6-4185-96e6-7e33047f4911
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-ironman-BuildMediaTool
+    ObjectId: ac4e93af-d1c2-4da8-9106-df22526e2bdb
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hulk-BuildMediaTool
+    ObjectId: c98a04d2-2439-4b63-aeb2-5f8ecce58e05
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hawkeye-BuildMediaTool
+    ObjectId: 42aa7b54-c40a-43ca-b284-6361c3968dd7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-captainamerica-BuildMediaTool
+    ObjectId: 46055d2e-2909-4a01-b7ec-8fb20df63294
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: XboxEsPme
+    ObjectId: ffc08c3e-96fc-478c-bc74-f735ab9992fc
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipleType: Application
+
+
+Vault: pmees-im-test-kv2
+ResourceGroup: CertificateVaults-InMarket
+ResourceId: /subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-im-test-kv2
+  Access Policies:
+    DisplayName: GSP Build Kit Automation Service
+    ObjectId: 82482ada-2fa5-43f8-99b8-5ba18164741d
+    PermsKeys: List Get
+    PermsSecrets: Get List
+    PermsCertificates: List Get
+    PrincipleType: Application
+
+    DisplayName: fastbuild-test-sign-certinstaller
+    ObjectId: 4415dbdb-2233-4a7b-b2de-13e58fe4153d
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: fastbuild-flight-sign-certinstaller
+    ObjectId: 022d0170-6892-4290-8e23-c80c5ccc7b83
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: fastbuild-production-sign-certinstaller
+    ObjectId: 82e5fbfe-4956-47e6-8d70-f78f1be6686b
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-FlightIdentity
+    ObjectId: aa2dc715-d000-4a40-b847-c2720b687906
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-TestIdentity
+    ObjectId: 9a5caec6-d5e5-496a-90c6-78522ccb3236
+    PermsKeys: Get List
+    PermsSecrets: List Get
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-ProdIdentity
+    ObjectId: d835a6df-0d94-4f07-9c3d-bb2a5578bd3c
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: ap-pme-analog
+    ObjectId: 6f6e1592-507e-48bc-a567-8ba2e253740d
+    PermsKeys: Get List
+    PermsSecrets: List Get
+    PermsCertificates: List Get
+    PrincipleType: Application
+
+    DisplayName: VSEng-DotNetWindowsTestCertsPME
+    ObjectId: 3848729a-892d-4e5e-82ef-f2dfd5eccdf7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Microsoft.Servicing.Packaging.CertificateInstaller.Dev
+    ObjectId: e2021205-627c-4d8a-a1f7-671860ab1a9f
+    PermsKeys: Get List
+    PermsSecrets: List Get
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Microsoft.Servicing.Packaging.CertificateInstaller.PPE
+    ObjectId: 85bcd838-6db1-4ccb-8346-f5a2df9a3db4
+    PermsKeys: List Get
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Microsoft.Servicing.Packaging.CertificateInstaller.PROD
+    ObjectId: b8e84aee-0e56-45d8-bac4-c7c4b201fb90
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-thor-BuildMediaTool
+    ObjectId: e0fa8433-82d6-4185-96e6-7e33047f4911
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-ironman-BuildMediaTool
+    ObjectId: ac4e93af-d1c2-4da8-9106-df22526e2bdb
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hulk-BuildMediaTool
+    ObjectId: c98a04d2-2439-4b63-aeb2-5f8ecce58e05
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hawkeye-BuildMediaTool
+    ObjectId: 42aa7b54-c40a-43ca-b284-6361c3968dd7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-captainamerica-BuildMediaTool
+    ObjectId: 46055d2e-2909-4a01-b7ec-8fb20df63294
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: XboxEsPme
+    ObjectId: ffc08c3e-96fc-478c-bc74-f735ab9992fc
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipleType: Application
+
+
+Vault: pmees-im-test-kv3
+ResourceGroup: CertificateVaults-InMarket
+ResourceId: /subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-im-test-kv3
+  Access Policies:
+    DisplayName: GSP Build Kit Automation Service
+    ObjectId: 82482ada-2fa5-43f8-99b8-5ba18164741d
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: fastbuild-production-sign-certinstaller
+    ObjectId: 82e5fbfe-4956-47e6-8d70-f78f1be6686b
+    PermsKeys: List Get
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: fastbuild-flight-sign-certinstaller
+    ObjectId: 022d0170-6892-4290-8e23-c80c5ccc7b83
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: fastbuild-test-sign-certinstaller
+    ObjectId: 4415dbdb-2233-4a7b-b2de-13e58fe4153d
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-FlightIdentity
+    ObjectId: aa2dc715-d000-4a40-b847-c2720b687906
+    PermsKeys: Get List
+    PermsSecrets: List Get
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-TestIdentity
+    ObjectId: 9a5caec6-d5e5-496a-90c6-78522ccb3236
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-ProdIdentity
+    ObjectId: d835a6df-0d94-4f07-9c3d-bb2a5578bd3c
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: ap-pme-analog
+    ObjectId: 6f6e1592-507e-48bc-a567-8ba2e253740d
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: List Get
+    PrincipleType: Application
+
+    DisplayName: VSEng-DotNetWindowsTestCertsPME
+    ObjectId: 3848729a-892d-4e5e-82ef-f2dfd5eccdf7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Microsoft.Servicing.Packaging.CertificateInstaller.Dev
+    ObjectId: e2021205-627c-4d8a-a1f7-671860ab1a9f
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Microsoft.Servicing.Packaging.CertificateInstaller.PPE
+    ObjectId: 85bcd838-6db1-4ccb-8346-f5a2df9a3db4
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: List Get
+    PrincipleType: Application
+
+    DisplayName: Microsoft.Servicing.Packaging.CertificateInstaller.PROD
+    ObjectId: b8e84aee-0e56-45d8-bac4-c7c4b201fb90
+    PermsKeys: Get List
+    PermsSecrets: List Get
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-thor-BuildMediaTool
+    ObjectId: e0fa8433-82d6-4185-96e6-7e33047f4911
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-ironman-BuildMediaTool
+    ObjectId: ac4e93af-d1c2-4da8-9106-df22526e2bdb
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hulk-BuildMediaTool
+    ObjectId: c98a04d2-2439-4b63-aeb2-5f8ecce58e05
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hawkeye-BuildMediaTool
+    ObjectId: 42aa7b54-c40a-43ca-b284-6361c3968dd7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-captainamerica-BuildMediaTool
+    ObjectId: 46055d2e-2909-4a01-b7ec-8fb20df63294
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: XboxEsPme
+    ObjectId: ffc08c3e-96fc-478c-bc74-f735ab9992fc
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipleType: Application
+
+
+Vault: internal-tools-cert-kv
+ResourceGroup: internal-tools-westUS2
+ResourceId: /subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/internal-tools-westUS2/providers/Microsoft.KeyVault/vaults/internal-tools-cert-kv
+  Access Policies:
+    DisplayName: LogicAppSecretExpiration
+    ObjectId: 61ccf355-e7f8-423f-bc72-4002f3d0ed74
+    PermsKeys: Get List Update Create Import Delete Recover Backup Restore GetRotationPolicy SetRotationPolicy Rotate
+    PermsSecrets: Get List Set Delete Recover Backup Restore
+    PermsCertificates: Get List Update Create Import Delete Recover Backup Restore ManageContacts ManageIssuers GetIssuers ListIssuers SetIssuers DeleteIssuers
+    PrincipleType: Application
+
+
+Vault: pmetb-kv1
+ResourceGroup: TouchdownBuildVaults
+ResourceId: /subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/TouchdownBuildVaults/providers/Microsoft.KeyVault/vaults/pmetb-kv1
+  Access Policies:
+    DisplayName: fastbuild-test-sign-certinstaller
+    ObjectId: 4415dbdb-2233-4a7b-b2de-13e58fe4153d
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: fastbuild-flight-sign-certinstaller
+    ObjectId: 022d0170-6892-4290-8e23-c80c5ccc7b83
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: fastbuild-production-sign-certinstaller
+    ObjectId: 82e5fbfe-4956-47e6-8d70-f78f1be6686b
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-ProdIdentity
+    ObjectId: d835a6df-0d94-4f07-9c3d-bb2a5578bd3c
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-FlightIdentity
+    ObjectId: aa2dc715-d000-4a40-b847-c2720b687906
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-TestIdentity
+    ObjectId: 9a5caec6-d5e5-496a-90c6-78522ccb3236
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: WaveSpaces DevEnv Creator (PME)
+    ObjectId: 2a7cb8a4-098e-43e2-bd92-54cb2fc7204b
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hulk-BuildMediaTool
+    ObjectId: c98a04d2-2439-4b63-aeb2-5f8ecce58e05
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hawkeye-BuildMediaTool
+    ObjectId: 42aa7b54-c40a-43ca-b284-6361c3968dd7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-ironman-BuildMediaTool
+    ObjectId: ac4e93af-d1c2-4da8-9106-df22526e2bdb
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-thor-BuildMediaTool
+    ObjectId: e0fa8433-82d6-4185-96e6-7e33047f4911
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-blackwidow-BuildMediaTool
+    ObjectId: dcb388c7-2c21-4016-a5ee-0ae555ad1aca
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-captainamerica-BuildMediaTool
+    ObjectId: 46055d2e-2909-4a01-b7ec-8fb20df63294
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Partner Source Scheduler
+    ObjectId: 1a924a63-e166-4010-8213-6dcb23e1767c
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Prime-SignCertInstaller-Test
+    ObjectId: e8e9ea82-2ec2-4d38-b507-90c37b98d396
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipleType: Application
+
+    DisplayName: Prime-SignCertInstaller-Flight
+    ObjectId: 9a55e86c-c33c-465d-a4df-1745ca4fe4f1
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipleType: Application
+
+    DisplayName: Prime-SignCertInstaller-Prod
+    ObjectId: eb3ca9f8-2693-4428-8762-c1f74a92fa47
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipleType: Application
+
+    DisplayName: ap-pme-analog
+    ObjectId: 6f6e1592-507e-48bc-a567-8ba2e253740d
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: GSP Build Kit Automation Service
+    ObjectId: 82482ada-2fa5-43f8-99b8-5ba18164741d
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: SignCertInstaller-PME
+    ObjectId: dcf86b74-b1d8-42e8-8fb3-ce15cbb98ac5
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Microsoft.Servicing.Packaging.CertificateInstaller.Dev
+    ObjectId: e2021205-627c-4d8a-a1f7-671860ab1a9f
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Microsoft.Servicing.Packaging.CertificateInstaller.PPE
+    ObjectId: 85bcd838-6db1-4ccb-8346-f5a2df9a3db4
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Microsoft.Servicing.Packaging.CertificateInstaller.PROD
+    ObjectId: b8e84aee-0e56-45d8-bac4-c7c4b201fb90
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: VSEng-DotNetWindowsTestCertsPME
+    ObjectId: 3848729a-892d-4e5e-82ef-f2dfd5eccdf7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: XboxEsPme
+    ObjectId: ffc08c3e-96fc-478c-bc74-f735ab9992fc
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+
+Vault: pmetb-kv2
+ResourceGroup: TouchdownBuildVaults
+ResourceId: /subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/TouchdownBuildVaults/providers/Microsoft.KeyVault/vaults/pmetb-kv2
+  Access Policies:
+    DisplayName: fastbuild-test-sign-certinstaller
+    ObjectId: 4415dbdb-2233-4a7b-b2de-13e58fe4153d
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: fastbuild-flight-sign-certinstaller
+    ObjectId: 022d0170-6892-4290-8e23-c80c5ccc7b83
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: fastbuild-production-sign-certinstaller
+    ObjectId: 82e5fbfe-4956-47e6-8d70-f78f1be6686b
+    PermsKeys: List Get
+    PermsSecrets: Get List
+    PermsCertificates: List Get
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-ProdIdentity
+    ObjectId: d835a6df-0d94-4f07-9c3d-bb2a5578bd3c
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-FlightIdentity
+    ObjectId: aa2dc715-d000-4a40-b847-c2720b687906
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-TestIdentity
+    ObjectId: 9a5caec6-d5e5-496a-90c6-78522ccb3236
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipleType: Application
+
+    DisplayName: WaveSpaces DevEnv Creator (PME)
+    ObjectId: 2a7cb8a4-098e-43e2-bd92-54cb2fc7204b
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hulk-BuildMediaTool
+    ObjectId: c98a04d2-2439-4b63-aeb2-5f8ecce58e05
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hawkeye-BuildMediaTool
+    ObjectId: 42aa7b54-c40a-43ca-b284-6361c3968dd7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-ironman-BuildMediaTool
+    ObjectId: ac4e93af-d1c2-4da8-9106-df22526e2bdb
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-thor-BuildMediaTool
+    ObjectId: e0fa8433-82d6-4185-96e6-7e33047f4911
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-blackwidow-BuildMediaTool
+    ObjectId: dcb388c7-2c21-4016-a5ee-0ae555ad1aca
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-captainamerica-BuildMediaTool
+    ObjectId: 46055d2e-2909-4a01-b7ec-8fb20df63294
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Partner Source Scheduler
+    ObjectId: 1a924a63-e166-4010-8213-6dcb23e1767c
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Prime-SignCertInstaller-Test
+    ObjectId: e8e9ea82-2ec2-4d38-b507-90c37b98d396
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipleType: Application
+
+    DisplayName: Prime-SignCertInstaller-Flight
+    ObjectId: 9a55e86c-c33c-465d-a4df-1745ca4fe4f1
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipleType: Application
+
+    DisplayName: Prime-SignCertInstaller-Prod
+    ObjectId: eb3ca9f8-2693-4428-8762-c1f74a92fa47
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipleType: Application
+
+    DisplayName: ap-pme-analog
+    ObjectId: 6f6e1592-507e-48bc-a567-8ba2e253740d
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: GSP Build Kit Automation Service
+    ObjectId: 82482ada-2fa5-43f8-99b8-5ba18164741d
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: SignCertInstaller-PME
+    ObjectId: dcf86b74-b1d8-42e8-8fb3-ce15cbb98ac5
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Microsoft.Servicing.Packaging.CertificateInstaller.Dev
+    ObjectId: e2021205-627c-4d8a-a1f7-671860ab1a9f
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Microsoft.Servicing.Packaging.CertificateInstaller.PPE
+    ObjectId: 85bcd838-6db1-4ccb-8346-f5a2df9a3db4
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Microsoft.Servicing.Packaging.CertificateInstaller.PROD
+    ObjectId: b8e84aee-0e56-45d8-bac4-c7c4b201fb90
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: VSEng-DotNetWindowsTestCertsPME
+    ObjectId: 3848729a-892d-4e5e-82ef-f2dfd5eccdf7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: XboxEsPme
+    ObjectId: ffc08c3e-96fc-478c-bc74-f735ab9992fc
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+
+Vault: pmetb-kv3
+ResourceGroup: TouchdownBuildVaults
+ResourceId: /subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/TouchdownBuildVaults/providers/Microsoft.KeyVault/vaults/pmetb-kv3
+  Access Policies:
+    DisplayName: fastbuild-test-sign-certinstaller
+    ObjectId: 4415dbdb-2233-4a7b-b2de-13e58fe4153d
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: fastbuild-flight-sign-certinstaller
+    ObjectId: 022d0170-6892-4290-8e23-c80c5ccc7b83
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: fastbuild-production-sign-certinstaller
+    ObjectId: 82e5fbfe-4956-47e6-8d70-f78f1be6686b
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-ProdIdentity
+    ObjectId: d835a6df-0d94-4f07-9c3d-bb2a5578bd3c
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-FlightIdentity
+    ObjectId: aa2dc715-d000-4a40-b847-c2720b687906
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-TestIdentity
+    ObjectId: 9a5caec6-d5e5-496a-90c6-78522ccb3236
+    PermsKeys: get list
+    PermsSecrets: list get
+    PermsCertificates: get list
+    PrincipleType: Application
+
+    DisplayName: WaveSpaces DevEnv Creator (PME)
+    ObjectId: 2a7cb8a4-098e-43e2-bd92-54cb2fc7204b
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hulk-BuildMediaTool
+    ObjectId: c98a04d2-2439-4b63-aeb2-5f8ecce58e05
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hawkeye-BuildMediaTool
+    ObjectId: 42aa7b54-c40a-43ca-b284-6361c3968dd7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-ironman-BuildMediaTool
+    ObjectId: ac4e93af-d1c2-4da8-9106-df22526e2bdb
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-thor-BuildMediaTool
+    ObjectId: e0fa8433-82d6-4185-96e6-7e33047f4911
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-blackwidow-BuildMediaTool
+    ObjectId: dcb388c7-2c21-4016-a5ee-0ae555ad1aca
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-captainamerica-BuildMediaTool
+    ObjectId: 46055d2e-2909-4a01-b7ec-8fb20df63294
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Partner Source Scheduler
+    ObjectId: 1a924a63-e166-4010-8213-6dcb23e1767c
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Prime-SignCertInstaller-Test
+    ObjectId: e8e9ea82-2ec2-4d38-b507-90c37b98d396
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipleType: Application
+
+    DisplayName: Prime-SignCertInstaller-Flight
+    ObjectId: 9a55e86c-c33c-465d-a4df-1745ca4fe4f1
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipleType: Application
+
+    DisplayName: Prime-SignCertInstaller-Prod
+    ObjectId: eb3ca9f8-2693-4428-8762-c1f74a92fa47
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipleType: Application
+
+    DisplayName: ap-pme-analog
+    ObjectId: 6f6e1592-507e-48bc-a567-8ba2e253740d
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: GSP Build Kit Automation Service
+    ObjectId: 82482ada-2fa5-43f8-99b8-5ba18164741d
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: SignCertInstaller-PME
+    ObjectId: dcf86b74-b1d8-42e8-8fb3-ce15cbb98ac5
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Microsoft.Servicing.Packaging.CertificateInstaller.Dev
+    ObjectId: e2021205-627c-4d8a-a1f7-671860ab1a9f
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Microsoft.Servicing.Packaging.CertificateInstaller.PPE
+    ObjectId: 85bcd838-6db1-4ccb-8346-f5a2df9a3db4
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Microsoft.Servicing.Packaging.CertificateInstaller.PROD
+    ObjectId: b8e84aee-0e56-45d8-bac4-c7c4b201fb90
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: VSEng-DotNetWindowsTestCertsPME
+    ObjectId: 3848729a-892d-4e5e-82ef-f2dfd5eccdf7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: XboxEsPme
+    ObjectId: ffc08c3e-96fc-478c-bc74-f735ab9992fc
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+
+Vault: pmetb-kv4
+ResourceGroup: TouchdownBuildVaults
+ResourceId: /subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/TouchdownBuildVaults/providers/Microsoft.KeyVault/vaults/pmetb-kv4
+  Access Policies:
+    DisplayName: fastbuild-test-sign-certinstaller
+    ObjectId: 4415dbdb-2233-4a7b-b2de-13e58fe4153d
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: fastbuild-flight-sign-certinstaller
+    ObjectId: 022d0170-6892-4290-8e23-c80c5ccc7b83
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: fastbuild-production-sign-certinstaller
+    ObjectId: 82e5fbfe-4956-47e6-8d70-f78f1be6686b
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-ProdIdentity
+    ObjectId: d835a6df-0d94-4f07-9c3d-bb2a5578bd3c
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-FlightIdentity
+    ObjectId: aa2dc715-d000-4a40-b847-c2720b687906
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipleType: Application
+
+    DisplayName: BuildFoundationSignCertInstaller-TestIdentity
+    ObjectId: 9a5caec6-d5e5-496a-90c6-78522ccb3236
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipleType: Application
+
+    DisplayName: WaveSpaces DevEnv Creator (PME)
+    ObjectId: 2a7cb8a4-098e-43e2-bd92-54cb2fc7204b
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hulk-BuildMediaTool
+    ObjectId: c98a04d2-2439-4b63-aeb2-5f8ecce58e05
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-hawkeye-BuildMediaTool
+    ObjectId: 42aa7b54-c40a-43ca-b284-6361c3968dd7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-ironman-BuildMediaTool
+    ObjectId: ac4e93af-d1c2-4da8-9106-df22526e2bdb
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-thor-BuildMediaTool
+    ObjectId: e0fa8433-82d6-4185-96e6-7e33047f4911
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-blackwidow-BuildMediaTool
+    ObjectId: dcb388c7-2c21-4016-a5ee-0ae555ad1aca
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: MediaCreation-captainamerica-BuildMediaTool
+    ObjectId: 46055d2e-2909-4a01-b7ec-8fb20df63294
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Partner Source Scheduler
+    ObjectId: 1a924a63-e166-4010-8213-6dcb23e1767c
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Prime-SignCertInstaller-Test
+    ObjectId: e8e9ea82-2ec2-4d38-b507-90c37b98d396
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipleType: Application
+
+    DisplayName: Prime-SignCertInstaller-Flight
+    ObjectId: 9a55e86c-c33c-465d-a4df-1745ca4fe4f1
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipleType: Application
+
+    DisplayName: Prime-SignCertInstaller-Prod
+    ObjectId: eb3ca9f8-2693-4428-8762-c1f74a92fa47
+    PermsKeys: get list
+    PermsSecrets: get list
+    PermsCertificates: get list
+    PrincipleType: Application
+
+    DisplayName: ap-pme-analog
+    ObjectId: 6f6e1592-507e-48bc-a567-8ba2e253740d
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: GSP Build Kit Automation Service
+    ObjectId: 82482ada-2fa5-43f8-99b8-5ba18164741d
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: SignCertInstaller-PME
+    ObjectId: dcf86b74-b1d8-42e8-8fb3-ce15cbb98ac5
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Microsoft.Servicing.Packaging.CertificateInstaller.Dev
+    ObjectId: e2021205-627c-4d8a-a1f7-671860ab1a9f
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Microsoft.Servicing.Packaging.CertificateInstaller.PPE
+    ObjectId: 85bcd838-6db1-4ccb-8346-f5a2df9a3db4
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: Microsoft.Servicing.Packaging.CertificateInstaller.PROD
+    ObjectId: b8e84aee-0e56-45d8-bac4-c7c4b201fb90
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: VSEng-DotNetWindowsTestCertsPME
+    ObjectId: 3848729a-892d-4e5e-82ef-f2dfd5eccdf7
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application
+
+    DisplayName: XboxEsPme
+    ObjectId: ffc08c3e-96fc-478c-bc74-f735ab9992fc
+    PermsKeys: Get List
+    PermsSecrets: Get List
+    PermsCertificates: Get List
+    PrincipleType: Application

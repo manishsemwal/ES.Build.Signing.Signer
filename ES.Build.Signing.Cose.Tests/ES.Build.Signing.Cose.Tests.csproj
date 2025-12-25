@@ -1,0 +1,40 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <ManagePackageVersionsCentrally>false</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CoseHandler" Version="1.6.5" />
+    <PackageReference Include="coverlet.collector" Version="6.0.0" />
+    <PackageReference Include="Microsoft.CoseSign1.Esrp" Version="1.0.3231.22" />
+    <PackageReference Include="Microsoft.ESRP.Gateway.Client" Version="1.0.3267.25" />
+    <PackageReference Include="Microsoft.ESRP.Gateway.Client.Abstractions" Version="1.0.3267.25" />
+    <PackageReference Include="Microsoft.ESRP.Gateway.Client.Azure" Version="1.0.3231.22" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.8.0" />
+    <PackageReference Include="MSTest.TestAdapter" Version="3.1.1" />
+    <PackageReference Include="MSTest.TestFramework" Version="3.1.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ES.Build.Certificates\ES.Build.Certificates.csproj" />
+    <ProjectReference Include="..\ES.Build.Signing.Cose\ES.Build.Signing.Cose.csproj" />
+    <ProjectReference Include="..\TestExtensions\ES.Build.TestExtensions.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Microsoft.VisualStudio.TestTools.UnitTesting" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="TestContent\Microsoft_Testing_Root_Certificate_Authority_2010.cer">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

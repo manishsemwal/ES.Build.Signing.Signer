@@ -1,0 +1,197 @@
+# This is the certificate requester generate job
+parameters:
+  - name: akv
+    displayName: 'Azure Key Vault Uri'
+    type: string
+
+  - name: certNameFilter
+    displayName: 'Certificate Filter Regex'
+    type: string
+
+  - name: akvServiceConnection
+    displayName: "AKV Service Connection"
+    type: string
+
+  - name: akvConnectionId
+    displayName: "AKV Service Connection ID"
+    type: string
+
+  - name: certInfos
+    displayName: "Path to certificate infos"
+    type: string
+
+  - name: certificateUtilArtifact
+    displayName: "Artifact Containing ES.Build.Certificates.Requester"
+    type: string
+  
+  - name: clientId
+    displayName: "AKV Client ID"
+    type: string
+
+  - name: clobber
+    displayName: 'Clobber pending requests'
+    type: boolean
+    default: false
+
+  - name: sca
+    displayName: 'Submit CALM'
+    type: boolean
+    default: false
+
+  - name: storageServiceConnection
+    displayName: "Storage Service Connection"
+    type: string
+
+  - name: storageAccountName
+    displayName: "Storage Account Name"
+    type: string
+
+  - name: tenantName
+    displayName: "AKV Tenant ID"
+    type: string
+
+jobs:
+- job: ReleaseJob
+  displayName: "🔃 Create & Upload Certificate Requests"
+  pool:
+    type: release  # read more about custom job types at https://aka.ms/obpipelines/yaml/jobs
+  templateContext:
+    inputs:
+    - input: pipelineArtifact  # Type of the artifact
+      pipeline: "ES.Build.Signing-CI-OneBranch"
+      artifactName: ${{ parameters.certificateUtilArtifact }} # Name of the artifact
+  variables:
+    artifactSuffix: $(System.JobAttempt) # this is used to create a unique name for the artifacts
+    requestFolder: $(Pipeline.Workspace)\Requests-$(artifactSuffix)
+    requesterExePath: $(Pipeline.Workspace)\CertificateRequester\ES.Build.Certificates.Requester\ES.Build.Certificates.Requester.exe
+    appSettingsPath: $(Pipeline.Workspace)\CertificateRequester\ES.Build.Certificates.Requester\appsettings.json
+    storageContainer: pending-certificate-requests
+  steps:
+    - ${{ each parameter in parameters }}:
+      - ${{ if eq(length(parameter.Value), 0) }}:
+          - task: PowerShell@2
+            displayName: "❌ Invalid required parameter: ${{ parameter.Key }}"
+            inputs:
+              targetType: inline
+              script: |
+                Write-Host "##vso[task.logissue type=error;]Parameter cannot be blank."
+                Write-Host "##vso[task.complete result=Failed;]"
+              errorActionPreference: stop
+              showWarnings: true
+              failOnStderr: true
+
+    - powershell: |
+        Write-Host "📚 ************** Installed software *************"
+        dotnet --list-sdks
+        dotnet --list-runtimes
+        az -v
+        Write-Host "📚 ************** Environment variables *************"
+        Get-ChildItem ENV:
+        Write-Host "🖥️ ************** System information *************"
+        systeminfo
+        Get-CimInstance -ClassName Win32_ComputerSystem | Format-List -Property NumberOfProcessors, NumberOfLogicalProcessors
+      displayName: "📢 Display agent information"
+
+    - task: CmdLine@2
+      displayName: '🔎 List Workspace'
+      inputs:
+        script: |
+          cd /d $(Pipeline.Workspace)
+          dir /b /a /s
+
+    # Needed because OB release agents have multiple entra identities configured,
+    # so we need to specify which one to use for login
+    - task: PowerShell@2
+      displayName: '⚙️ Configure AppSettings and Install Az PowerShell Modules'
+      inputs:
+        targetType: 'inline'
+        script: |
+          Write-Host "⚙️ ************** Configure CertificateRequester AppSettings *************"
+
+          $jsonContent = @"
+          {
+            "AkvRetry": {
+                "Delay": "00:00:02",
+                "MaxDelay": "00:00:16",
+                "MaxRetries": 5,
+                "Mode": "Exponential"
+            },
+            "Auth": {
+                "TenantName": "${{parameters.tenantName}}",
+                "ClientID": "${{parameters.clientId}}",
+                "ServiceConnectionId": "${{parameters.akvConnectionId}}"
+            },
+            "PkitaConfiguration": {
+                "PkitaClientAuth": {
+                    "TenantName": "PME",
+                    "ClientID": "39c5e23a-aad9-4669-bcaa-8fc3abd979f4",
+                    "ServiceConnectionId": "17235e26-8475-49dd-bcf2-b2b130fee4fe"
+                },
+                "PkitaAkvAuth": {
+                    "TenantName": "PME",
+                    "ClientID": "39c5e23a-aad9-4669-bcaa-8fc3abd979f4",
+                    "ServiceConnectionId": "17235e26-8475-49dd-bcf2-b2b130fee4fe"
+                },
+                "EsrpConfig": {
+                    "ClientId": "39c5e23a-aad9-4669-bcaa-8fc3abd979f4",
+                    "TenantId": "975f013f-7f24-47e8-a7d3-abc4752bf346",
+                    "RequestSigningCert": {
+                        "KeyVaultUri": "https://pkita-ops-ppe.vault.azure.net/",
+                        "KeyVaultCertName": "PKITA-Test-PPE-39c5"
+                    }
+                }
+            }
+          }
+          "@
+
+          Set-Content -Path $(appSettingsPath) -Value $jsonContent
+          cat $(appSettingsPath)
+
+          Write-Host "☁️ ************** Install Az PowerShell Modules required for AzureFileCopy *************"
+
+          Get-PackageProvider -Name NuGet -ForceBootstrap
+          Install-Module -Name Az.Resources -Verbose -Force -AllowClobber
+          Install-Module -Name Az.Storage -Verbose -Force -AllowClobber
+          Uninstall-AzureRm -Verbose
+
+    - task: AzureCLI@2
+      displayName: 'Register service connection for current run'
+      inputs:
+        azureSubscription: 'PKITA-Test-CertReq-PPE'
+        scriptType: 'ps'
+        scriptLocation: 'inlineScript'
+        inlineScript: 'echo "Registering service connection for current run..."'
+        visibleAzLogin: false
+
+    - task: AzureCLI@2
+      displayName: '📤 Upload Self-Signed Test Certificates to Staging Vault'
+      inputs:
+        azureSubscription: ${{ parameters.akvServiceConnection }}
+        scriptType: ps
+        scriptLocation: inlineScript
+        addSpnToEnvironment: true
+        inlineScript: |
+          Set-PSDebug -Trace 1
+          cd $(Pipeline.Workspace)
+          Invoke-Expression -Command "$(requesterExePath) generate /c ${{parameters.certInfos}} /reqs:$(requestFolder) /akv:${{parameters.akv}} /sca:${{parameters.sca}} /clobber:${{parameters.clobber}} /cf:""${{parameters.certNameFilter}}"" /Verbose"
+      env:
+        SYSTEM_ACCESSTOKEN: $(System.AccessToken)
+
+    - task: AzureCLI@2
+      displayName: '🗃️ Save PKCS#10 Request Files to Azure Storage'
+      inputs:
+        azureSubscription: ${{ parameters.storageServiceConnection }}
+        scriptType: ps
+        scriptLocation: inlineScript
+        addSpnToEnvironment: true
+        inlineScript: |
+          Set-PSDebug -Trace 1
+          az --version
+          cd $(Pipeline.Workspace)
+
+          az storage blob upload-batch `
+            --account-name ${{ parameters.storageAccountName }} `
+            --destination $(storageContainer) `
+            --destination-path $(Build.BuildId) `
+            --source $(requestFolder) `
+            --auth-mode login

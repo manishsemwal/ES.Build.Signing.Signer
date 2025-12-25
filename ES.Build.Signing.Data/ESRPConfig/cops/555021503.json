@@ -1,0 +1,18 @@
+[
+  {
+    "KeyCode" : "CP-231093",
+    "OperationCode" : "SigntoolSign",
+    "Parameters" : {
+      "OpusName" : "Microsoft",
+      "OpusInfo" : "http://www.microsoft.com",
+      "FileDigest" : "/fd \"SHA256\"",
+      "PageHash" : "/PH",
+      "TimeStamp" : "/tr \"http://rfc3161.gtm.corp.microsoft.com/TSS/HttpTspServer\" /td sha256"
+    }
+  },
+  {
+    "KeyCode" : "CP-231093",
+    "OperationCode" : "SigntoolVerify",
+    "Parameters" : {}
+  }
+]

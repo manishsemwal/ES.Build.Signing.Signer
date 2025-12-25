@@ -1,0 +1,139 @@
+{
+    "$schema": "https://ev2schema.azure.net/schemas/2020-01-01/scopeBindings.json",
+    "contentVersion": "1.0.0.0",
+    "scopeBindings": [
+      {
+        "scopeTagName": "afdBindings",
+        "bindings": [
+          {
+            "find": "__CDN_PROFILE__",
+            "replaceWith": "$config(afdName)"
+          },
+          {
+            "find": "__ENDPOINT_NAME__",
+            "replaceWith": "$config(afdEnpointString)"
+          },
+          {
+            "find": "__DEFAULT_ORIGIN__",
+            "replaceWith": "$config(defaultOrigin)"
+          },
+          {
+            "find": "__DEFAULT_ROUTE__",
+            "replaceWith": "$config(defaultRouteName)"
+          },
+          {
+            "find": "__ORIGIN_GROUP__",
+            "replaceWith": "$config(originGroupName)"
+          },
+          {
+            "find": "__ORIGIN_NAME__",
+            "replaceWith": "$config(originName)"
+          }
+        ]
+      },
+      {
+        "scopeTagName": "afdOriginBindings",
+        "bindings": [
+          {
+            "find": "__PROFILE_NAME__",
+            "replaceWith": "$config(afdName)"
+          },
+          {
+            "find": "__ORIGIN_GROUP__",
+            "replaceWith": "$config(originGroupName)"
+          },
+          {
+            "find": "__ORIGIN_NAME__",
+            "replaceWith": "$config(envType)-$config(stamp$stamp().purpose)-$location()"
+          },
+          {
+            "find": "__ORIGIN_HOST__",
+            "replaceWith": "$serviceResourceDefinition(keyvaultResourceDefinition).action(deploy).outputs(keyVaultHostName.value)"
+          }
+        ]
+      },
+      {
+        "scopeTagName": "akvBindings",
+        "bindings": [
+          {
+            "find": "__REGION__",
+            "replaceWith": "$location()"
+          },
+          {
+            // AKV names are limited to 24 characters, so need to set these values accordingly.
+            // AKV name should evaluate to <envType>-<purpose>-<stampNumber>
+            "find": "__AKV_NAME__",
+            "replaceWith": "" // e.g. dev-test-wus-1, bxl-td-eus-2, rslab-flight-wcus-3, etc.
+          },
+          {
+            "find": "__PREFIX__",
+            "replaceWith": "$config(envType)"
+          },
+          {
+            "find": "__SUFFIX__",
+            "replaceWith": "$config(regionAbbrv.$location())"
+          },
+          {
+            "find": "[\n        \"__VAULT.LIST__\"\n      ]",
+            "replaceWith": "$config(keyVaults)"
+          },
+          {
+            "find": "__NSP_NAME__",
+            "replaceWith": "nsp-$location()" // e.g. nsp-westus3
+          },
+          {
+            "find": "[\n        \"__RESOURCES.LIST__\"\n      ]",
+            "replaceWith": "$serviceResourceDefinition(keyvaultResourceDefinition).action(deploy).outputsRaw(deployedVaults.value)"
+          },
+          {
+            "find": "__NSP_PROFILE_NAME__",
+            "replaceWith": "$ring()"
+          },
+          {
+            "find": "__LOG_ANALYTICS_WORKSPACE_ID__",
+            "replaceWith": "$config(logAnalyticsWorkspaceId)"
+          }
+        ]
+      },
+      {
+        "scopeTagName": "nspBindings",
+        "bindings": [
+          {
+            "find": "__REGION__",
+            "replaceWith": "$location()"
+          },
+          {
+            "find": "__NSP_NAME__",
+            "replaceWith": "nsp-$location()" // e.g. nsp-westus3
+          },
+          // We are using distinct NSP profiles for each ring so that policy changes are
+          // only applied to a single ring at a time. 
+          {
+            "find": "__NSP_PROFILE_NAME__",
+            "replaceWith": "$ring()"
+          },
+          {
+            "find": "[\n        \"__RESOURCES.LIST__\"\n      ]",
+            "replaceWith": "$config(resources)"
+          },
+          {
+            "find": "__NSP_ACCESS_MODE__",
+            "replaceWith": "$config(accessMode)"
+          }
+        ]
+      },
+      {
+        "scopeTagName": "Subscription",
+        "bindings": [
+            {
+                "find": "__SUBSCRIPTION_NAME__",
+                "replaceWith": "$config(subscription.name)"
+            },
+            {
+                "find": "__SUBSCRIPTION_ID__",
+                "replaceWith": "$config(subscription.id)"
+            }
+        ]
+      }
+    ]
+  }

@@ -1,0 +1,83 @@
+﻿<ArrayOfScenarioFilter xmlns="http://schemas.datacontract.org/2004/07/ES.Build.Signing.Library" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+  <ScenarioFilter>
+    <Keys xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>foo</a:string>
+    </Keys>
+    <Scenarios>
+      <Scenario>
+        <Name>TestScenario</Name>
+      </Scenario>
+    </Scenarios>
+  </ScenarioFilter>
+  <ScenarioFilter>
+    <Keys xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>ba</a:string>
+    </Keys>
+    <Scenarios>
+      <Scenario>
+        <Algorithm>Sha1And2</Algorithm>
+        <EkuType>UseForWildcardTest</EkuType>
+        <Hash>File</Hash>
+      </Scenario>
+    </Scenarios>
+  </ScenarioFilter>
+  <ScenarioFilter>
+    <Keys xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>bar*</a:string>
+    </Keys>
+    <Scenarios>
+      <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <EkuType>cs</EkuType>
+        <Hash>File</Hash>
+        <Name>bar* branch wildcard test</Name>
+      </Scenario>
+    </Scenarios>
+  </ScenarioFilter>
+  <ScenarioFilter>
+    <Keys xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>baz</a:string>
+    </Keys>
+    <Scenarios>
+      <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <ArchitectureCertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+          <a:KeyValueOfstringArrayOfstringty7Ep6D1>
+            <a:Key>x86</a:Key>
+            <a:Value>
+              <a:string>dummy</a:string>
+            </a:Value>
+          </a:KeyValueOfstringArrayOfstringty7Ep6D1>
+          <a:KeyValueOfstringArrayOfstringty7Ep6D1>
+            <a:Key>amd64</a:Key>
+            <a:Value>
+              <a:string>dummy</a:string>
+            </a:Value>
+          </a:KeyValueOfstringArrayOfstringty7Ep6D1>
+        </ArchitectureCertificateInfos>
+        <EkuType>cs</EkuType>
+        <Hash>File</Hash>
+      </Scenario>
+    </Scenarios>
+  </ScenarioFilter>
+  <ScenarioFilter>
+    <Keys xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+      <a:string>quux</a:string>
+    </Keys>
+    <Scenarios>
+      <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <ArchitectureCertificateInfos xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+          <a:KeyValueOfstringArrayOfstringty7Ep6D1>
+            <a:Key>any</a:Key>
+            <a:Value>
+              <a:string>dummy</a:string>
+            </a:Value>
+          </a:KeyValueOfstringArrayOfstringty7Ep6D1>
+        </ArchitectureCertificateInfos>
+        <EkuType>cs</EkuType>
+        <Hash>File</Hash>
+      </Scenario>
+    </Scenarios>
+  </ScenarioFilter>
+</ArrayOfScenarioFilter>

@@ -1,0 +1,12 @@
+[
+    {
+        "KeyCode": "CP-469451",
+        "OperationCode": "CoseSign",
+        "ToolName": "sign",
+        "ToolVersion": "1.0",
+        "Parameters": {
+            "ContentType": "application/spdx+json",
+            "CoseFlags": "hashalg=sha384 detached"
+        }
+    }
+]

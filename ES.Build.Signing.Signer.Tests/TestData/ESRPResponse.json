@@ -1,0 +1,30 @@
+﻿{
+  "submissionResponses": [
+    {
+      "fileStatusDetail": [
+        {
+          "sourceHash": "kQXRtP2jEPCR+Maq5K3g+hbLzUzKtmAg1iDASvBhlxY=",
+          "hashType": "sha256",
+          "destinationHash": null,
+          "certificateThumbprint": null,
+          "destinationLocation": "D:\\wd\\out\\makeimg.BSPDB.xml.cab",
+          "destinationFileSizeInBytes": 494,
+          "sourceLocation": "D:\\wd\\out\\makeimg.BSPDB.xml.cab"
+        }
+      ],
+      "operationId": "b05f4d82-94e1-4b04-84af-4fa58dd511cd",
+      "customerCorrelationId": "f530d5fc-62d1-4488-a4ce-4e6c02484d84",
+      "statusCode": "failDoNotRetry",
+      "errorInfo": {
+        "code": "NeoSigningServiceFailedError",
+        "details": {
+          "error": "An exception occurred in the NEO Static Signer service.",
+          "exception": "Sign operation failed: The following operation set code does not exist: SigntoolSignNoVerify For RequestId: b05f4d82-94e1-4b04-84af-4fa58dd511cd"
+        },
+        "innerError": null
+      }
+    }
+  ],
+  "esrpClientSessionGuid": "0a2921a5-5edf-4d5c-b14e-da5d1af83960",
+  "version": "1.0.0"
+}

@@ -1,0 +1,43 @@
+{
+    "Version": "1.0.1",
+    "Owner": "ft_signing_hot",
+    "AreaPath": "OS\\Core\\ES\\BLD-Build\\IDEAS\\Signing",
+    "IncidentTeam": "Windows Build Signing",
+    "InstallScenarios": [
+        {
+            "Name": "Test-Fast-PME",
+            "SetCertificateType": "Test",
+            "KeyVaultURLs": [
+                "https://pmees-fast-test-kv1.vault.azure.net/",
+                "https://pmees-fast-test-kv2.vault.azure.net/",
+                "https://pmees-fast-test-kv3.vault.azure.net/"
+            ],
+            "StoreName": "ES_Test",
+            "StoreLocation": "CurrentUser",
+            "LastUpdateUri": "https://public-lastupdate.azurewebsites.net/certificatelastupdate/estest-im.txt",
+            "InstallDynamicCertChains": "True"
+        },
+        {
+            "Name": "Flight-ESRP-IM-PME",
+            "KeyVaultURLs": [
+                "https://pmees-im-flight-kv1.vault.azure.net/",
+                "https://pmees-im-flight-kv2.vault.azure.net/"
+            ],
+            "StoreName": "My",
+            "StoreLocation": "CurrentUser",
+            "LastUpdateUri": "https://public-lastupdate.azurewebsites.net/certificatelastupdate/esflight-im.txt",
+            "InstallDynamicCertChains": "True"
+        },
+        {
+            "Name": "Prod-ESRP-IM-PME",
+            "KeyVaultURLs": [
+                "https://pmees-im-prod-kv1.vault.azure.net/",
+                "https://pmees-im-prod-kv2.vault.azure.net/"
+            ],
+            "StoreName": "My",
+            "StoreLocation": "CurrentUser",
+            "LastUpdateUri": "https://public-lastupdate.azurewebsites.net/certificatelastupdate/esprod-im.txt",
+            "InstallDynamicCertChains": "True"
+        }
+    ]
+}

@@ -1,0 +1,126 @@
+{
+    "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
+    "contentVersion": "1.0.0.0",
+    "parameters": {
+        "instanceCount": {
+            "type": "int"
+        },
+        "keyVaultPrefix": {
+            "type": "string"
+        },
+        "resourceGroupName": {
+            "type": "string"
+        },
+        "regions": {
+            "type": "array"
+        },
+        "allAccessIdentities": {
+            "type": "array"
+        },
+        "readonlyIdentities": {
+            "type": "array"
+        },
+        "limitedReadIdentities": {
+            "type": "array"
+        }
+    },
+    "variables": {
+        "allPermissions": [
+            "all"
+        ],
+        "readonlyPermissions": [
+            "get",
+            "list"
+        ],
+        "limitedReadPermissions": [
+            "list"
+        ],
+        "copy": [
+            {
+                "name": "keyVaults",
+                "count": "[parameters('instanceCount')]",
+                "input": {
+                    "resourceName": "[concat(parameters('keyVaultPrefix'), '-kv', add(copyIndex('keyVaults'), 1))]",
+                    "region": "[parameters('regions')[copyIndex('keyVaults')]]"
+                }
+            },
+            {
+                "name": "allPermissionAccessPolicies",
+                "count": "[length(parameters('allAccessIdentities'))]",
+                "input": {
+                    "tenantId": "[subscription().tenantId]",
+                    "objectId": "[parameters('allAccessIdentities')[copyIndex('allPermissionAccessPolicies')]]",
+                    "permissions": {
+                        "keys": "[variables('allPermissions')]",
+                        "secrets": "[variables('allPermissions')]",
+                        "certificates": "[variables('allPermissions')]"
+                    }
+                }
+            },
+            {
+                "name": "readonlyAccessPolicies",
+                "count": "[length(parameters('readonlyIdentities'))]",
+                "input": {
+                    "tenantId": "[subscription().tenantId]",
+                    "objectId": "[parameters('readonlyIdentities')[copyIndex('readonlyAccessPolicies')]]",
+                    "permissions": {
+                        "keys": "[variables('readonlyPermissions')]",
+                        "secrets": "[variables('readonlyPermissions')]",
+                        "certificates": "[variables('readonlyPermissions')]"
+                    }
+                }
+            },
+            {
+                "name": "limitedReadAccessPolicies",
+                "count": "[length(parameters('limitedReadIdentities'))]",
+                "input": {
+                    "tenantId": "[subscription().tenantId]",
+                    "objectId": "[parameters('limitedReadIdentities')[copyIndex('limitedReadAccessPolicies')]]",
+                    "permissions": {
+                        "keys": "[variables('limitedReadPermissions')]",
+                        "secrets": "[variables('limitedReadPermissions')]",
+                        "certificates": "[variables('limitedReadPermissions')]"
+                    }
+                }
+            }
+        ]
+    },
+    "resources": [
+        {
+            "copy": {
+                "name": "keyVaults",
+                "count": "[length(variables('keyVaults'))]"
+            },
+            "type": "Microsoft.KeyVault/vaults",
+            "name": "[concat(variables('keyVaults')[copyIndex()].resourceName)]",
+            "apiVersion": "2016-10-01",
+            "location": "[variables('keyVaults')[copyIndex()].region]",
+            "properties": {
+                "tenantId": "[subscription().tenantId]",
+                "sku": {
+                    "family": "A",
+                    "name": "premium"
+                },
+                "accessPolicies": [],
+                "enabledForDeployment": true,
+                "enabledForTemplateDeployment": true,
+                "enableSoftDelete": true
+            }
+        },
+        {
+            "copy": {
+                "name": "keyVaultAccessPolicies",
+                "count": "[length(variables('keyVaults'))]"
+            },
+            "dependsOn": [
+                "keyVaults"
+            ],
+            "name": "[concat(variables('keyVaults')[copyIndex()].resourceName, '/add')]",
+            "type": "Microsoft.KeyVault/vaults/accessPolicies",
+            "apiVersion": "2016-10-01",
+            "properties": {
+                "accessPolicies": "[concat(variables('allPermissionAccessPolicies'), variables('readonlyAccessPolicies'), variables('limitedReadAccessPolicies'))]"
+            }
+        }
+    ]
+}

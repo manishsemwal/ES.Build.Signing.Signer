@@ -1,0 +1,28 @@
+<CertificateInfo>
+  <AlgorithmType>MLDsa65</AlgorithmType>
+  <Architecture>any</Architecture>
+  <Description>Windows Phone WSCV</Description>
+  <EkuType>wscv_wp</EkuType>
+  <Ekus>
+    <EnhancedKeyUsage>
+      <Type>WscvWp</Type>
+    </EnhancedKeyUsage>
+    <EnhancedKeyUsage>
+      <Type>Cs</Type>
+    </EnhancedKeyUsage>
+    <EnhancedKeyUsage>
+      <Type>Wscv</Type>
+    </EnhancedKeyUsage>
+  </Ekus>
+  <HashAlgorithm>Sha384</HashAlgorithm>
+  <RootSubjectName>MLDSA-L5-TSS-SW-Test-Root-CA</RootSubjectName>
+  <IssuerSubjectName>MLDSA-L3-TSS-SW-Test-ICA</IssuerSubjectName>
+  <Subject>
+    <CommonName>Microsoft Corporation</CommonName>
+    <CountryOrRegion>US</CountryOrRegion>
+    <Location>Redmond</Location>
+    <Origin>Microsoft Corporation</Origin>
+    <State>Washington</State>
+  </Subject>
+  <TemplateName>MSITTestCodeSigningSha2WSCV-WP-AE</TemplateName>
+</CertificateInfo>

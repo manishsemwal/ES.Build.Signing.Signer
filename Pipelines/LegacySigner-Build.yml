@@ -1,0 +1,142 @@
+﻿parameters:
+  - name: isCI
+    displayName: 'Is CI?'
+    type: boolean
+    default: false
+jobs:
+- job: LegacySigner
+  displayName: LegacySigner
+  cancelTimeoutInMinutes: 1
+  pool:
+    type: windows
+  variables:
+  - group: OSGToolsBuildSecrets-FIC
+  - name: OBP_SIGNING_SETUP_DISABLE_RETRY_TIMEOUT
+    value: true
+  - name: nugetConfigPath
+    value: 'Nuget.config'
+  - name: ob_outputDirectory
+    value: $(Build.ArtifactStagingDirectory)\LegacySigner # this directory is uploaded to pipeline artifacts, reddog and cloudvault. More info at https://aka.ms/obpipelines/artifacts
+  - name: ob_sdl_codeSignValidation_excludes
+    value: '-|**\*.*' # cp_code being used for build tools is an internal certificate and will always cause code sign validation to fail
+  - name: BuildDate
+    value: $[format('{0:yyMMdd}', pipeline.startTime)]
+  - name: RevNum
+    value: $[counter(variables['BuildDate'], 1)]
+
+  # Flags to configure vpack task, only used in official pipeline runs
+  - name: ob_createvpack_enabled
+    value: ${{ parameters.isCI }}
+  - name: ob_createvpack_packagename
+    value: 'ES.Build.ClassicSigner'
+  - name: ob_createvpack_description
+    value: 'LegacySigner'
+  - name: ob_createvpack_owneralias
+    value: 'ft_signing@microsoft.com'
+  - name: ob_createvpack_provData
+    value: true
+  - name: ob_createvpack_versionAs
+    value: 'string'
+  - name: ob_createvpack_version
+    value: '$(VersionVpk)'
+  - name: ob_createvpack_metadata
+    value: '$(GIT_COMMIT)'
+
+  steps:
+  - task: PowerShell@2
+    displayName: 'Dump Variables'
+    inputs:
+      targetType: 'inline'
+      script: 'gci env:* | sort -Property Name'
+
+  - task: PowerShell@2
+    displayName: '[General] SET PACKAGE DATA'
+    inputs:
+      filePath: 'Pipelines\\SetPackageData.ps1'
+
+  - task: PowerShell@2
+    displayName: 'Give Permissions for VPack'
+    inputs:
+      pwsh: false
+      targetType: 'inline'
+      script: |
+        $pat = (Get-Item env:VPACK_PAT).Value
+        $patPrefix = $pat.Substring(0, 4)
+        Write-Host "Using pat '$patPrefix'"
+        # fix for onebranch pipelines to allow Install-Module to work
+        [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+        $feedUri = "https://pkgs.dev.azure.com/microsoft/osgtools/_packaging/OSGTools_PublicPackages/nuget/v2"
+        $patToken = $env:SYSTEM_ACCESSTOKEN | ConvertTo-SecureString -AsPlainText -Force
+        $myCredentialsObject = New-Object System.Management.Automation.PSCredential("ONEBRANCH_TOKEN", $patToken)
+        Register-PSRepository -Name PSGalleryUpstream -SourceLocation $feedUri -PublishLocation $feedUri -InstallationPolicy Trusted -Credential $myCredentialsObject
+        Install-Module -Name CredentialManager -RequiredVersion 2.0 -Verbose -Force -AllowClobber  -Repository PSGalleryUpstream -Credential $myCredentialsObject
+        $targets = "vpack:https://microsoft.artifacts.visualstudio.com", "vpack:https://microsoft.vsblob.visualstudio.com", "vcas-cms:https://microsoft.artifacts.visualstudio.com", "vcas-cms:https://microsoft.vsblob.visualstudio.com", "PatForAdoGit:https://microsoft.visualstudio.com"
+        $targets | % {New-StoredCredential -Target $_ -UserName PAT -Password $pat -Persist LOCALMACHINE | Format-List -Property TargetName, Comment, LastWritten, PaswordSize, Persist, UserName }
+    env:
+      VPACK_PAT: $(OSGToolsBuildPAT)
+      SYSTEM_ACCESSTOKEN: $(System.AccessToken)
+
+  - task: UseDotNet@2
+    continueOnError: true
+    displayName: 'Use .NET Core sdk 10.x'
+    inputs:
+      packageType: 'sdk'
+      useGlobalJson: false
+      version: '10.x'
+      performMultiLevelLookup: true
+
+  - task: DotNetCoreCLI@2
+    displayName: 'Restore NuGet Packages'
+    inputs:
+      command: 'restore'
+      feedsToUse: 'config'
+      nugetConfigPath: '$(nugetConfigPath)'
+      projects: 'LegacySigner/Signing/**/*.csproj'
+
+  - task: DotNetCoreCLI@2
+    displayName: 'Build LegacySigner Projects'
+    inputs:
+      command: 'build'
+      projects: 'LegacySigner/Signing/**/*.csproj'
+      arguments: '-c Release --no-restore'
+
+  - task: DotNetCoreCLI@2
+    displayName: '🧪 Run LegacySigner Test'
+    inputs:
+      command: 'test'
+      projects: 'LegacySigner/Signing/tests/**/*.csproj'
+      arguments: '-c Release --no-restore'
+
+  - task: DotNetCoreCLI@2
+    displayName: '📦 Publish LegacySigner Projects'
+    inputs:
+      command: publish
+      publishWebProjects: false
+      zipAfterPublish: false
+      modifyOutputPath: false
+      projects: |
+        LegacySigner/Signing/Build.Signing.Client/Signer.csproj
+        LegacySigner/Signing/OemCabResign/Exe/OemCabResign.csproj
+        LegacySigner/Signing/EsrpClientScanner/EsrpClientScanner.csproj
+      arguments:  -c Release --no-restore --output $(ob_outputDirectory) -p:ExternalPublishDirectory=$(ob_outputDirectory)
+
+  - task: PowerShell@2
+    displayName: 'Flatten DesktopSigningTools folder'
+    inputs:
+      targetType: 'inline'
+      script: |
+        $source = "$(ob_outputDirectory)\DesktopSigningTools"
+        $destination = "$(ob_outputDirectory)"
+        if (Test-Path $source) {
+          Get-ChildItem -Path $source -Recurse | Move-Item -Destination $destination -Force
+          Remove-Item -Path $source -Recurse -Force
+        }
+
+  - task: onebranch.pipeline.signing@1
+    displayName: '[LegacySigner] Onebranch Signing'
+    inputs:
+      command: 'sign'
+      signing_environment: 'azure-ado'
+      cp_code: 'CP-458204'
+      files_to_sign: '**\*.exe;**\*.dll'
+      search_root: $(ob_outputDirectory)

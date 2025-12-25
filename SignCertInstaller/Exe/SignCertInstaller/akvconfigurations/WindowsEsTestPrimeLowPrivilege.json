@@ -1,0 +1,18 @@
+{
+    "Version": "1.0.1",
+    "Owner": "primehot",
+    "AreaPath": "OS\\Core\\ES\\BLD-Build\\CI Execution",
+    "IncidentTeam": "CI Execution DevOps (Prime)",
+    "InstallScenarios": [
+        {
+            "Name": "Test",
+            "SetCertificateType": "Test",
+            "KeyVaultURLs": [
+                "https://pmees-cb-test-kv1.vault.azure.net/"
+            ],
+            "StoreName": "My",
+            "StoreLocation": "CurrentUser",
+            "InstallDynamicCertChains": "True"
+        }
+    ]
+}

@@ -1,0 +1,21 @@
+﻿<root>
+  <versions>
+    <!-- temporarily workaround old published .asmmetas. -->
+    <version name="2.0.0.0"             value="2.0.0.0"/>
+  </versions>
+
+  <assemblies>
+    <assembly name="inkstudio" version="microsoft.handwriting.internal.collect.inkstudio" publicKeyToken=""/>
+  </assemblies>
+
+  <publicKeyTokens>
+    <publicKeyToken
+        name="Test"
+        keyFileName="SnTestsKey.snk"
+        public_key_token="000000"
+        fullPublicKey="000000"
+        delaySign="1"
+/>
+  </publicKeyTokens>
+
+</root>

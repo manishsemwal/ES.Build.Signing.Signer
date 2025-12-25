@@ -1,0 +1,24 @@
+﻿<CertificateInfo>
+  <AlgorithmType>Ecc</AlgorithmType>
+  <Architecture>any</Architecture>
+  <Description>Windows DRTM</Description>
+  <EkuType>drtm</EkuType>
+  <Ekus>
+    <EnhancedKeyUsage>
+      <Type>Cs</Type>
+    </EnhancedKeyUsage>
+    <EnhancedKeyUsage>
+      <Type>Wscv</Type>
+    </EnhancedKeyUsage>
+  </Ekus>
+  <HashAlgorithm>Sha256</HashAlgorithm>
+  <RootSubjectName>Microsoft ECC Testing Root Certificate Authority 2017</RootSubjectName>
+  <IssuerSubjectName>Microsoft ECC Testing PCA 2018</IssuerSubjectName>
+  <Subject>
+    <CommonName>Microsoft Windows</CommonName>
+    <CountryOrRegion>US</CountryOrRegion>
+    <Location>Redmond</Location>
+    <Origin>Microsoft Corporation</Origin>
+    <State>Washington</State>
+  </Subject>
+</CertificateInfo>

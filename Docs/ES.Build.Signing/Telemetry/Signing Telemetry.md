@@ -1,0 +1,3 @@
+* [ES Signing (azure.com)](https://dataexplorer.azure.com/dashboards/151c29a8-53b4-4a5b-8b72-788831eff3b5?p-_startTime=2days&p-_endTime=now&p-_branchFamily=all&p-_archFlavor=all&p-version=all#76ff42ee-b07e-4fa2-a882-0edd64920ac0)
+- [The Ways (azure.com)](https://dataexplorer.azure.com/dashboards/5e6765ec-fdbb-4e83-8dd9-fb4ba27d0695?p-_startTime=7days&p-_endTime=now&p-_sessionID=all&p-_buildID=all&p-_branch=all#4e2d5a95-cb09-4732-9152-a29969cb2da0)
+- [signcertinstaller - Microsoft Azure](https://ms.portal.azure.com/#@microsoft.onmicrosoft.com/resource/subscriptions/ac073789-bf4e-4438-a70d-fe98276e2771/resourceGroups/CertificateVaults/providers/microsoft.insights/components/signcertinstaller/logs)

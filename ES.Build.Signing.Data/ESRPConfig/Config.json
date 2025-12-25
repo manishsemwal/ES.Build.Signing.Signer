@@ -1,0 +1,20 @@
+{
+  "AppDataFolder": "%TEMP%",
+  "CertificateCacheFolder": "%OSBuildToolsRoot%\\esrpclient_certcache",
+  //prod - https://api.esrp.microsoft.com/api/v2/
+  //preprod - https://ess-gateway-ppe.trafficmanager.net/api/v2/
+  "EsrpApiBaseUri": "https://api.esrp.microsoft.com/api/v2/",
+  // 3 hours in seconds
+  "EsrpSessionTimeoutInSec": 10800,
+  "ExitOnFlaggedFile": false,
+  "ExponentialFirstFastRetry": true,
+  "ExponentialRetryCount": 20,
+  "ExponentialRetryMinBackOff": "00:00:03", //The minimum back-off time. Use values between 3 to 10 seconds.
+  "ExponentialRetryMaxBackOff": "00:01:00", //The maximum back-off time Use values between 1 to 3 minutes
+  "ExponentialRetryDeltaBackOff": "00:00:05", //The value that will be used for calculating a random delta in the exponential delay between retries. Use values between 5 to 10 seconds.
+  "FlaggedFileClientWaitTimeout": "8:00:00", //Note - this is twice the value of the normal timeout  
+  "MaxDegreeOfParallelism": -1, //Maximum number of concurrent threads used - default value is -1
+  "MinThreadPoolThreads": -1, //Initial size of the thread pool - default value is -1
+  "ParallelOperationsInFileUploadDownload": "20",
+  "Version": "1.0.0" //Required, default to latest version
+}

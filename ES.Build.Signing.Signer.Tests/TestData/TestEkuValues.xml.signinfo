@@ -1,0 +1,27 @@
+{
+    "SigningScenario": "MicrosoftCorporation",
+    "SigningCommand": "AuthenticodeSign",
+    "SerialNumber": [ "1234567889", "888" ],
+    "DetachedSignature": true,
+    "FileMetadata": {
+        "FileName": "D:\\os\\src\\TestEkuValues.xml"
+    },
+    "Hash": [
+        {
+            "HashType": "sha-512",
+            "HashValue": "2A6A53AB9A831DF852EDD2E59C8E0E54215E708EB002CB89AD12E3C736299B36334FA42A2FCE889A0C2CF9A1D7EE9EBA0EC124F541CFA0165DE96E4E529BD055"
+        },
+        {
+            "HashType": "sha-512",
+            "HashValue": "C91EF1F845A8827F35E0C0A2D715648D961F041DF6CDD23D57E54C4A2FCD7E89F76076C349317B9D4F78B5A388B35616DB47D059E5A5BC61122C7EB0171AC92D"
+        },
+        {
+            "HashType": "sha-512",
+            "HashValue": "01AB1F61B03C8AC6C3033A1E1F276A173F6D0E80021E2E6F8A3B818E7D0559A87A68A0BB5204E09B9032E0502A5032006EFECE8C5A58F50AC6DF1E2D017602A1"
+        }
+    ],
+    "BinaryId": "22",
+    "BinaryHash": "oZg/4jO78p3oa3/jR1jd04hKPAyIbfhkHsfcF5xDbDY=",
+    "CodeAuthorization": "codeauth",
+    "SigningType": "FlightSignAlways"
+}

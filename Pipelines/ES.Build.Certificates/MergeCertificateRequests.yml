@@ -1,0 +1,148 @@
+# This is the certificate requester generate job
+parameters:
+  - name: akv
+    displayName: 'Azure Key Vault Uri'
+    type: string
+
+  - name: akvServiceConnection
+    displayName: "AKV Service Connection"
+    type: string
+
+  - name: akvConnectionId
+    displayName: "AKV Service Connection ID"
+    type: string
+
+  - name: certificateUtilArtifact
+    displayName: "Artifact Containing ES.Build.Certificates.Requester"
+    type: string
+  
+  - name: clientId
+    displayName: "Client ID"
+    type: string
+
+  - name: storageAccountName
+    displayName: "Storage Account Name"
+    type: string
+
+  - name: storageServiceConnection
+    displayName: "Storage Service Connection"
+    type: string
+
+  - name: tenantName
+    displayName: "Tenant Name"
+    type: string
+
+jobs:
+- job: ReleaseJob
+  displayName: "🏁 Merge Certificate Requests"
+  pool:
+    type: release  # read more about custom job types at https://aka.ms/obpipelines/yaml/jobs
+  templateContext:
+    inputs:
+    - input: pipelineArtifact  # Type of the artifact
+      pipeline: "ES.Build.Signing-CI-OneBranch"
+      artifactName: ${{ parameters.certificateUtilArtifact }} # Name of the artifact
+  variables:
+    artifactSuffix: $(System.JobAttempt) # this is used to create a unique name for the artifacts
+    downloadDir: $(Pipeline.Workspace)\Signed-Public-Certificates
+    cerFolder: $(downloadDir)\$(Build.BuildId)
+    requesterExePath: $(Pipeline.Workspace)\CertificateRequester\ES.Build.Certificates.Requester\ES.Build.Certificates.Requester.exe
+    appSettingsPath: $(Pipeline.Workspace)\CertificateRequester\ES.Build.Certificates.Requester\appsettings.json
+    storageContainer: signed-public-certs
+  steps:
+    - ${{ each parameter in parameters }}:
+      - ${{ if eq(length(parameter.Value), 0) }}:
+          - task: PowerShell@2
+            displayName: "❌ Invalid required parameter: ${{ parameter.Key }}"
+            inputs:
+              targetType: inline
+              script: |
+                Write-Host "##vso[task.logissue type=error;]Parameter cannot be blank."
+                Write-Host "##vso[task.complete result=Failed;]"
+              errorActionPreference: stop
+              showWarnings: true
+              failOnStderr: true
+
+    - powershell: |
+        Write-Host "📚 ************** Installed software *************"
+        dotnet --list-sdks
+        dotnet --list-runtimes
+        az -v
+        Write-Host "📚 ************** Environment variables *************"
+        Get-ChildItem ENV:
+        Write-Host "🖥️ ************** System information *************"
+        systeminfo
+        Get-CimInstance -ClassName Win32_ComputerSystem | Format-List -Property NumberOfProcessors, NumberOfLogicalProcessors
+      displayName: "📢 Display agent information"
+
+    - task: CmdLine@2
+      displayName: '🔎 List Workspace'
+      inputs:
+        script: |
+          cd /d $(Pipeline.Workspace)
+          dir /b /a /s
+
+    - task: PowerShell@2
+      displayName: '⚙️ Configure AppSettings'
+      inputs:
+        targetType: 'inline'
+        script: |
+          $jsonContent = @"
+          {
+              "AkvRetry": {
+                  "Delay": "00:00:02",
+                  "MaxDelay": "00:00:16",
+                  "MaxRetries": 5,
+                  "Mode": "Exponential"
+              },
+              "Auth": {
+                 "TenantName": "${{parameters.tenantName}}",
+                 "ClientID": "${{parameters.clientId}}",
+                 "ServiceConnectionId": "${{parameters.akvConnectionId}}"
+              }
+          }
+          "@
+
+          Set-Content -Path $(appSettingsPath) -Value $jsonContent
+          cat $(appSettingsPath)
+
+          Write-Host "☁️ ************** Install Az PowerShell Modules required for AzureFileCopy *************"
+
+          Get-PackageProvider -Name NuGet -ForceBootstrap
+          Install-Module -Name Az.Resources -Verbose -Force -AllowClobber
+          Install-Module -Name Az.Storage -Verbose -Force -AllowClobber
+          Uninstall-AzureRm -Verbose
+
+    - task: AzureCLI@2
+      displayName: '📥 Downloading Signed Public Certificates'
+      inputs:
+        azureSubscription: ${{ parameters.storageServiceConnection }}
+        scriptType: ps
+        scriptLocation: inlineScript
+        addSpnToEnvironment: true
+        inlineScript: |
+          Set-PSDebug -Trace 1
+          az --version
+          cd $(Pipeline.Workspace)
+          mkdir $(downloadDir)
+
+          az storage blob download-batch `
+            --account-name ${{parameters.storageAccountName}} `
+            --source $(storageContainer) `
+            --destination $(downloadDir) `
+            --pattern $(Build.BuildId)/* `
+            --auth-mode login
+
+    - task: AzureCLI@2
+      displayName: '🚀 Uploading Signed Public Certificates to AKV'
+      inputs:
+        azureSubscription: ${{ parameters.akvServiceConnection }}
+        scriptType: ps
+        scriptLocation: inlineScript
+        addSpnToEnvironment: true
+        inlineScript: |
+          Set-PSDebug -Trace 1    
+          cd $(Pipeline.Workspace)
+          Invoke-Expression -Command "$(requesterExePath) merge /pk:$(cerFolder) /akv:${{parameters.akv}} /Verbose"
+      env:
+        SYSTEM_ACCESSTOKEN: $(System.AccessToken)

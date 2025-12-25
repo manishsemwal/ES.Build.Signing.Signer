@@ -1,0 +1,78 @@
+{
+    "$schema": "https://ev2schema.azure.net/schemas/2020-01-01/serviceModel.json",
+    "contentVersion": "1.0.0.0",
+    "serviceMetadata": {
+        "serviceGroup": "SignCertInstaller-ServiceGroup",
+        "environment": "Dev",
+        "serviceIdentifier": "__SERVICE_ID__"
+    },
+    "serviceResourceGroupDefinitions": [
+        {
+            "name": "SignCertInstaller-KeyVaults",
+            "serviceResourceDefinitions": [
+                {
+                    "name": "KeyVaults",
+                    "composedOf": {
+                        "arm": {
+                            "templatePath": "Templates/KeyVaults.Template.json",
+                            "parametersPath": "Parameters/KeyVaults.Parameters.json"
+                        }
+                    }
+                }
+            ]
+        }
+    ],
+    "serviceResourceGroups": [
+        {
+            "instanceOf": "SignCertInstaller-KeyVaults",
+            "azureSubscriptionId": "ac073789-bf4e-4438-a70d-fe98276e2771",
+            "azureResourceGroupName": "CertificateVaults-Test",
+            "location": "West US",
+            "scopeTags": [
+                {
+                    "name": "test"
+                }
+            ],
+            "serviceResources": [
+                {
+                    "name": "test-KeyVaults",
+                    "instanceOf": "KeyVaults"
+                }
+            ]
+        },
+        {
+            "instanceOf": "SignCertInstaller-KeyVaults",
+            "azureSubscriptionId": "ac073789-bf4e-4438-a70d-fe98276e2771",
+            "azureResourceGroupName": "CertificateVaults-Flight",
+            "location": "West US",
+            "scopeTags": [
+                {
+                    "name": "flight"
+                }
+            ],
+            "serviceResources": [
+                {
+                    "name": "flight-KeyVaults",
+                    "instanceOf": "KeyVaults"
+                }
+            ]
+        },
+        {
+            "instanceOf": "SignCertInstaller-KeyVaults",
+            "azureSubscriptionId": "ac073789-bf4e-4438-a70d-fe98276e2771",
+            "azureResourceGroupName": "CertificateVaults-Prod",
+            "location": "West US",
+            "scopeTags": [
+                {
+                    "name": "prod"
+                }
+            ],
+            "serviceResources": [
+                {
+                    "name": "prod-KeyVaults",
+                    "instanceOf": "KeyVaults"
+                }
+            ]
+        }
+    ]
+}

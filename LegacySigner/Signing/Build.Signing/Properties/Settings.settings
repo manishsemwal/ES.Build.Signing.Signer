@@ -1,0 +1,47 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="Microsoft.Build.Signing.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="SigningWiki" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">https://osgwiki.com/wiki/Postbuild_Conversion_Signing</Value>
+    </Setting>
+    <Setting Name="SignInfoPublishRoots" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">_NTTREE_BAK;_NTTREE</Value>
+    </Setting>
+    <Setting Name="SignInfoRelativePublishPath" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">SignInfo</Value>
+    </Setting>
+    <Setting Name="ExcludeSignInfoExtensions" Type="System.Collections.Specialized.StringCollection" Scope="Application">
+      <Value Profile="(Default)">&lt;?xml version="1.0" encoding="utf-16"?&gt;
+&lt;ArrayOfString xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"&gt;
+  &lt;string&gt;.cat&lt;/string&gt;
+  &lt;string&gt;.cab&lt;/string&gt;
+  &lt;string&gt;.appx&lt;/string&gt;
+  &lt;string&gt;.appxbundle&lt;/string&gt;
+  &lt;string&gt;.msi&lt;/string&gt;
+  &lt;string&gt;.txt&lt;/string&gt;
+  &lt;string&gt;.spkg&lt;/string&gt;
+  &lt;string&gt;.spku&lt;/string&gt;
+  &lt;string&gt;.spkr&lt;/string&gt;
+&lt;/ArrayOfString&gt;</Value>
+    </Setting>
+    <Setting Name="SmartSigningFileFilters" Type="System.Collections.Specialized.StringCollection" Scope="Application">
+      <Value Profile="(Default)">&lt;?xml version="1.0" encoding="utf-16"?&gt;
+&lt;ArrayOfString xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"&gt;
+  &lt;string&gt;^((?!\\admin\\serveressentials\\ram\\bin\\loc\\fs).)*\.cab$&lt;/string&gt;
+  &lt;string&gt;^((?!\\cortana\\constrainedindex).)*\.cab$&lt;/string&gt;
+  &lt;string&gt;^((?!\\Server\\SUS\\Inventory).)*\.cab$&lt;/string&gt;
+  &lt;string&gt;^((?!\\Server\\SUS\\SelfUpdate).)*\.cab$&lt;/string&gt;
+  &lt;string&gt;^((?!\\winfab\\bin).)*\.cab$&lt;/string&gt;
+  &lt;string&gt;^((?!\\adam\\).)*\.cat$&lt;/string&gt;
+  &lt;string&gt;^((?!\\adprep\\).)*\.cat$&lt;/string&gt;
+  &lt;string&gt;^((?!\\genprintercats\\ntprint).)*\.cat$&lt;/string&gt;
+  &lt;string&gt;^((?!\\genprintercats\\prn).)*\.cat$&lt;/string&gt;
+  &lt;string&gt;^((?!\\loc\\src\\bin).)*\.cat$&lt;/string&gt;
+  &lt;string&gt;^((?!bootos).)*\.wim$&lt;/string&gt;
+  &lt;string&gt;\.appx$&lt;/string&gt;
+  &lt;string&gt;\.ffu$&lt;/string&gt;
+&lt;/ArrayOfString&gt;</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

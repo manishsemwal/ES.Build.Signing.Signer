@@ -1,0 +1,25 @@
+<CertificateInfo>
+  <AlgorithmType>MLDsa44</AlgorithmType>
+  <Architecture>any</Architecture>
+  <Description>Microsoft Windows Hardware Abstraction Layer Publisher (SHA2)</Description>
+  <EkuType>Hal</EkuType>
+  <Ekus>
+    <EnhancedKeyUsage>
+      <Type>Cs</Type>
+    </EnhancedKeyUsage>
+    <EnhancedKeyUsage>
+      <Type>Hal</Type>
+    </EnhancedKeyUsage>
+  </Ekus>
+  <HashAlgorithm>Sha384</HashAlgorithm>
+  <RootSubjectName>MLDSA-L5-TSS-SW-Test-Root-CA</RootSubjectName>
+  <IssuerSubjectName>MLDSA-L3-TSS-SW-Test-ICA</IssuerSubjectName>
+  <Subject>
+    <CommonName>Microsoft Windows HAL Publisher Test Certificate</CommonName>
+    <CountryOrRegion>US</CountryOrRegion>
+    <Location>Redmond</Location>
+    <Origin>Microsoft Corporation</Origin>
+    <State>Washington</State>
+  </Subject>
+  <TemplateName>MSITTestCodeSigningSha2HALExt-CS</TemplateName>
+</CertificateInfo>

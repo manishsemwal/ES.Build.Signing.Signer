@@ -1,0 +1,15 @@
+[
+  {
+    "KeyCode" : "CP-454787",
+    "OperationCode" : "SigntoolSignNoVerify",
+    "Parameters" : {
+      "FileDigest" : "/fd \"SHA256\"",
+      "OpusInfo" : "http://www.microsoft.com",
+      "OpusName" : "Microsoft",
+      "PageHash" : "/NPH",
+      "SkipDigestSignSourceFileHash": "true",
+      "SkipDigestSignDestinationFileHash": "true",
+      "SkipDigestSignTempFileCopy": "true",
+    },
+  }
+]

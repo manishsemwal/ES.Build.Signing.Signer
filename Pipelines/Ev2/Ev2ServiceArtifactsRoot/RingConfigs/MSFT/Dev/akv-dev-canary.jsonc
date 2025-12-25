@@ -1,0 +1,29 @@
+{
+    "settings": 
+    {
+        "subscription": {
+            "name": "Core-ES-Signing-Dev",
+            "id": "3f01c831-e426-4e17-99dd-de39d98c4ead"
+        },
+        "cake": "",
+        // akv names are limited to 24 characters, so need to set these values accordingly.
+        // name = <envType>-<purpose>-<location>, envType = <dev|ic|fast|bxl|media|rslab|imlab>, purpose = <test|scaastd|flight|prod>, location = <regionAbbrv>
+        "envType": "dev", // MAX 6 CHARACTERS
+        "keyVaults": [
+            {
+                "purpose": "test", // <test|scaastd|flight|prod> MAX 10 CHARACTERS
+                "roles": [
+                    {
+                        "roleDefinitionId": "/subscriptions/3f01c831-e426-4e17-99dd-de39d98c4ead/providers/Microsoft.Authorization/roleDefinitions/8e3af657-a8ff-443c-a75c-2fe8c4bcb635", // Contributor
+                        "principalId": "f3f1c831-e426-4e17-99dd-de39d98c4ead" // Service Principal
+                    }
+                ]
+                // TODO: Roles and permissions
+            },
+            {
+                "purpose": "scaastd" // <test|scaastd|flight|prod>
+                // TODO: Roles and permissions
+            }
+        ]
+    }
+}

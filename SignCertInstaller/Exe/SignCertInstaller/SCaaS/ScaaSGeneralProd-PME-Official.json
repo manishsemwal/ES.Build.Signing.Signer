@@ -1,0 +1,47 @@
+{
+    "Version": "2.0.2",
+    "Owner": "ft_signing_hot",
+    "AreaPath": "OS\\Core\\ES\\BLD-Build\\IDEAS\\Signing",
+    "IncidentTeam": "Windows Build Signing",
+    "AzureKeyVaultToFile": [
+        {
+            "Name": "ScaaS-Prod",
+            "KeyVaultURLs": [
+                "https://lab-scaas-wus3.vault.azure.net/",
+                "https://lab-scaas-cus.vault.azure.net/",
+                "https://lab-scaas-eus.vault.azure.net/"
+            ],
+            "AuthenticationSettings": {
+                "AllowInteractive": "False",
+                "AuthCertLocations": [
+                    {
+                        "AuthCertStoreName": "My",
+                        "AuthCertStoreLocation": "LocalMachine"
+                    },
+                    {
+                        "AuthCertStoreName": "My",
+                        "AuthCertStoreLocation": "CurrentUser"
+                    }
+                ],
+                "AuthCertSubjectName": "BFSignCertInstaller-TestId.BuildClient.microsoft.com",
+                "ClientID": "eca32f00-fecd-4b80-b4d4-e7264a86b271",
+                "TenantName": "pme",
+                "Type": "Certificate"
+            },
+            "Secrets": [
+                {
+                    "FileName": "AudioCoreXtensa.txt",
+                    "RestorePath": "%SCAAS_SECRETSDIR%",
+                    "Ids": [
+                        "AudioCoreXtensa"
+                    ],
+                    "OwnerInfo": {
+                        "Owner": "firozdt",
+                        "AreaPath": "OS\\Core\\SiGMa\\Media\\Audio Pipeline"
+                    },
+                    "Installable": false
+                }
+            ]
+        }
+    ]
+}

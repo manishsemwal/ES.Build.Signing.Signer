@@ -1,0 +1,3499 @@
+<ArrayOfScenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>KitSha2</CertificateInfo>
+        <EkuType>Kit</EkuType>
+        <Hash>Page</Hash>
+        <Help>
+            <Overview>
+                <Description>This the general purpose Kit signature used as part of the Kit build process. Generally Kit signing is performed via definitions in KML files. See [[Kits_Signing]] for more details.</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>TH1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>onecore/base/avrf/avrf30/installer/avrf.kml</SamplePath>
+                <CommonExtensions>dll;exe</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>WindowsKitsPage</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="241">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-230172" />
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-230172" />
+                </Production>
+                <Flight COPS="900555021541">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231139" />
+                </Flight>
+                <Test COPS="Test_500031">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500031" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>WhdvKitSha2</CertificateInfo>
+        <EkuType>whdv</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>This is the WHQL signature used as part of the Kit build process. Generally Kit signing is performed via definitions in KML files. See [[Kits_Signing]] for more details.</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>TH1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>xbox/hw/Tests/Usb/MUTT/MuttTools/Scripts/USBMUTT.kml</SamplePath>
+                <CommonExtensions>cat;sys</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>WHDVWindowsKitsSha2</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="208">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500448">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500448" />
+                </Production>
+                <Flight COPS="900555021508">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231127" />
+                </Flight>
+                <Test COPS="Test_500037">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500037" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>WhdvKitSha2</CertificateInfo>
+        <EkuType>whdv</EkuType>
+        <Hash>Page</Hash>
+        <Help>
+            <Overview>
+                <Description>This is the WHQL signature. See https://learn.microsoft.com/en-us/windows-hardware/drivers/install/whql-release-signature for more information.</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>VB</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>minkernel/ium/tests/iumtests/citests/whql/makefile.inc</SamplePath>
+                <CommonExtensions>dll</CommonExtensions>
+            </Details>
+            <Remarks>While we see some files reference this, we have no supporting telemetry for its use.</Remarks>
+        </Help>
+        <Name>WhdvPage</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="235">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500448">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500448" />
+                </Production>
+                <Flight COPS="900555021509">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231127" >
+                        <AdditionalParameter Key="PageHash" Value="/NPH"/>
+                    </Operation>
+                </Flight>
+                <Test COPS="Test_500037">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500037" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>WhdvKitSha2</CertificateInfo>
+        <EkuType>whdv</EkuType>
+        <Hash>Page</Hash>
+        <Help>
+            <Overview>
+                <Description>This is the WHQL signature. See https://learn.microsoft.com/en-us/windows-hardware/drivers/install/whql-release-signature for more information.</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>VB</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>minkernel/ium/tests/iumtests/citests/bio-ium-whql/makefile.inc</SamplePath>
+                <CommonExtensions>dll</CommonExtensions>
+            </Details>
+            <Remarks>TODO: Determine how this differs from scenario WhdvPage</Remarks>
+        </Help>
+        <Name>WhdvBioIum</Name>
+        <SignedAttributes>
+            <string>1.3.6.1.4.1.311.10.3.37 1</string>
+            <string>1.3.6.1.4.1.311.10.3.41 1</string>
+        </SignedAttributes>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="235">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500448">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500448" />
+                </Production>
+                <Flight COPS="900555021509">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231127" >
+                        <AdditionalParameter Key="PageHash" Value="/NPH"/>
+                    </Operation>
+                </Flight>
+                <Test COPS="Test_500037">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500037" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>WhdvKitSha2</CertificateInfo>
+        <EkuType>whdv</EkuType>
+        <Hash>Page</Hash>
+        <Help>
+            <Overview>
+                <Description>This is the WHQL signature. See https://learn.microsoft.com/en-us/windows-hardware/drivers/install/whql-release-signature for more information.</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>VB</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>minkernel/ium/tests/iumtests/citests/ium-whql/makefile.inc</SamplePath>
+                <CommonExtensions>dll;exe</CommonExtensions>
+            </Details>
+            <Remarks>TODO: Determine how this differs from scenario WhdvPage</Remarks>
+        </Help>
+        <Name>WhdvIum</Name>
+        <SignedAttributes>
+            <string>1.3.6.1.4.1.311.10.3.37 1</string>
+        </SignedAttributes>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="235">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500448">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500448" />
+                </Production>
+                <Flight COPS="900555021509">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231127" >
+                        <AdditionalParameter Key="PageHash" Value="/NPH"/>
+                    </Operation>
+                </Flight>
+                <Test COPS="Test_500037">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500037" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>WhdvKitSha2</CertificateInfo>
+        <EkuType>whdv</EkuType>
+        <Hash>Page</Hash>
+        <Help>
+            <Overview>
+                <Description>This is the WHQL signature. See https://learn.microsoft.com/en-us/windows-hardware/drivers/install/whql-release-signature for more information.</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>VB</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>minkernel/ium/tests/iumtests/citests/bio-whql/makefile.inc</SamplePath>
+                <CommonExtensions>dll</CommonExtensions>
+            </Details>
+            <Remarks>TODO: Determine how this differs from scenario WhdvPage</Remarks>
+        </Help>
+        <Name>WhdvBio</Name>
+        <SignedAttributes>
+            <string>1.3.6.1.4.1.311.10.3.41 1</string>
+        </SignedAttributes>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="235">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500448">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500448" />
+                </Production>
+                <Flight COPS="900555021509">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231127" >
+                        <AdditionalParameter Key="PageHash" Value="/NPH"/>
+                    </Operation>
+                </Flight>
+                <Test COPS="Test_500037">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500037" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>WhdvKitSha2</CertificateInfo>
+        <EkuType>Whdv</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>This is the WHQL signature. See https://learn.microsoft.com/en-us/windows-hardware/drivers/install/whql-release-signature for more information.</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>TH1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>drivers/SPB/HCK/Signing/product.pbxproj</SamplePath>
+                <CommonExtensions>cat;sys</CommonExtensions>
+            </Details>
+            <Remarks>TODO: Determine how this differs from scenario WhdvPage, What is Publisher??</Remarks>
+        </Help>
+        <Name>WindowsKitsPublisherSha2</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="208">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500448">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500448" />
+                </Production>
+                <Flight COPS="900555021508">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231127" />
+                </Flight>
+                <Test COPS="Test_500037">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500037" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>3rdParty</CertificateInfo>
+        <EkuType>3rdParty</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>This is the signature used to sign 3rd Party binaries</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>TH1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>amcore/Antimalware/Source/Test/Tools/FakeThirdPartyAV/antivirus/av03/product.pbxproj</SamplePath>
+                <CommonExtensions>dll;exe</CommonExtensions>
+            </Details>
+            <Remarks>TODO: Determine how this differs from scenario 3rdParty, What is Comp??</Remarks>
+        </Help>
+        <Name>Win3rdPartyComp</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="234">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500468">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500468" />
+                </Production>
+                <Flight COPS="900555021539">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231184" >
+                        <AdditionalParameter Key="PageHash" Value="/PH"/>
+                    </Operation>
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>KitSha2</CertificateInfo>
+        <EkuType>Kit</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>This the general purpose Kit signature used as part of the Kit build process. Generally Kit signing is performed via definitions in KML files. See [[Kits_Signing]] for more details.</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>TH1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>onecoreuap/redist/mspartners/eventsource/net40/WindowsKits.kml</SamplePath>
+                <CommonExtensions>dll;exe;js;mui;ps1;sys;vbs</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>WindowsKits</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="213">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-229903" />
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-229903" />
+                </Production>
+                <Flight COPS="900555021513">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231139" />
+                </Flight>
+                <Test COPS="Test_500031">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500031" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>HalSha2</CertificateInfo>
+        <EkuType>Tphal</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>This is for 3rd party extensions of the HAL (non-portable NT kernel).</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>Unknown</FirstRelease>
+                <LastRelease>Unknown</LastRelease>
+                <SamplePath>Unknown</SamplePath>
+                <CommonExtensions>Unknown</CommonExtensions>
+            </Details>
+            <Remarks>We see no references to this in os source and we have no supporting telemetry for its use.</Remarks>
+        </Help>
+        <Name>ThirdPartyHalExtension</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="515" />
+                <Flight COPS="900555021515">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231150" />
+                </Flight>
+                <Test COPS="disabled" />
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <ArchitectureCertificateInfo ArchitectureType="arm">
+            <CertificateInfo>WscvArmSha2</CertificateInfo>
+        </ArchitectureCertificateInfo>
+        <CertificateInfo>WscvSha2</CertificateInfo>
+        <EkuType>wscv_socdriver</EkuType>
+        <Hash>Page</Hash>
+        <Help>
+            <Overview>
+                <Description>Unknown</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>Unknown</FirstRelease>
+                <LastRelease>Unknown</LastRelease>
+                <SamplePath>Unknown</SamplePath>
+                <CommonExtensions>Unknown</CommonExtensions>
+            </Details>
+            <Remarks>We see no references to this in os source and we have no supporting telemetry for its use.</Remarks>
+        </Help>
+        <Name>WindowsSOCDriverPagehash</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="503">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-230028" />
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-230028" />
+                </Production>
+                <Flight COPS="900555021503">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231093" />
+                </Flight>
+                <Test COPS="Test_500033">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500033" />
+                </Test>
+            </SignPolicy>
+            <SignPolicy Root="product" Arch="arm">
+                <Production COPS="546">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-230164" />
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-230164" />
+                </Production>
+                <Flight COPS="900555021546">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231173" />
+                </Flight>
+                <Test COPS="Test_500033">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500033" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <ArchitectureCertificateInfo ArchitectureType="arm">
+            <CertificateInfo>WscvArmSha2</CertificateInfo>
+        </ArchitectureCertificateInfo>
+        <CertificateInfo>WscvSha2</CertificateInfo>
+        <EkuType>wscv_socdriver</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>Unknown</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>Unknown</FirstRelease>
+                <LastRelease>Unknown</LastRelease>
+                <SamplePath>Unknown</SamplePath>
+                <CommonExtensions>Unknown</CommonExtensions>
+            </Details>
+            <Remarks>We see no references to this in os source and we have no supporting telemetry for its use.</Remarks>
+        </Help>
+        <Name>WindowsSOCDriver</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="502">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-230028" />
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-230028" />
+                </Production>
+                <Flight COPS="900555021502">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231093" />
+                </Flight>
+                <Test COPS="Test_500033">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500033" />
+                </Test>
+            </SignPolicy>
+            <SignPolicy Root="product" Arch="arm">
+                <Production COPS="544">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-230164" />
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-230164" />
+                </Production>
+                <Flight COPS="900555021544">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231173" />
+                </Flight>
+                <Test COPS="Test_500033">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500033" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>WscvAppstore</CertificateInfo>
+        <EkuType>wscvappstore</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>Unknown</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>Unknown</FirstRelease>
+                <LastRelease>Unknown</LastRelease>
+                <SamplePath>Unknown</SamplePath>
+                <CommonExtensions>Unknown</CommonExtensions>
+            </Details>
+            <Remarks>We see no references to this in os source and we have no supporting telemetry for its use.</Remarks>
+        </Help>
+        <Name>WindowsSystemComponentAppStore</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="900556021300">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500715" >
+                        <AdditionalParameter Key="PageHash" Value="/PH"/>
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                </Production>
+                <Flight COPS="900556021301">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-455922" >
+                        <AdditionalParameter Key="PageHash" Value="/PH"/>
+                    </Operation>
+                </Flight>
+                <Test COPS="Test_500033">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500033" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <ArchitectureCertificateInfo ArchitectureType="arm">
+            <CertificateInfo>WscvArmSha2</CertificateInfo>
+        </ArchitectureCertificateInfo>
+        <CertificateInfo>WscvSha2</CertificateInfo>
+        <EkuType>wscv</EkuType>
+        <Hash>File</Hash>
+<Help>
+    <Overview>
+        <Description>This is the default signing scenario. If no scenario is provided, this one will be used. It is for general purpose windows signing for non-kernel binaries.</Description>
+        <Status>Active</Status>
+    </Overview>
+    <Details>
+        <CommonExtensions>appx;ax;cab;cat;dll;exe;msi;mui;ps1;sys;ttf;wim;winmd;vbs</CommonExtensions>
+        <SamplePath>onecoreuap/windows/feime/win8/ea-shared/imelm/profile/chx/server/product.pbxproj</SamplePath>
+        <FirstRelease>TH1</FirstRelease>
+        <LastRelease>Current</LastRelease>
+    </Details>
+</Help>
+        <Name>WindowsSystemComponent</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="136200202">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500446">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500446" />
+                </Production>
+                <Flight COPS="900555021502">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231093" />
+                </Flight>
+                <Test COPS="Test_500033">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500033" />
+                </Test>
+            </SignPolicy>
+            <SignPolicy Root="product" Arch="arm">
+                <Production COPS="136200244">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500450">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500450" />
+                </Production>
+                <Flight COPS="900555021544">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231173" />
+                </Flight>
+                <Test COPS="Test_500033">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500033" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>WscvSha2</CertificateInfo>
+        <EkuType>wscv</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Unknown</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>VB</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>minkernel/ntos/io/driverproxy/hotswapdriver/hotpatch/hotpatch.pbxproj</SamplePath>
+                <CommonExtensions>dll;sys</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>WindowsSystemComponentFlightSetupAuthorized</Name>
+        <SignedAttributes>
+            <string>1.3.6.1.4.1.311.10.3.27 1</string>
+        </SignedAttributes>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="136200202">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500446">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500446" />
+                </Production>
+                <Flight COPS="900555021502">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231093" />
+                </Flight>
+                <Test COPS="Test_500033">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500033" />
+                </Test>
+            </SignPolicy>
+            <SignPolicy Root="product" Arch="arm">
+                <Production COPS="136200244">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500450">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500450" />
+                </Production>
+                <Flight COPS="900555021544">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231173" />
+                </Flight>
+                <Test COPS="Test_500033">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500033" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>WscvSha2p7</CertificateInfo>
+        <EkuType>wscvp7</EkuType>
+        <P7Info>
+            <P7Eku>1.3.6.1.4.1.311.79.1</P7Eku>
+            <P7ce>Embedded</P7ce>
+        </P7Info>
+        <Hash>Block</Hash>
+        <Help>
+            <Overview>
+                <Description>This uses the same certificates as the WindowsSystemComponent scenario, but creates a detached signature. This is generally is used for code integrity policy.</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>GE</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>minkernel/ium/vbspolicy/product.pbxproj</SamplePath>
+                <CommonExtensions>bin;cip</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>WindowsSystemComponentP7</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="Production_229879_P7">
+                    <Operation OperationCode="SigntoolPKCS7Sign" TimeStamp="true" KeyCode="CP-500446">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                </Production>
+                <Flight COPS="Flight_231093_P7">
+                    <Operation OperationCode="SigntoolPKCS7Sign" KeyCode="CP-231093" />
+                </Flight>
+                <Test COPS="Test_500033_P7">
+                    <Operation OperationCode="SigntoolPKCS7Sign" KeyCode="CP-500033" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+        <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>RevokeStlSha2p7</CertificateInfo>
+        <EkuType>revokestlp7</EkuType>
+        <P7Info>
+            <P7Eku>1.2.840.113549.1.7.2</P7Eku>
+            <P7ce>Embedded</P7ce>
+        </P7Info>
+        <Hash>Block</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: This is new, get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>Unknown</FirstRelease>
+                <LastRelease>Unknown</LastRelease>
+                <SamplePath>Unknown</SamplePath>
+                <CommonExtensions>Unknown</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>RevokeStlP7</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="Production_230881_P7">
+                    <Operation OperationCode="SigntoolPKCS7Sign" TimeStamp="true" KeyCode="CP-500608">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                        <AdditionalParameter Key="EKU" Value="/u 1.3.6.1.4.1.311.79.1"/>
+                    </Operation>
+                </Production>
+                <Flight COPS="disabled" />
+                <Test COPS="disabled" />
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>SbcpSupplementalSha2p7</CertificateInfo>
+        <EkuType>sbcpsupplementalp7</EkuType>
+        <P7Info>
+            <P7Eku>1.3.6.1.4.1.311.79.4</P7Eku>
+            <P7Ce>Embedded</P7Ce>
+        </P7Info>
+        <Hash>Block</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: This is new, get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>Unknown</FirstRelease>
+                <LastRelease>Unknown</LastRelease>
+                <SamplePath>Unknown</SamplePath>
+                <CommonExtensions>Unknown</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>SbcpSupplementalP7</Name>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="Production_229879_P7_SbcpSuppOid">
+                    <Operation OperationCode="SigntoolPKCS7Sign" TimeStamp="true" KeyCode="CP-500446">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                </Production>
+                <Flight COPS="disabled" />
+                <Test COPS="disabled" />
+            </SignPolicy>
+        </SignPolicies>
+        <SigningTool>Signtool</SigningTool>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>SecureBootVarsSha2p7</CertificateInfo>
+        <EkuType>sbvarsp7</EkuType>
+        <P7Info>
+            <P7Eku>1.2.840.113549.1.7.1</P7Eku>
+            <P7ce>DetachedSignedData</P7ce>
+        </P7Info>
+        <Hash>Block</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: This is new, get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>Unknown</FirstRelease>
+                <LastRelease>Unknown</LastRelease>
+                <SamplePath>Unknown</SamplePath>
+                <CommonExtensions>Unknown</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>SecureBootVarsP7</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="Production_229961_P7">
+                    <Operation OperationCode="SigntoolPKCS7Sign" TimeStamp="true" KeyCode="CP-229961" />
+                    <AdditionalParameter Key="EKU" Value="/u 1.3.6.1.4.1.311.79.1"/>
+                </Production>
+                <Flight COPS="disabled" />
+                <Test COPS="disabled" />
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>UefiBootApp2011Sha2</CertificateInfo>
+        <EkuType>uefiBoot2011</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>This is used for signing UEFI boot applications.</Description>
+                <Status>Deprecated</Status>
+                <DeprecatedBy>UefiBootApp2023</DeprecatedBy>
+            </Overview>
+            <Details>
+                <FirstRelease>VB</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>onecore/base/boot/environ/app/ffuloader/binplace/ffuloader_efi/product.pbxproj</SamplePath>
+                <CommonExtensions>efi;mui</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>UefiBootApp2011</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="Production_229879_File">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500446">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500446" />
+                </Production>
+                <Flight COPS="900555021502">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231093" />
+                </Flight>
+                <Test COPS="Test_500033">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500033" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>UefiBootApp2023Sha2</CertificateInfo>
+        <EkuType>uefiBoot2023</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>This is used for signing UEFI boot applications.</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>GE</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>onecore/base/boot/environ/app/ffuloader/binplace/ffuloader_efi_2023/product.pbxproj</SamplePath>
+                <CommonExtensions>efi;mui</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>UefiBootApp2023</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="Production_500145_File">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500145">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500145" />
+                </Production>
+                <Flight COPS="900555021502">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231093" />
+                </Flight>
+                <Test COPS="Test_500033">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500033" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>SBOMSha2</CertificateInfo>
+        <EkuType>SBOM</EkuType>
+        <P7Info>
+            <P7Eku>1.3.6.1.4.1.311.79.1</P7Eku>
+            <P7ce>Embedded</P7ce>
+        </P7Info>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>This is used to sign SBOM (Software Bill of Materials) used for secure supply chain.</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>TH1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>build/Scripts/localrel_sbom_gen.cmd</SamplePath>
+                <CommonExtensions>json</CommonExtensions>
+            </Details>
+            <Remarks>This scenario is commonly disabled at the build level outside of production builds. And always enabled for production builds where SBOM generation is enabled by default.</Remarks>
+        </Help>
+        <Name>SBOM</Name>
+        <SigningTool>CoseSignTool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="901000000001">
+                    <Operation OperationCode="CoseSign" KeyCode="CP-469451" >
+                        <AdditionalParameter Key="ContentType" Value="application/spdx+json"/>
+                        <AdditionalParameter Key="CoseFlags" Value="hashalg=sha384 detached"/>
+                    </Operation>
+                </Production>
+                <Flight COPS="901000000002">
+                    <Operation OperationCode="CoseSign" KeyCode="CP-469451" >
+                        <AdditionalParameter Key="ContentType" Value="application/spdx+json"/>
+                        <AdditionalParameter Key="CoseFlags" Value="hashalg=sha384 detached"/>
+                    </Operation>
+                </Flight>
+                <Test COPS="Test_500033">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500033">
+                        <AdditionalParameter Key="ContentType" Value="application/spdx+json"/>
+                        <AdditionalParameter Key="CoseFlags" Value="hashalg=sha384 detached"/>
+                    </Operation>
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>PlatformManifest</CertificateInfo>
+        <EkuType>PlatformManifest</EkuType>
+        <P7Info>
+            <P7Eku>1.3.6.1.4.1.311.79.3</P7Eku>
+            <P7ce>Embedded</P7ce>
+        </P7Info>
+        <Hash>Block</Hash>
+        <Help>
+            <Overview>
+                <Description>Unknown</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>Unknown</FirstRelease>
+                <LastRelease>Unknown</LastRelease>
+                <SamplePath>onecore/sdktools/secureboot/PlatformManifest/PlatformManifest.cs</SamplePath>
+                <CommonExtensions>Unknown</CommonExtensions>
+            </Details>
+            <Remarks>While we see some files reference this, we have no supporting telemetry for its use.</Remarks>
+        </Help>
+        <Name>PlatformManifest</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="255021506">
+                    <Operation OperationCode="SigntoolPKCS7Sign" TimeStamp="true" KeyCode="CP-500446">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                </Production>
+                <Flight COPS="555021506">
+                    <Operation OperationCode="SigntoolPKCS7Sign" KeyCode="CP-231093" />
+                </Flight>
+                <Test COPS="Test_500033">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500033" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>WscvMSCorpSysAppSha2</CertificateInfo>
+        <EkuType>Wscv_MSCorpSystemApp</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>TH1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>onecoreuap/inetcore/DevToolsProtocol/EdpPlugin/Appx/product.pbxproj</SamplePath>
+                <CommonExtensions>appx;appxbundle;exe</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>WscvMSCorpSystemApp</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="136240202">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500473">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500473" />
+                </Production>
+                <Flight COPS="900136311202">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-233071" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>WscvMSCorpSysAppSha2</CertificateInfo>
+        <EkuType>Wscv_MSCorpSystemApp</EkuType>
+        <Hash>Page</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>RS1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>onecoreuap/shell/cloudexperiencehost/onecore/app/SysAux/sources</SamplePath>
+                <CommonExtensions>appx</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>WscvMSCorpSystemAppPageHash</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="136240202">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500473" >
+                        <AdditionalParameter Key="PageHash" Value="/NPH"/>
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500473" />
+                </Production>
+                <Flight COPS="900136311201">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-233071" >
+                        <AdditionalParameter Key="PageHash" Value="/NPH"/>
+                    </Operation>
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <ArchitectureCertificateInfo ArchitectureType="arm">
+            <CertificateInfo>SlsArmSha2</CertificateInfo>
+        </ArchitectureCertificateInfo>
+        <CertificateInfo>SlsSha2</CertificateInfo>
+        <EkuType>sls</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>Used to sign the Windows license files.</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>TH1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>ds/security/licensing/sppdata/officekms16/scripts/signLicenses.cmd</SamplePath>
+                <CommonExtensions>stg</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>WindowsLicenses</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="99">
+                    <Operation OperationCode="APToolSLSSign" KeyCode="CP-242244-Aptool" />
+                </Production>
+                <Flight COPS="99">
+                    <Operation OperationCode="APToolSLSSign" KeyCode="CP-242244-Aptool" />
+                </Flight>
+                <Test COPS="Test_500033">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500033" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <ArchitectureCertificateInfo ArchitectureType="arm">
+            <CertificateInfo>SlsArmSha2</CertificateInfo>
+        </ArchitectureCertificateInfo>
+        <CertificateInfo>SlsSha2</CertificateInfo>
+        <EkuType>pkc</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>Used to sign the Windows license files.</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>TH1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>ds/security/licensing/sppdata/certificates.windows/pkeyconfig-csvlk</SamplePath>
+                <CommonExtensions>xrm-ms</CommonExtensions>
+            </Details>
+            <Remarks>TODO: Figure out how this is invoked, it isn't clear from source, and what is the difference with scenario WindowsLicenses</Remarks>
+        </Help>
+        <Name>WindowsLicensesPKeyConfig</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="10043">
+                    <Operation OperationCode="APToolRawSign" KeyCode="CP-242243-Aptool" />
+                    <Operation OperationCode="APToolRawVerify" KeyCode="CP-242243-Aptool" />
+                </Production>
+                <Flight COPS="10043">
+                    <Operation OperationCode="APToolRawSign" KeyCode="CP-242243-Aptool" />
+                    <Operation OperationCode="APToolRawVerify" KeyCode="CP-242243-Aptool" />
+                </Flight>
+                <Test COPS="disabled" />
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <ArchitectureCertificateInfo ArchitectureType="arm">
+            <CertificateInfo>WscvArmSha2</CertificateInfo>
+        </ArchitectureCertificateInfo>
+        <CertificateInfo>WscvSha2</CertificateInfo>
+        <EkuType>wscv</EkuType>
+        <Hash>Page</Hash>
+        <Help>
+            <Overview>
+                <Description>This page hash variant of the default signing scenario. It is typically for windows kernel or related binaries.</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>TH1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>shellcommon/shell/tiles/dll/product.pbxproj</SamplePath>
+                <CommonExtensions>acm;cat;cpl;dll;drv;efi;exe;sys;mui;winmd</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>WindowsSystemComponentPagehash</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="203">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500446">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500446" />
+                </Production>
+                <Flight COPS="900555021503">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231093" />
+                </Flight>
+                <Test COPS="Test_500033">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500033" />
+                </Test>
+            </SignPolicy>
+            <SignPolicy Root="product" Arch="arm">
+                <Production COPS="246">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500469">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500469" />
+                </Production>
+                <Flight COPS="900555021546">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231173" />
+                </Flight>
+                <Test COPS="Test_500033">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500033" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>WscvSha2</CertificateInfo>
+        <EkuType>wscv</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>Originally for dual signing for Sha1 and Sha2-256.</Description>
+                <Status>Deprecated</Status>
+                <DeprecatedBy>WindowsSystemComponent</DeprecatedBy>
+            </Overview>
+            <Details>
+                <FirstRelease>TH1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>inetcore/UniversalTests/IE/Performance/IEScenarioRunner/product.pbxproj</SamplePath>
+                <CommonExtensions>dll</CommonExtensions>
+            </Details>
+            <Remarks>While the name implies Dual signed, it is not. It is functionally the same as scenario WindowsSystemComponent.</Remarks>
+        </Help>
+        <Name>WindowsSystemComponentDualSigned</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="136200202">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500446">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500446" />
+                </Production>
+                <Flight COPS="900555021502">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231093" />
+                </Flight>
+                <Test COPS="Test_500033">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500033" />
+                </Test>
+            </SignPolicy>
+            <SignPolicy Root="product" Arch="arm">
+                <Production COPS="136200244">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500450">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500450" />
+                </Production>
+                <Flight COPS="900555021544">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231173" />
+                </Flight>
+                <Test COPS="Test_500033">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500033" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>WscvSha2</CertificateInfo>
+        <EkuType>wscv</EkuType>
+        <Hash>Page</Hash>
+        <Help>
+            <Overview>
+                <Description>Originally for dual signing for Sha1 and Sha2-256.</Description>
+                <Status>Deprecated</Status>
+                <DeprecatedBy>WindowsSystemComponentPageHash</DeprecatedBy>
+            </Overview>
+            <Details>
+                <FirstRelease>TH1</FirstRelease>
+                <LastRelease>RS1</LastRelease>
+                <SamplePath>Unknown</SamplePath>
+                <CommonExtensions>Unknown</CommonExtensions>
+            </Details>
+            <Remarks>We see no references to this in os source and we have no supporting telemetry for its use.</Remarks>
+        </Help>
+        <Name>WindowsSystemComponentDualSignedPageHash</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="203">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500446">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500446" />
+                </Production>
+                <Flight COPS="900555021503">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231093" />
+                </Flight>
+                <Test COPS="Test_500033">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500033" />
+                </Test>
+            </SignPolicy>
+            <SignPolicy Root="product" Arch="arm">
+                <Production COPS="246">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500469">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500469" />
+                </Production>
+                <Flight COPS="900555021546">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231173" />
+                </Flight>
+                <Test COPS="Test_500033">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500033" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>AppStoreSha2</CertificateInfo>
+        <EkuType>AppStore</EkuType>
+        <Hash>Block</Hash>
+        <Help>
+            <Overview>
+                <Description>For signing store app bundles. Generally used by xbox, but not exclusively.</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>TH1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>xbox/shellapps/Shared/External/XSAPI/Mbs/appx/product.pbxproj</SamplePath>
+                <CommonExtensions>appx;appxbundle;msix</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>AppStoreSha2</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="136020001">
+                    <Operation Template="WINMSAPP1ST" Subject="UPDATED_AT_RUNTIME" OperationCode="Authenticode_SignTool_FDSHA256" KeyCode="dynamic" />
+                </Production>
+                <Flight COPS="900136220004">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-232370" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>AppStoreSkypeSha2</CertificateInfo>
+        <EkuType>AppStore_skype</EkuType>
+        <Hash>Block</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>Unknown</FirstRelease>
+                <LastRelease>Unknown</LastRelease>
+                <SamplePath>Unknown</SamplePath>
+                <CommonExtensions>Unknown</CommonExtensions>
+            </Details>
+            <Remarks>We see no references to this in os source and we have no supporting telemetry for its use.</Remarks>
+        </Help>
+        <Name>AppStoreSkypeSha2</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="136020001">
+                    <Operation Template="WINMSAPP1ST" Subject="UPDATED_AT_RUNTIME" OperationCode="Authenticode_SignTool_FDSHA256" KeyCode="dynamic" />
+                </Production>
+                <Flight COPS="136220009">
+                    <Operation OperationCode="SigntoolSign" KeyCode="CP-232359" />
+                </Flight>
+                <Test COPS="Test_500035">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500035" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>ElamSha2</CertificateInfo>
+        <EkuType>Elam</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>Used to sign early loaded anti-malware defense binaries.</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>TH1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>onecore/amcore/Antimalware/Source/RealtimeProtection/Kernel/EarlyBoot/WdBoot/product.pbxproj</SamplePath>
+                <CommonExtensions>sys</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>EarlyLaunchAntiMalware</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="207">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-229895" />
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-229895" />
+                </Production>
+                <Flight COPS="900555021507">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231116" />
+                </Flight>
+                <Test COPS="Test_500039">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500039" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>HalSha2</CertificateInfo>
+        <EkuType>Hal</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>This is for internal extensions of the HAL (non-portable NT kernel).</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>TH1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>onecore/base/basedrv/tree/TREEClx/proxy/product.pbxproj</SamplePath>
+                <CommonExtensions>cat;dll;sys</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>HalExtension</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="215">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-229920" />
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-229920" />
+                </Production>
+                <Flight COPS="900555021515">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231150" />
+                </Flight>
+                <Test COPS="Test_500042">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500042" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>CsSha2</CertificateInfo>
+        <EkuType>Cs</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>This is the general purpose Microsoft signature, for binaries that are not specifically Windows.</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>TH1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>onecoreuap/sdktools/kits/bootstrapper/Microsoft.Bootstrapper/product.pbxproj</SamplePath>
+                <CommonExtensions>appx;appxbundle;cab;cat;dll;esd;exe;js;msi;msixbundle;mui;ps1;psd1;psf;psm1;spkg;sys;tsp;vbs;wim;wsf</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>MicrosoftCorporation</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="200">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500447">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500447" />
+                </Production>
+                <Flight COPS="900555021500">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231105" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+            <SignPolicy Root="product" Arch="arm">
+                <Production COPS="248">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-229861" />
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-229861" />
+                </Production>
+                <Flight COPS="900555021644">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231196" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+            <SignPolicy Root="standard" Arch="any">
+                <Production COPS="400">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-230012" />
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-230012" />
+                </Production>
+                <Flight COPS="900555021500">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231105" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+            <SignPolicy Root="standard" Arch="arm">
+                <Production COPS="444">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500675">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500675" />
+                </Production>
+                <Flight COPS="900555021644">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231196" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>CsSha2</CertificateInfo>
+        <EkuType>Cs</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>Originally for dual signing for Sha1 and Sha2-256.</Description>
+                <Status>Deprecated</Status>
+                <DeprecatedBy>MicrosoftCorporation</DeprecatedBy>
+            </Overview>
+            <Details>
+                <FirstRelease>TH1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>build/Config/Core/LanguagePackerSettings/LanguagePacker.config.json</SamplePath>
+                <CommonExtensions>cab;esd;dll;wim</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>MicrosoftCorporationDualSigned</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="200">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500447">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500447" />
+                </Production>
+                <Flight COPS="900555021500">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231105" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+            <SignPolicy Root="product" Arch="arm">
+                <Production COPS="248">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-229861" />
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-229861" />
+                </Production>
+                <Flight COPS="900555021644">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231196" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+            <SignPolicy Root="standard" Arch="any">
+                <Production COPS="400">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-230012" />
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-230012" />
+                </Production>
+                <Flight COPS="900555021500">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231105" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+            <SignPolicy Root="standard" Arch="arm">
+                <Production COPS="444">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500675">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500675" />
+                </Production>
+                <Flight COPS="900555021644">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231196" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>CsSha2</CertificateInfo>
+        <EkuType>Cs</EkuType>
+        <Hash>Page</Hash>
+        <Help>
+            <Overview>
+                <Description>This is the general purpose Microsoft signature, for binaries that are not specifically Windows. This is typically for binaries that need to interact with the kernel and need page hashing.</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>TH1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>onecoreuap/enduser/winstore/licensing/winRT/dllsrv/windows/product.pbxproj</SamplePath>
+                <CommonExtensions>dll;exe</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>MicrosoftCorporationPageHash</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="212">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500447">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500447" />
+                </Production>
+                <Flight COPS="900555021512">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231105" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+            <SignPolicy Root="product" Arch="arm">
+                <Production COPS="251">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-229861" />
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-229861" />
+                </Production>
+                <Flight COPS="900555021647">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231196" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+            <SignPolicy Root="standard" Arch="any">
+                <Production COPS="412">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-230012" />
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-230012" />
+                </Production>
+                <Flight COPS="900555021512">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231105" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+            <SignPolicy Root="standard" Arch="arm">
+                <Production COPS="447">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500675">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500675" />
+                </Production>
+                <Flight COPS="900555021647">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231196" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>CsSha2</CertificateInfo>
+        <EkuType>Cs</EkuType>
+        <Hash>Block</Hash>
+        <Help>
+            <Overview>
+                <Description>This is the general purpose Microsoft signature, for binaries that are not specifically Windows. Block hasing is commonly used with drivers.</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>TH1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>onecoreuap/windows/dxaml/test/apps/winappsdkvnextcpptestapp/product.pbxproj</SamplePath>
+                <CommonExtensions>appx;msix</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>MicrosoftCorporationBlockHash</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="136020001">
+                    <Operation Template="WINMSAPP1ST" Subject="UPDATED_AT_RUNTIME" OperationCode="Authenticode_SignTool_FDSHA256" KeyCode="dynamic" />
+                </Production>
+                <Flight COPS="900136220004">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-232370" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>CsSha2</CertificateInfo>
+        <EkuType>Cs</EkuType>
+        <Hash>Page</Hash>
+        <Help>
+            <Overview>
+                <Description>Originally for dual signing for Sha1 and Sha2-256.</Description>
+                <Status>Deprecated</Status>
+                <DeprecatedBy>MicrosoftCorporationPageHash</DeprecatedBy>
+            </Overview>
+            <Details>
+                <FirstRelease>Unknown</FirstRelease>
+                <LastRelease>Unknown</LastRelease>
+                <SamplePath>Unknown</SamplePath>
+                <CommonExtensions>Unknown</CommonExtensions>
+            </Details>
+            <Remarks>We see no references to this in os source and we have no supporting telemetry for its use.</Remarks>
+        </Help>
+        <Name>MicrosoftCorporationDualSignedPageHash</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="212">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500447">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500447" />
+                </Production>
+                <Flight COPS="900555021512">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231105" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+            <SignPolicy Root="product" Arch="arm">
+                <Production COPS="251">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-229861" />
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-229861" />
+                </Production>
+                <Flight COPS="900555021647">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231196" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+            <SignPolicy Root="standard" Arch="any">
+                <Production COPS="412">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-230012" />
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-230012" />
+                </Production>
+                <Flight COPS="900555021512">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231105" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+            <SignPolicy Root="standard" Arch="arm">
+                <Production COPS="447">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500675">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500675" />
+                </Production>
+                <Flight COPS="900555021647">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231196" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>CsSha2</CertificateInfo>
+        <EkuType>Cs</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>TH1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>base/perf/xperf/perftrace/bits/product.pbxproj</SamplePath>
+                <CommonExtensions>exe</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>MicrosoftCorporationInternalContentForArm</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="200">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500447">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500447" />
+                </Production>
+                <Flight COPS="900555021500">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231105" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+            <SignPolicy Root="product" Arch="arm">
+                <Production COPS="248">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-229861" />
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-229861" />
+                </Production>
+                <Flight COPS="900555021644">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231196" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+            <SignPolicy Root="standard" Arch="any">
+                <Production COPS="400">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-230012" />
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-230012" />
+                </Production>
+                <Flight COPS="900555021500">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231105" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+            <SignPolicy Root="standard" Arch="arm">
+                <Production COPS="444">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500675">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500675" />
+                </Production>
+                <Flight COPS="900555021644">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231196" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>OpcVsixSha2</CertificateInfo>
+        <EkuType>Opc</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>A specialized scenario for signing vsix kit files.</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>ZN</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>tools/managed/Customizations/mbs/common/Microsoft.Build.ModularBuild.KitGeneration.targets</SamplePath>
+                <CommonExtensions>vsix</CommonExtensions>
+            </Details>
+            <Remarks>This scenario is commonly disabled at the build level outside of production builds.</Remarks>
+        </Help>
+        <Name>OpcVsix</Name>
+        <SigningTool>VsixSignTool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="standard" Arch="any">
+                <Production COPS="100040160">
+                    <Operation OperationCode="OpcSign" KeyCode="CP-233016" />
+                    <Operation OperationCode="OpcVerify" KeyCode="CP-233016" />
+                </Production>
+                <Flight COPS="555021539">
+                    <Operation OperationCode="OpcSign" KeyCode="CP-231184" />
+                    <Operation OperationCode="OpcVerify" KeyCode="CP-231184" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="100040160">
+                    <Operation OperationCode="OpcSign" KeyCode="CP-233016" />
+                    <Operation OperationCode="OpcVerify" KeyCode="CP-233016" />
+                </Production>
+                <Flight COPS="555021539">
+                    <Operation OperationCode="OpcSign" KeyCode="CP-231184" />
+                    <Operation OperationCode="OpcVerify" KeyCode="CP-231184" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>NugetSha2</CertificateInfo>
+        <EkuType>Nuget</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>A specialized scearnio for nuget packages produced during build.</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>ZN</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>minkernel/published/nuget/microsoft.telemetry.inbox.native/Microsoft.Telemetry.Inbox.Native.pbxproj</SamplePath>
+                <CommonExtensions>nupkg</CommonExtensions>
+            </Details>
+            <Remarks>This scenario is commonly disabled at the build level outside of production builds.</Remarks>
+        </Help>
+        <Name>Nuget</Name>
+        <SigningTool>Nuget</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="standard" Arch="any">
+                <Production COPS="101110102">
+                    <Operation OperationCode="NuGetSign" KeyCode="CP-401405" />
+                    <Operation OperationCode="NuGetVerify" KeyCode="CP-401405" />
+                </Production>
+                <Flight COPS="101110102">
+                    <Operation OperationCode="NuGetSign" KeyCode="CP-401405" />
+                    <Operation OperationCode="NuGetVerify" KeyCode="CP-401405" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="101110102">
+                    <Operation OperationCode="NuGetSign" KeyCode="CP-401405" />
+                    <Operation OperationCode="NuGetVerify" KeyCode="CP-401405" />
+                </Production>
+                <Flight COPS="101110102">
+                    <Operation OperationCode="NuGetSign" KeyCode="CP-401405" />
+                    <Operation OperationCode="NuGetVerify" KeyCode="CP-401405" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <!--Trusted apps scenarios-->
+    <Scenario>
+        <Algorithm>Sha384</Algorithm>
+        <CertificateInfo>TrustedAppSha2</CertificateInfo>
+        <EkuType>TrustedApp</EkuType>
+        <Hash>Page</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>VB</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>New Currently Unused</SamplePath>
+                <CommonExtensions>New Currently Unused</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>TrustedApp</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="standard" Arch="any">
+                <Production COPS="901000000010">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500474">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500474" />
+                </Production>
+                <Flight COPS="900557500021">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500021" />
+                </Flight>
+                <Test COPS="disabled" />
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha384</Algorithm>
+        <CertificateInfo>TrustedAppUnsecuredSha2</CertificateInfo>
+        <EkuType>TrustedAppUnsecured</EkuType>
+        <Hash>Page</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>VB</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>New Currently Unused</SamplePath>
+                <CommonExtensions>New Currently Unused</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>TrustedAppUnsecured</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="standard" Arch="any">
+                <Production COPS="901000000011">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500475">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500475" />
+                </Production>
+                <Flight COPS="900557500022">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500022" />
+                </Flight>
+                <Test COPS="disabled" />
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha384</Algorithm>
+        <CertificateInfo>TrustedAppPrivilegedSha2</CertificateInfo>
+        <EkuType>TrustedAppPrivileged</EkuType>
+        <Hash>Page</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>VB</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>New Currently Unused</SamplePath>
+                <CommonExtensions>New Currently Unused</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>TrustedAppPrivileged</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="standard" Arch="any">
+                <Production COPS="901000000012">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500476">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500476" />
+                </Production>
+                <Flight COPS="900557500023">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500023" />
+                </Flight>
+                <Test COPS="disabled" />
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha384</Algorithm>
+        <CertificateInfo>TrustedAppSKExtensionSha2</CertificateInfo>
+        <EkuType>TrustedAppSKExtension</EkuType>
+        <Hash>Page</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>VB</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>New Currently Unused</SamplePath>
+                <CommonExtensions>New Currently Unused</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>TrustedAppSKExtension</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="standard" Arch="any">
+                <Production COPS="901000000013">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500477">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500477" />
+                </Production>
+                <Flight COPS="900557500024">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500024" />
+                </Flight>
+                <Test COPS="disabled" />
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <ArchitectureCertificateInfo ArchitectureType="arm">
+            <CertificateInfo>WscvArmSha2</CertificateInfo>
+        </ArchitectureCertificateInfo>
+        <CertificateInfo>WscvSha2</CertificateInfo>
+        <EkuType>wscv</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>RS1</FirstRelease>
+                <LastRelease>NI</LastRelease>
+                <SamplePath>minkernel/hals/halext/HalExtSP804/catalog/product.pbxproj</SamplePath>
+                <CommonExtensions>cat;sys</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>WindowsSystemComponentSoCPartner</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="136200202">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500446">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500446" />
+                </Production>
+                <Flight COPS="900555021502">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231093" />
+                </Flight>
+                <Test COPS="Test_500033">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500033" />
+                </Test>
+            </SignPolicy>
+            <SignPolicy Root="product" Arch="arm">
+                <Production COPS="136200244">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500450">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500450" />
+                </Production>
+                <Flight COPS="900555021544">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231173" />
+                </Flight>
+                <Test COPS="Test_500033">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500033" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <ArchitectureCertificateInfo ArchitectureType="arm">
+            <CertificateInfo>WscvArmSha2</CertificateInfo>
+        </ArchitectureCertificateInfo>
+        <CertificateInfo>WscvSha2</CertificateInfo>
+        <EkuType>wscv</EkuType>
+        <Hash>Page</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>RS1</FirstRelease>
+                <LastRelease>VB</LastRelease>
+                <SamplePath>Unknown</SamplePath>
+                <CommonExtensions>Unknown</CommonExtensions>
+            </Details>
+            <Remarks>We see no references to this in os source and we have no supporting telemetry for its use.</Remarks>
+        </Help>
+        <Name>WindowsSystemComponentSoCPartnerPagehash</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="203">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500446">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500446" />
+                </Production>
+                <Flight COPS="900555021503">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231093" />
+                </Flight>
+                <Test COPS="Test_500033">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500033" />
+                </Test>
+            </SignPolicy>
+            <SignPolicy Root="product" Arch="arm">
+                <Production COPS="246">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500469">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500469" />
+                </Production>
+                <Flight COPS="900555021546">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231173" />
+                </Flight>
+                <Test COPS="Test_500033">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500033" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <ArchitectureCertificateInfo ArchitectureType="arm">
+            <CertificateInfo>AmpplArmSha2</CertificateInfo>
+        </ArchitectureCertificateInfo>
+        <CertificateInfo>AmpplSha2</CertificateInfo>
+        <EkuType>amppl</EkuType>
+        <Hash>Page</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>TH1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>onecore/amcore/Antimalware/Source/Service/tools/MpCmdTool/product.pbxproj</SamplePath>
+                <CommonExtensions>Unknown</CommonExtensions>
+            </Details>
+            <Remarks>While we see some files reference this, we have no supporting telemetry for its use.</Remarks>
+        </Help>
+        <Name>AntiMalwareProtectedProcessLight</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="257">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500452">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500452" />
+                </Production>
+                <Flight COPS="900555021557">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231240" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+            <SignPolicy Root="product" Arch="arm">
+                <Production COPS="262">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-230480" />
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500451">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500451" />
+                </Production>
+                <Flight COPS="900555021562">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231251" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <ArchitectureCertificateInfo ArchitectureType="arm">
+            <CertificateInfo>TcbppArmSha2</CertificateInfo>
+        </ArchitectureCertificateInfo>
+        <CertificateInfo>TcbppSha2</CertificateInfo>
+        <EkuType>Tcbpp</EkuType>
+        <Hash>Page</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>TH1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>ds/security/base/audit/FeatureTest/AuditVerifier/product.pbxproj</SamplePath>
+                <CommonExtensions>dll;exe</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>TCBProtectedProcess</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="274">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500464">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500464" />
+                </Production>
+                <Flight COPS="900555021574">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231295" />
+                </Flight>
+                <Test COPS="Test_500032">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500032" />
+                </Test>
+            </SignPolicy>
+            <SignPolicy Root="product" Arch="arm">
+                <Production COPS="273">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500463">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500463" />
+                </Production>
+                <Flight COPS="900555021573">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231306" />
+                </Flight>
+                <Test COPS="Test_500032">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500032" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <ArchitectureCertificateInfo ArchitectureType="arm">
+            <CertificateInfo>TcbpplArmSha2</CertificateInfo>
+        </ArchitectureCertificateInfo>
+        <CertificateInfo>TcbpplSha2</CertificateInfo>
+        <EkuType>tcbppl</EkuType>
+        <Hash>Page</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>TH1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>onecore/base/test/kernel/hotpatch/user/exe/protected_base/product.pbxproj</SamplePath>
+                <CommonExtensions>dll;exe</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>TCBProtectedProcessLight</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="260">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500455">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500455" />
+                </Production>
+                <Flight COPS="900555021560">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231262" />
+                </Flight>
+                <Test COPS="Test_500032">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500032" />
+                </Test>
+            </SignPolicy>
+            <SignPolicy Root="product" Arch="arm">
+                <Production COPS="261">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500456">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500456" />
+                </Production>
+                <Flight COPS="900555021561">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231207" />
+                </Flight>
+                <Test COPS="Test_500032">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500032" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>TcbppCsWpSha2</CertificateInfo>
+        <EkuType>Tcb_pp_cs_wp</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>Unknown</FirstRelease>
+                <LastRelease>Unknown</LastRelease>
+                <SamplePath>Unknown</SamplePath>
+                <CommonExtensions>Unknown</CommonExtensions>
+            </Details>
+            <Remarks>We see no references to this in os source and we have no supporting telemetry for its use.</Remarks>
+        </Help>
+        <Name>TCBProtectedProcessCsWP</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="disabled" />
+                <Flight COPS="disabled" />
+                <Test COPS="disabled" />
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <ArchitectureCertificateInfo ArchitectureType="arm">
+            <CertificateInfo>WppArmSha2</CertificateInfo>
+        </ArchitectureCertificateInfo>
+        <CertificateInfo>WppSha2</CertificateInfo>
+        <EkuType>Wpp</EkuType>
+        <Hash>Page</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>TH1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>ds/security/authz/FeatureTest/AccessChk/AccessChkEngine/AccessCheckTest/makefile.inc</SamplePath>
+                <CommonExtensions>exe</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>WindowsProtectedProcess</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="276" />
+                <Flight COPS="900555021576">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231273" />
+                </Flight>
+                <Test COPS="Test_500032">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500032" />
+                </Test>
+            </SignPolicy>
+            <SignPolicy Root="product" Arch="arm">
+                <Production COPS="275" />
+                <Flight COPS="900555021575">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231284" />
+                </Flight>
+                <Test COPS="Test_500032">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500032" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <ArchitectureCertificateInfo ArchitectureType="arm">
+            <CertificateInfo>WpplArmSha2</CertificateInfo>
+        </ArchitectureCertificateInfo>
+        <CertificateInfo>WpplSha2</CertificateInfo>
+        <EkuType>Wppl</EkuType>
+        <Hash>Page</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>TH1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>onecore/com/combase/unittest/PPLActivation/PPLServer/product.pbxproj</SamplePath>
+                <CommonExtensions>dll;exe</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>WindowsProtectedProcessLight</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="arm">
+                <Production COPS="259">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500453">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500453" />
+                </Production>
+                <Flight COPS="900555021559">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231218" />
+                </Flight>
+                <Test COPS="Test_500032">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500032" />
+                </Test>
+            </SignPolicy>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="258">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500454">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500454" />
+                </Production>
+                <Flight COPS="900555021558">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231229" />
+                </Flight>
+                <Test COPS="Test_500032">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500032" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>WtpacSha2</CertificateInfo>
+        <EkuType>Wtpac</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>VB</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>onecore/sdktools/dtrace/cddl/lib/libdtrace/compat/win32/product.pbxproj</SamplePath>
+                <CommonExtensions>dll;exe</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>WindowsThirdPartyApplicationComponent</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="448">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-230714" />
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-230714" />
+                </Production>
+                <Flight COPS="900555021539">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231184" >
+                        <AdditionalParameter Key="PageHash" Value="/PH"/>
+                    </Operation>
+                </Flight>
+                <Test COPS="Test_500034">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500034" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>CsSha2</CertificateInfo>
+        <EkuType>Wss</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>VB</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>MergedComponents/Mbs/Desktop/Client/Updates/WindowsUpdateBox/product.pbxproj</SamplePath>
+                <CommonExtensions>exe</CommonExtensions>
+            </Details>
+            <Remarks>The sample file does not directly reference this scenario, but seems to trigger a process that invokes this.</Remarks>
+        </Help>
+        <Name>WindowsStoreSetup</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="136200202">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500446">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500446" />
+                </Production>
+                <Flight COPS="900555021502">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231093" />
+                </Flight>
+                <Test COPS="disabled" />
+            </SignPolicy>
+            <SignPolicy Root="product" Arch="arm">
+                <Production COPS="244">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500450">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500450" />
+                </Production>
+                <Flight COPS="900555021544">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231173" />
+                </Flight>
+                <Test COPS="disabled" />
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>WpStore1CsSha2</CertificateInfo>
+        <EkuType>appstore_wpb_ms</EkuType>
+        <Hash>Block</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>TH1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>windows/winjs.2.1/Tests/TestWWA_FPA.Phone/Pivot/PivotTest/sources</SamplePath>
+                <CommonExtensions>appx</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>AppStorewpbmsSha2</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="20052">
+                    <Operation Template="WINPHMP1ST" Subject="UPDATED_AT_RUNTIME" OperationCode="Authenticode_SignTool_FDSHA256" KeyCode="dynamic" />
+                </Production>
+                <Flight COPS="900136220004">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-232370" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>WpStore3CsSha2</CertificateInfo>
+        <EkuType>appstore_wpb_mktplace</EkuType>
+        <Hash>Block</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <CommonExtensions>appx</CommonExtensions>
+                <SamplePath>ds/dstest/security/core/credentials/smartcard/SmartCardPhoneJsApp/JSProject/sources</SamplePath>
+                <FirstRelease>TH1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+            </Details>
+        </Help>
+        <Name>AppStorewpbmktplaceSha2</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="20032" />
+                <Flight COPS="900136220008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-232392" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>WpStore2CsSha2</CertificateInfo>
+        <EkuType>appstore_wpb_oem</EkuType>
+        <Hash>Block</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>Unknown</FirstRelease>
+                <LastRelease>Unknown</LastRelease>
+                <SamplePath>tools/MakeAppxPackage.pl</SamplePath>
+                <CommonExtensions>Unknown</CommonExtensions>
+            </Details>
+            <Remarks>While we see some files reference this, we have no supporting telemetry for its use.</Remarks>
+        </Help>
+        <Name>AppStorewpboemSha2</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="20042" />
+                <Flight COPS="900136220006">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-232381" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>TcbpplWpSha2</CertificateInfo>
+        <EkuType>tcb_ppl_cs_wp</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>This scenario is disabled.</Description>
+                <Status>Disabled</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>Unknown</FirstRelease>
+                <LastRelease>Unknown</LastRelease>
+                <SamplePath>Unknown</SamplePath>
+                <CommonExtensions>Unknown</CommonExtensions>
+            </Details>
+            <Remarks>We see no references to this in os source and we have no supporting telemetry for its use.</Remarks>
+        </Help>
+        <Name>TCBProtectedProcessLightWPFileHash</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="disabled" />
+                <Flight COPS="disabled" />
+                <Test COPS="disabled" />
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>PplWpSha2</CertificateInfo>
+        <EkuType>ppl_cs_wp</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>This scenario is disabled.</Description>
+                <Status>Disabled</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>Unknown</FirstRelease>
+                <LastRelease>Unknown</LastRelease>
+                <SamplePath>Unknown</SamplePath>
+                <CommonExtensions>Unknown</CommonExtensions>
+            </Details>
+            <Remarks>We see no references to this in os source and we have no supporting telemetry for its use.</Remarks>
+        </Help>
+        <Name>ProtectedProcessLightWPFileHash</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="disabled" />
+                <Flight COPS="disabled" />
+                <Test COPS="disabled" />
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>CsWp2Sha2</CertificateInfo>
+        <EkuType>cs_wp2</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>This scenario is disabled.</Description>
+                <Status>Disabled</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>Unknown</FirstRelease>
+                <LastRelease>Unknown</LastRelease>
+                <SamplePath>Unknown</SamplePath>
+                <CommonExtensions>Unknown</CommonExtensions>
+            </Details>
+            <Remarks>We see no references to this in os source and we have no supporting telemetry for its use.</Remarks>
+        </Help>
+        <Name>CSWP2FileHash</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="disabled" />
+                <Flight COPS="disabled" />
+                <Test COPS="disabled" />
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>WscvWpSha2</CertificateInfo>
+        <EkuType>wscv_wp</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>Originally used for windows phone signing.</Description>
+                <Status>Deprecated</Status>
+                <DeprecatedBy>WindowsSystemComponent</DeprecatedBy>
+            </Overview>
+            <Details>
+                <FirstRelease>VB</FirstRelease>
+                <LastRelease>NI</LastRelease>
+                <SamplePath>onecore/ds/security/licensing/clip/oa3tool/exe/src</SamplePath>
+                <CommonExtensions>cab;cat</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>WscvWpFileHash</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="623">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-230631" />
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-230631" />
+                </Production>
+                <Flight COPS="900556021223">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231374" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>WscvWpSha2</CertificateInfo>
+        <EkuType>wscv_wp</EkuType>
+        <Hash>Page</Hash>
+        <Help>
+            <Overview>
+                <Description>Originally used for windows phone signing.</Description>
+                <Status>Deprecated</Status>
+                <DeprecatedBy>WindowsSystemComponentPageHash</DeprecatedBy>
+            </Overview>
+            <Details>
+                <FirstRelease>Unknown</FirstRelease>
+                <LastRelease>FE</LastRelease>
+                <SamplePath>Unknown</SamplePath>
+                <CommonExtensions>Unknown</CommonExtensions>
+            </Details>
+            <Remarks>We see no references to this in os source and we have no supporting telemetry for its use.</Remarks>
+        </Help>
+        <Name>WscvWpPageHash</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="629">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-230631" />
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-230631" />
+                </Production>
+                <Flight COPS="900556021229">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231374" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>HalWpSha2</CertificateInfo>
+        <EkuType>hal_wp</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>Originally used for windows phone signing.</Description>
+                <Status>Deprecated</Status>
+                <DeprecatedBy>HalExtension</DeprecatedBy>
+            </Overview>
+            <Details>
+                <FirstRelease>Unknown</FirstRelease>
+                <LastRelease>FE</LastRelease>
+                <SamplePath>Unknown</SamplePath>
+                <CommonExtensions>Unknown</CommonExtensions>
+            </Details>
+            <Remarks>We see no references to this in os source and we have no supporting telemetry for its use.</Remarks>
+        </Help>
+        <Name>HalWP</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="624">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-230906" />
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-230906" />
+                </Production>
+                <Flight COPS="900556021224">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-454787" />
+                </Flight>
+                <Test COPS="Test_500042">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500042" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>UapFirstSha2</CertificateInfo>
+        <EkuType>uap_first_party</EkuType>
+        <Hash>Block</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>TH1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>onecore/admin/appmodel/packagemanager/FunctionalTests/TestData/BasicUAPXamlWindows/product.pbxproj</SamplePath>
+                <CommonExtensions>appx;appxbundle;dll;exe;msix;msixbundle</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>UapFirstParty</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="136020001">
+                    <Operation Template="WINMSAPP1ST" Subject="UPDATED_AT_RUNTIME" OperationCode="Authenticode_SignTool_FDSHA256" KeyCode="dynamic" />
+                </Production>
+                <Flight COPS="900136220004">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-232370" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>UapSecondSha2</CertificateInfo>
+        <EkuType>uap_second_party</EkuType>
+        <Hash>Block</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>RS1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>onecore/admin/appmodel/packagemanager/FunctionalTests/TestData/BasicUAPXamlRestricted/product.pbxproj</SamplePath>
+                <CommonExtensions>appx</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>UapSecondParty</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="136220003">
+                    <Operation Template="WINMSAPP2ND" Subject="UPDATED_AT_RUNTIME" OperationCode="Authenticode_SignTool_FDSHA256" KeyCode="dynamic" />
+                </Production>
+                <Flight COPS="900136220006">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-232381" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>UapThirdSha2</CertificateInfo>
+        <EkuType>uap_third_party</EkuType>
+        <Hash>Block</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>RS1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>onecore/admin/appmodel/packagemanager/FunctionalTests/TestData/BasicUAPXamlGeneral/product.pbxproj</SamplePath>
+                <CommonExtensions>appx</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>UapThirdParty</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="136220002">
+                    <Operation Template="WINMSAPP3RD" Subject="UPDATED_AT_RUNTIME" OperationCode="Authenticode_SignTool_FDSHA256" KeyCode="dynamic" />
+                </Production>
+                <Flight COPS="900136220008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-232392" />
+                </Flight>
+                <Test COPS="Test_500008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500008" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>UapFirstPplSha2</CertificateInfo>
+        <EkuType>uap_first_party_ppl</EkuType>
+        <Hash>Block</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>Unknown</FirstRelease>
+                <LastRelease>Unknown</LastRelease>
+                <SamplePath>Unknown</SamplePath>
+                <CommonExtensions>Unknown</CommonExtensions>
+            </Details>
+            <Remarks>We see no references to this in os source and we have no supporting telemetry for its use.</Remarks>
+        </Help>
+        <Name>UapFirstPartyPPL</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies />
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>UapSecondPplSha2</CertificateInfo>
+        <EkuType>uap_second_party_ppl</EkuType>
+        <Hash>Block</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>Unknown</FirstRelease>
+                <LastRelease>Unknown</LastRelease>
+                <SamplePath>Unknown</SamplePath>
+                <CommonExtensions>Unknown</CommonExtensions>
+            </Details>
+            <Remarks>We see no references to this in os source and we have no supporting telemetry for its use.</Remarks>
+        </Help>
+        <Name>UapSecondPartyPPL</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies />
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>UapThirdPplSha2</CertificateInfo>
+        <EkuType>uap_third_party_ppl</EkuType>
+        <Hash>Block</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>Unknown</FirstRelease>
+                <LastRelease>Unknown</LastRelease>
+                <SamplePath>Unknown</SamplePath>
+                <CommonExtensions>Unknown</CommonExtensions>
+            </Details>
+            <Remarks>We see no references to this in os source and we have no supporting telemetry for its use.</Remarks>
+        </Help>
+        <Name>UapThirdPartyPPL</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies />
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>CsSha2</CertificateInfo>
+        <EkuType>wss_preprod</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>Unknown</FirstRelease>
+                <LastRelease>Unknown</LastRelease>
+                <SamplePath>Unknown</SamplePath>
+                <CommonExtensions>Unknown</CommonExtensions>
+            </Details>
+            <Remarks>We see no references to this in os source and we have no supporting telemetry for its use.</Remarks>
+        </Help>
+        <Name>WindowsUpdateBox</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="200">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500447">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-230865" />
+                </Production>
+                <Flight COPS="disabled" />
+                <Test COPS="disabled" />
+            </SignPolicy>
+            <SignPolicy Root="product" Arch="arm">
+                <Production COPS="248">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-229861" />
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-229861" />
+                </Production>
+                <Flight COPS="disabled" />
+                <Test COPS="disabled" />
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>PPISha2</CertificateInfo>
+        <EkuType>ppi</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>TH1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>minkernel/boot/environ/surfacehub/app/loader/SecureBootApplicator/efi/product.pbxproj</SamplePath>
+                <CommonExtensions>dll;efi;exe;msi;mui</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>SurfaceHubSystemComponent</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="138250001">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-232631" />
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-232631" />
+                </Production>
+                <Flight COPS="900138310001">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-232679" />
+                </Flight>
+                <Test COPS="Test_500033">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500033" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>ClrNgenSha2</CertificateInfo>
+        <EkuType>clr_ngen</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>Unknown</FirstRelease>
+                <LastRelease>Unknown</LastRelease>
+                <SamplePath>Unknown</SamplePath>
+                <CommonExtensions>Unknown</CommonExtensions>
+            </Details>
+            <Remarks>We see no references to this in os source and we have no supporting telemetry for its use.</Remarks>
+        </Help>
+        <Name>ClrNgen</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="216" />
+                <Flight COPS="900555021516">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231161" />
+                </Flight>
+                <Test COPS="disabled" />
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>ClrNgenSha2</CertificateInfo>
+        <EkuType>clr_ngen</EkuType>
+        <Hash>Page</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>RS1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>onecore/vm/vid/test/ut/driver/product.pbxproj</SamplePath>
+                <CommonExtensions>exe</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>ClrNgenPageHash</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="242" />
+                <Flight COPS="900555021517">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231161" >
+                        <AdditionalParameter Key="PageHash" Value="/NPH"/>
+                    </Operation>
+                </Flight>
+                <Test COPS="disabled" />
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <ArchitectureCertificateInfo ArchitectureType="arm">
+            <CertificateInfo>TcbppArmSha2</CertificateInfo>
+        </ArchitectureCertificateInfo>
+        <CertificateInfo>IumTcbppSha2</CertificateInfo>
+        <EkuType>IumTcbpp</EkuType>
+        <Hash>Page</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>RS1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>minkernel/boot/environ/app/osloader/km/product.pbxproj</SamplePath>
+                <CommonExtensions>dll;sys</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>IUMTCBProtectedProcess</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="140200002">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500472">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500472" />
+                </Production>
+                <Flight COPS="900140310002">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-232816" />
+                </Flight>
+                <Test COPS="disabled" />
+            </SignPolicy>
+            <SignPolicy Root="product" Arch="arm">
+                <Production COPS="273">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500463">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500463" />
+                </Production>
+                <Flight COPS="900555021573">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231306" />
+                </Flight>
+                <Test COPS="disabled" />
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>IumTcbppSha2</CertificateInfo>
+        <EkuType>IumTcbpp</EkuType>
+        <Hash>Page</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>VB</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>minkernel/boot/environ/app/osloader/km/product.pbxproj</SamplePath>
+                <CommonExtensions>sys</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>IUMTCBProtectedProcessFlightSetupAuthorized</Name>
+        <SignedAttributes>
+            <string>1.3.6.1.4.1.311.10.3.27 1</string>
+        </SignedAttributes>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="140200002">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500472">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500472" />
+                </Production>
+                <Flight COPS="900140310002">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-232816" />
+                </Flight>
+                <Test COPS="disabled" />
+            </SignPolicy>
+            <SignPolicy Root="product" Arch="arm">
+                <Production COPS="273">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500463">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500463" />
+                </Production>
+                <Flight COPS="900555021573">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231306" />
+                </Flight>
+                <Test COPS="disabled" />
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <ArchitectureCertificateInfo ArchitectureType="arm">
+            <CertificateInfo>IumppArmSha2</CertificateInfo>
+        </ArchitectureCertificateInfo>
+        <CertificateInfo>IumppSha2</CertificateInfo>
+        <EkuType>Iumpp</EkuType>
+        <Hash>Page</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>TH1</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>onecoreuap/drivers/wdm/capture/mini/usbvideo/sys/trustlettest/trustlet/product.pbxproj</SamplePath>
+                <CommonExtensions>cat;dll;exe;sys</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>IUMProtectedProcess</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="140200001">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500471">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500471" />
+                </Production>
+                <Flight COPS="900140310001">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-232805" />
+                </Flight>
+                <Test COPS="disabled" />
+            </SignPolicy>
+            <SignPolicy Root="product" Arch="arm">
+                <Production COPS="246">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500469">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500469" />
+                </Production>
+                <Flight COPS="900555021546">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231173" />
+                </Flight>
+                <Test COPS="Test_500032">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500032" />
+                </Test>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>WpOemSha2</CertificateInfo>
+        <EkuType>wp_oem</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Deprecated</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>Unknown</FirstRelease>
+                <LastRelease>Unknown</LastRelease>
+                <SamplePath>Unknown</SamplePath>
+                <CommonExtensions>Unknown</CommonExtensions>
+            </Details>
+            <Remarks>We see no references to this in os source and we have no supporting telemetry for its use.</Remarks>
+        </Help>
+        <Name>WpOem</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="227">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-230664" />
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-230664" />
+                </Production>
+                <Flight COPS="556021227" />
+                <Test COPS="disabled" />
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>WpOemSha2</CertificateInfo>
+        <EkuType>wp_oem</EkuType>
+        <Hash>Page</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Deprecated</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>Unknown</FirstRelease>
+                <LastRelease>Unknown</LastRelease>
+                <SamplePath>Unknown</SamplePath>
+                <CommonExtensions>Unknown</CommonExtensions>
+            </Details>
+            <Remarks>We see no references to this in os source and we have no supporting telemetry for its use.</Remarks>
+        </Help>
+        <Name>WpOemPageHash</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="228" />
+                <Flight COPS="556021227" />
+                <Test COPS="disabled" />
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>WscvOobSha2</CertificateInfo>
+        <EkuType>WscvOob</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>Unknown</FirstRelease>
+                <LastRelease>Unknown</LastRelease>
+                <SamplePath>Unknown</SamplePath>
+                <CommonExtensions>Unknown</CommonExtensions>
+            </Details>
+            <Remarks>We see no references to this in os source and we have no supporting telemetry for its use.</Remarks>
+        </Help>
+        <Name>WindowsOutOfBand</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="disabled" />
+                <Flight COPS="900101240623">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500706">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                </Flight>
+                <Test COPS="disabled" />
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>WscvDevToolSha2</CertificateInfo>
+        <EkuType>WscvDevTool</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>This is for signing just build tools owned by the Windows.</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>VB</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>onecore/ds/security/cryptoapi/ncrypt/test/dupekeys32/product.pbxproj</SamplePath>
+                <CommonExtensions>dll;exe</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>WindowsDevTool</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="disabled" />
+                <Flight COPS="900101240624">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-500707">
+                        <AdditionalParameter Key="FileDigest" Value="SHA384"/>
+                    </Operation>
+                </Flight>
+                <Test COPS="disabled" />
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>CsSha2</CertificateInfo>
+        <EkuType>WinCloud</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>VB</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>base/ntsetup/ui/autorun/exe/product.pbxproj</SamplePath>
+                <CommonExtensions>exe</CommonExtensions>
+            </Details>
+        </Help>
+        <Name>WindowsCloud</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="248">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-229861" />
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-229861" />
+                </Production>
+                <Flight COPS="900555021644">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-231196" />
+                </Flight>
+                <Test COPS="disabled" />
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Ecc</Algorithm>
+        <CertificateInfo>DrtmEcc</CertificateInfo>
+        <EkuType>drtm</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>VB</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>onecore/base/ngscb/internaltools/tcblaunch/tcblaunchsign/product.pbxproj</SamplePath>
+                <CommonExtensions>Unknown</CommonExtensions>
+            </Details>
+            <Remarks>While we see some files reference this, we have no supporting telemetry for its use, although in this case it may just be used very rarely.</Remarks>
+        </Help>
+        <Name>Drtm</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="755021502" />
+                <Flight COPS="955021502"/>
+                <Test COPS="Test_500033"/>
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>WscvSha2</CertificateInfo>
+        <EkuType>azcatalog</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>TODO: Get description</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>Unknown</FirstRelease>
+                <LastRelease>Unknown</LastRelease>
+                <SamplePath>Unknown</SamplePath>
+                <CommonExtensions>Unknown</CommonExtensions>
+            </Details>
+            <Remarks>We see no references to this in os source and we have no supporting telemetry for its use.</Remarks>
+        </Help>
+        <Name>AzCatlog</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="143360008">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-236170" />
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-236170" />
+                </Production>
+                <Flight COPS="900143360008">
+                    <Operation OperationCode="SigntoolSignNoVerify" KeyCode="CP-236170" />
+                </Flight>
+                <Test COPS="disabled" />
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha2</Algorithm>
+        <CertificateInfo>WscvSha2</CertificateInfo>
+        <EkuType>osbuildtools</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>This is for signing just build tools owned by the ES.</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>GE</FirstRelease>
+                <LastRelease>Current</LastRelease>
+                <SamplePath>Unknown</SamplePath>
+                <CommonExtensions>Unknown</CommonExtensions>
+            </Details>
+            <Remarks>We see no references to this in os source and we have no supporting telemetry for its use.</Remarks>
+        </Help>
+        <Name>OsBuildTools</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="900600000001">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-458204" />
+                </Production>
+                <Flight COPS="900800000001">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-458204" />
+                </Flight>
+                <Test COPS="disabled" />
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+    <Scenario>
+        <Algorithm>Sha384</Algorithm>
+        <CertificateInfo>MarinerSha2</CertificateInfo>
+        <EkuType>Mariner</EkuType>
+        <Hash>File</Hash>
+        <Help>
+            <Overview>
+                <Description>Used for the hyper-V linux subsystem.</Description>
+                <Status>Active</Status>
+            </Overview>
+            <Details>
+                <FirstRelease>Unknown</FirstRelease>
+                <LastRelease>Unknown</LastRelease>
+                <SamplePath>Unknown</SamplePath>
+                <CommonExtensions>Unknown</CommonExtensions>
+            </Details>
+            <Remarks>This is new and currently unused.</Remarks>
+        </Help>
+        <Name>Mariner</Name>
+        <SigningTool>Signtool</SigningTool>
+        <SignPolicies>
+            <SignPolicy Root="product" Arch="any">
+                <Production COPS="Production_500049_File">
+                    <Operation OperationCode="SigntoolSign" TimeStamp="true" KeyCode="CP-500049" />
+                    <Operation OperationCode="SigntoolVerify" KeyCode="CP-500049" />
+                </Production>
+                <Preproduction COPS="" />
+                <Flight COPS="disabled" />
+                <Test COPS="disabled" />
+            </SignPolicy>
+        </SignPolicies>
+    </Scenario>
+</ArrayOfScenario>

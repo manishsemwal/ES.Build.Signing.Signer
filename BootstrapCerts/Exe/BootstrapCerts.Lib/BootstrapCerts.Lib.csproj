@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>Microsoft.Internal.Windows.Build.Signing.CertInstallation</RootNamespace>
+    <TreatWarningsAsErrors>True</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="..\..\..\.editorconfig" Link=".editorconfig" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Internal.Windows.Tools.Build.Utilities" />
+    <PackageReference Include="TDK" />
+    <PackageReference Include="TDK.ApplicationInsights" />
+    <PackageReference Include="TDK.Console" />
+    <PackageReference Include="TDK.Shared" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\ES.Build.Signing.Utilities\ES.Build.Signing.Utilities.csproj" />
+  </ItemGroup>
+</Project>

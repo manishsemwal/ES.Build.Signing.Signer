@@ -1,0 +1,108 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <InvariantGlobalization>true</InvariantGlobalization>
+        <LangVersion>latest</LangVersion>
+        <OutputType>Exe</OutputType>
+        <RootNamespace>ES.Build.Signing.SignCertInstaller</RootNamespace>
+        <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+        <TargetFramework>net10.0-windows</TargetFramework>
+    </PropertyGroup>
+
+    <!-- Release configuration -->
+    <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+        <PublishSingleFile>false</PublishSingleFile>
+        <PublishTrimmed>false</PublishTrimmed>
+        <SelfContained>true</SelfContained>
+    </PropertyGroup>
+
+    <!-- Enforce code style and Roslyn rules-->
+    <PropertyGroup>
+        <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+        <CodeAnalysisTreatWarningsAsErrors>true</CodeAnalysisTreatWarningsAsErrors>
+        <EnableNETAnalyzers>true</EnableNETAnalyzers>
+        <AnalysisLevel>latest</AnalysisLevel>
+    </PropertyGroup>
+
+    <!-- only do warnings as errors except during publish -->
+    <!-- remove condition, when we either gets Nuget 5.8 or higher in the pipeline during publish -->
+    <PropertyGroup Condition="'$(TargetOutputDirectory)' == ''">
+        <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+        <NoWarn>NU3037</NoWarn>
+        <!-- removes warnings for nuget packages with expired certs -->
+    </PropertyGroup>
+
+    <!-- Copy files to bin dir (doesn't work for publish) -->
+    <ItemGroup>
+        <None Remove="akvconfigurations\**\*" />
+        <None Remove="SCaaS\**\*" />
+    </ItemGroup>
+    <ItemGroup>
+        <Content Include="akvconfigurations\**\*">
+            <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Include="SCaaS\**\*">
+            <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+    </ItemGroup>
+
+    <!-- Copy files to publish dir during publish -->
+    <Target Name="CopyKeySetConfigs" AfterTargets="Publish">
+        <PropertyGroup>
+            <TargetOutputDir Condition="'$(TargetOutputDirectory)' != ''">$(TargetOutputDirectory)</TargetOutputDir>
+            <TargetOutputDir Condition="'$(TargetOutputDir)' == ''">$(PublishDir)</TargetOutputDir>
+        </PropertyGroup>
+        <ItemGroup>
+            <AkvConfigFiles Include="akvconfigurations\*" />
+            <SCaaSConfigFiles Include="SCaaS\*" />
+        </ItemGroup>
+        <Copy SourceFiles="@(AkvConfigFiles)" DestinationFolder="$(TargetOutputDir)\akvconfigurations" />
+        <Copy SourceFiles="@(SCaaSConfigFiles)" DestinationFolder="$(TargetOutputDir)\SCaaS" />
+
+        <!-- for compatibility reasons, we copy akvconfigurations to the root as well -->
+        <Copy SourceFiles="@(AkvConfigFiles)" DestinationFolder="$(TargetOutputDir)" />
+    </Target>
+
+    <ItemGroup>
+        <PackageReference Include="Azure.Identity" />
+        <PackageReference Include="Microsoft.CodeAnalysis.CSharp" />
+        <PackageReference Include="Microsoft.Extensions.Configuration.Binder" />
+        <PackageReference Include="Microsoft.Extensions.Configuration.CommandLine" />
+        <PackageReference Include="Microsoft.Identity.Client.Broker" />
+        <PackageReference Include="Microsoft.Internal.Windows.Tools.Auth" />
+        <PackageReference Include="Microsoft.Internal.Windows.Tools.Build.Utilities" />
+        <PackageReference Include="Polly.Extensions.Http" />
+        <PackageReference Include="TDK" />
+        <PackageReference Include="TDK.ApplicationInsights" />
+        <PackageReference Include="TDK.BuildToolsDimensions" />
+        <PackageReference Include="WindowsAzure.Storage" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <Folder Include="Properties\" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <None Include="..\..\..\.editorconfig" Link=".editorconfig" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\..\..\ES.Build.Certificates\ES.Build.Certificates.csproj" />
+        <ProjectReference Include="..\..\..\ES.Build.Signing.Extensions\ES.Build.Signing.Extensions.csproj" />
+        <ProjectReference Include="..\..\..\ES.Build.Signing.Utilities\ES.Build.Signing.Utilities.csproj" />
+        <ProjectReference Include="..\..\..\ES.Build.Signing.Library\ES.Build.Signing.Library.csproj" />
+        <ProjectReference Include="..\SignCertInstaller.AdminHelper\SignCertInstaller.AdminHelper.csproj">
+          <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+          <OutputItemType>Content</OutputItemType>
+          <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+          <Targets>Build;SatelliteDllsProjectOutputGroup</Targets>
+        </ProjectReference>
+        <ProjectReference Include="..\SignCertInstaller.Library.Types\SignCertInstaller.Library.Types.csproj" />
+        <ProjectReference Include="..\SignCertInstaller.Library.Shared\SignCertInstaller.Library.Shared.csproj" />
+    </ItemGroup>
+
+    <ProjectExtensions>
+        <VisualStudio><UserProperties /></VisualStudio>
+    </ProjectExtensions>
+
+</Project>

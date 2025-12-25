@@ -1,0 +1,19 @@
+{
+    "Version": "1.0.0", //Required, default to latest version
+    "AuthenticationType": "AAD_CERT",
+    // Registration: defunct
+    "EsrpClientId": "13ef56ed-7ed8-4996-895d-507499b41203",
+    // App: WindowsBuildSigning-Test-1
+    "ClientId": "eae4c851-8624-4288-aa6e-8e2f179f0073",
+    "AuthCert": {
+        "SubjectName": "eae4c851-8624-4288-aa6e-8e2f179f0073.microsoft.com",
+        "StoreLocation": "CurrentUser",
+        "StoreName": "My",
+        "SendX5c": true
+    },
+    "RequestSigningCert": {
+        "SubjectName": "eae4c851-8624-4288-aa6e-8e2f179f0073",
+        "StoreLocation": "CurrentUser",
+        "StoreName": "My"
+    }
+}

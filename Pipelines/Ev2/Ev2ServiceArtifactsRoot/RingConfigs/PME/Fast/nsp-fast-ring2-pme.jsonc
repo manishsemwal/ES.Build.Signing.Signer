@@ -1,0 +1,27 @@
+{
+    "settings": {
+        "subscription": {
+            "name": "Core-ES-Build-Signing-PME",
+            "id": "bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c"
+        },
+        "accessMode": "Learning"
+    },
+    "Geographies": [
+        {
+            "Name": "United States",
+            "Regions": [
+                {
+                    "Name": "centralus",
+                    "Settings": {
+                        "resources": [
+                            {
+                                // https://portal.azure.com/#@mspmecloud.onmicrosoft.com/resource/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-fast-test-kv3/overview
+                                "id": "/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-fast-test-kv3"
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    ]
+}

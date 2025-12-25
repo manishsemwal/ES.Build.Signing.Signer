@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>ES.Build.Signing.SignCertInstaller.Library.Types</RootNamespace>
+  </PropertyGroup>
+
+
+  <ItemGroup>
+    <PackageReference Include="Azure.Security.KeyVault.Secrets" />
+    <PackageReference Include="Microsoft.Internal.Windows.Tools.Utilities.Certificates" />
+    <PackageReference Include="Newtonsoft.Json" />
+  </ItemGroup>
+
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\ES.Build.Signing.Extensions\ES.Build.Signing.Extensions.csproj" />
+  </ItemGroup>
+
+</Project>

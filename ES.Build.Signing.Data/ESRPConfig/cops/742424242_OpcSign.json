@@ -1,0 +1,13 @@
+[
+    {
+        "KeyCode": "CP-230072",
+        "OperationCode": "OpcSign",
+        "Parameters": {
+            "OpusName": "Microsoft",
+            "OpusInfo": "http://www.microsoft.com",
+            "FileDigest": "/fd \"SHA256\"",
+            "PageHash": "/PH"
+        },
+        "Comment": "Use CP-230072. This is a test certificate and untrusted that you can use for this purpose. Every ESRP client has access by default so you don’t need to specifically request access."
+    }
+]

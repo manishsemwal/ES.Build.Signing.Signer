@@ -1,0 +1,24 @@
+{
+    "Ev2.serviceGroupRoot": "Ev2ServiceArtifactsRoot",
+    "Ev2.RolloutEntriesToValidate": [
+        {
+            "RolloutSpec": "RolloutSpecs\\nsp.RolloutSpec.json",
+            "RolloutInfra": "Test"
+        },
+        {
+            "RolloutSpec": "RolloutSpecs\\nsp.RolloutSpec.json",
+            "RolloutInfra": "Prod"
+        }
+        // {
+        //     "RolloutSpec": "RolloutSpecs\\afd.RolloutSpec.json",
+        //     "RolloutInfra": "Test"
+        // },
+        // {
+        //     "RolloutSpec": "RolloutSpecs\\akv.RolloutSpec.json",
+        //     "RolloutInfra": "Test"
+        // }
+    ],
+    "vscode-nmake-tools.workspaceBuildDirectories": [
+        "."
+    ]
+}

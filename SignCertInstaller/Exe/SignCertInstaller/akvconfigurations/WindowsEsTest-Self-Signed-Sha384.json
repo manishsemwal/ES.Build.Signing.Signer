@@ -1,0 +1,18 @@
+﻿{
+    "Version": "2.0.1",
+    "Owner": "ft_signing_hot",
+    "AreaPath": "OS\\Core\\ES\\BLD-Build\\IDEAS\\Signing",
+    "IncidentTeam": "Windows Build Signing",
+    "SelfSignedToCertStore": [
+        {
+            "CertificatesInfoDir": "Scenarios.CertificateInfoSha384",
+            "FriendlyNameSuffix": "SelfSigned-Sha384",
+            "LastUpdateUri": "https://public-lastupdate.azurewebsites.net/certificatelastupdate/esic.txt",
+            "MatchCriteria": "FriendlyName",
+            "Name": "SelfSigned-Sha384",
+            "SetCertificateType": "Test",
+            "StoreLocation": "CurrentUser",
+            "StoreName": "My"
+        }
+    ]
+}

@@ -1,0 +1,26 @@
+﻿******************************************************************************
+Machine Information
+Machine Name: xxxx
+Machine Ip: xxxx
+Operating System: Microsoft Windows NT 10.0.22000.0
+User Name: xxxx
+Processor Count: 8
+Process Name: EsrpClient
+Process Id: 34520
+Caller Program: EsrpClient.exe
+Identity: xxxx
+Process Version: 1.2.76+Branch.master.Sha.19287260ccc4c8cd0d6fca7dd68777d7150cf963
+Process Bitness: 32 bit
+******************************************************************************
+Commandline received: Sign | -a | c:\repos\os.2020\src\build\config\signing\esrp\authwincbld.json | -c | c:\repos\os.2020\src\build\config\signing\esrp\config.json | -p | c:\repos\os.2020\src\build\config\signing\esrp\Policy_DigestOnly.json | -i | c:\repos\os.2020\out\Temp\amd64fre\DESKTOP-2ERDQ01\v1sjicru.lql | -o | STDOUT | -f | c:\repos\os.2020\out\Temp\amd64fre\DESKTOP-2ERDQ01\dqicqs5q.fa3 | -l | Verbose ESRP session Id is: dcfb3a8c-c136-45a3-8849-72baee6b30f5
+2022-04-07T14:20:52.0355219Z:Command you are trying to use is: Sign
+2022-04-07T14:20:52.0516210Z:Warning: Correlation Vector for this run is empty
+2022-04-07T14:20:52.0526316Z:Warning: Created new Correlation Vector: oD4VYX108k+BhkVreOs4Zw.0
+2022-04-07T14:20:52.0526316Z:GroupId for this run is: 00000000-0000-0000-0000-000000000000
+2022-04-07T14:20:52.0896553Z:Error: Error message is: MS.Ess.EsrpClient.Common.ExceptionClasses.ArgumentNotValidException: Unable to find certificate with subject name: 'f7a49c1c-0ce0-46d0-b8ba-7f6ec7ceec76' Store name:My, Store location:CurrentUser
+   at MS.Ess.EsrpClient.Common.CertificateHelper.ThrowCertInputNotValidException(String message) in C:\vsts-agent\_work\1540\s\src\EsrpClient.Common\CertificateHelper.cs:line 192
+   at MS.Ess.EsrpClient.Common.CertificateHelper.GetCertificateBySubjectName(String subjectName, String storeName, StoreLocation location, Boolean purposeAuth) in C:\vsts-agent\_work\1540\s\src\EsrpClient.Common\CertificateHelper.cs:line 81
+   at MS.Ess.EsrpClient.Common.CertificateHelper.GetRequestSigningCertificate(IAuthInfo input) in C:\vsts-agent\_work\1540\s\src\EsrpClient.Common\CertificateHelper.cs:line 24
+   at MS.Ess.EsrpClient.EsrpClient.ValidateCertificatesForSigningAndAuthN(IAuthInfo authInformation, IChannelLogger channelLogger)
+   at MS.Ess.EsrpClient.EsrpClient.ExecuteCommand(String[] args)
+   at MS.Ess.EsrpClient.Program.Main(String[] args)

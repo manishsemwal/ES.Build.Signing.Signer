@@ -1,0 +1,83 @@
+{
+    "$schema": "https://ev2schema.azure.net/schemas/2020-04-01/RegionAgnosticServiceModel.json",
+    "contentVersion": "1.0.0",
+    "serviceMetadata": {
+        "displayName": "ES Build Signing $config(environment)",
+        "serviceGroup": "Microsoft.ES.Build.Signing",
+        "serviceIdentifier": "34d1112d-5d33-4534-89fc-88a1bab58688",
+        "serviceSpecificationPath": "Ev2Setup\\ServiceSpecification.json",
+        "serviceGroupSpecificationPath": "ServiceGroupSpecification.json",
+        "environment": "$config(environment)",
+        "TenantId": "$config(tenantId)"
+    },
+    // List of resource groups to create. Each resource group can contain one or more serviceResource definition.
+    "serviceResourceGroupDefinitions": [
+        {
+            "name": "nspResourceGroupDefinition",
+            "azureResourceGroupName": "nsp-$location()", // e.g. nsp-westus3
+            "subscriptionKey": "$config(subscription.name)", // A string that identifies the subscription to use for this resource group. This is defined in the rollout infra config (global).
+            "serviceResourceDefinitions": [
+              {
+                  "name": "nspResourceDefinition", // Specifically for general NSP association rollouts
+                  "composedOf": {
+                    "arm": {
+                      "templatePath": "CompiledBicep\\Templates\\nsp.template.json",
+                      "parametersPath": "CompiledBicep\\Parameters\\nsp.parameters.json"
+                    }
+                  },
+                  "scopeTags": [
+                      {
+                          "name": "nspBindings"
+                      }
+                  ]
+              }
+            ]
+        }
+        // Eventually we will have a keyvault resource group definition that will be used for end-to-end regional AKV + NSP rollouts. 
+        // Today, we are only doing NSP associations as to not risk breaking the existing AKVs.
+        // {
+        //     "name": "keyvaultResourceGroupDefinition",
+        //     "azureResourceGroupName": "keyvault-$config(env)-$location()", // e.g. keyvault-dev-westus3, keyvault-prime-eastus2, keyvault-official-westus3, etc.
+        //     "subscriptionKey": "$config(subscription.name)", // A string that identifies the subscription to use for this resource group. This is defined in the rollout infra config (global).
+        //     "serviceResourceDefinitions": [
+        //         {
+        //             "name": "keyvaultResourceDefinition",
+        //             "composedOf": {
+        //                 "arm": {
+        //                     "templatePath": "CompiledBicep\\Templates\\keyvault.template.json",
+        //                     "parametersPath": "CompiledBicep\\Parameters\\keyvault.parameters.json",
+        //                     "deploymentLevel": "ResourceGroup"
+        //                 }
+        //             },
+        //             "scopeTags": [
+        //                 {
+        //                     "name": "akvBindings"
+        //                 }
+        //             ]
+        //         },
+        //         {
+        //           "name": "akvNspResourceDefinition", // Specifically for AKV rollouts
+        //           "composedOf": {
+        //             "arm": {
+        //               "templatePath": "CompiledBicep\\Templates\\nsp.template.json",
+        //               "parametersPath": "CompiledBicep\\Parameters\\nsp.parameters.json"
+        //             }
+        //           },
+        //           "scopeTags": [
+        //               {
+        //                   "name": "akvBindings"
+        //               }
+        //           ]
+        //       }
+        //     ]
+        // }
+    ],
+    "subscriptionProvisioning": {
+      "rolloutParametersPath": "Parameters\\AzureSubProvisioning.RolloutParameters.json",
+      "scopeTags": [
+          {
+              "name": "Subscription"
+          }
+      ]
+    }
+}

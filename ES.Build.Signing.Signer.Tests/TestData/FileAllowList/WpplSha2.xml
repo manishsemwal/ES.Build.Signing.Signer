@@ -1,0 +1,8 @@
+<CertificateInfo>
+  <FileAllowList>
+    <AllowListFile>
+      <Description>Test</Description>
+      <File>test.dll</File>
+    </AllowListFile>
+  </FileAllowList>
+</CertificateInfo>

@@ -1,0 +1,28 @@
+﻿<?xml version='1.0' encoding='utf-8' standalone='yes'?>
+<SigningPolicy>
+
+  <SigningScenario Eku="cs" Alg="sha2" HashType="file" Root="product" Arch="any">
+    <PRSID>
+      <Production>200</Production>
+      <Preproduction>500</Preproduction>
+      <Flight>10500</Flight>
+    </PRSID>
+  </SigningScenario>
+
+  <SigningScenario Eku="cs" Alg="sha2" HashType="file" Root="product" Arch="arm">
+    <PRSID>
+      <Production>248</Production>
+      <Preproduction>644</Preproduction>
+      <Flight>10644</Flight>
+    </PRSID>
+  </SigningScenario>
+
+  <SigningScenario Eku="missingProduction" Alg="sha2" HashType="file" Root="product" Arch="arm">
+    <PRSID>
+      <Preproduction>600</Preproduction>
+      <Flight>10711</Flight>
+    </PRSID>
+  </SigningScenario>
+
+</SigningPolicy>
+

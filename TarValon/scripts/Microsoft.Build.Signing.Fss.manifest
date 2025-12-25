@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+    <assemblyIdentity
+        name="Microsoft.Build.Signing.Fss"
+        version="10.0.0.0"
+        processorArchitecture="MSIL">
+    </assemblyIdentity>
+    
+    <clrClass
+        clsid="{182F16DE-6EF1-4D31-B77F-6639DB565991}"
+        progid="Microsoft.Build.Signing.Fss.Fss"
+        threadingModel="Both"
+        name="Microsoft.Build.Signing.Fss.Fss"
+        runtimeVersion="v4.0.30319">
+    </clrClass>
+</assembly>

@@ -1,0 +1,72 @@
+{
+    "name": "Microsoft.ES.Build.Signing.NonProd",
+    "version": "0.0.4",
+    "configuration": {
+        "promotion": {
+          "manual": true,
+          "timeout": "P3D",
+          "validation": {
+            "waitDuration": "PT12H"
+          }
+        }
+    },
+    "rings": [
+        {
+            "name": "IngestMSFT",
+            "rolloutInfra": "Test",
+            "tenantId": "72f988bf-86f1-41af-91ab-2d7cd011db47",
+            "stageMap": "Microsoft.Azure.SDP.Standard/*"
+        },
+        {
+            "name": "DevCanary",
+            "rolloutInfra": "Test",
+            "tenantId": "72f988bf-86f1-41af-91ab-2d7cd011db47",
+            "stageMap": "Microsoft.Azure.SDP.Standard/*"
+        },
+        {
+            "name": "DevPilot",
+            "rolloutInfra": "Test",
+            "tenantId": "72f988bf-86f1-41af-91ab-2d7cd011db47",
+            "stageMap": "Microsoft.Azure.SDP.Standard/*"
+        },
+        {
+            "name": "DevHeavy",
+            "rolloutInfra": "Test",
+            "tenantId": "72f988bf-86f1-41af-91ab-2d7cd011db47",
+            "stageMap": "Microsoft.Azure.SDP.Standard/*"
+        },
+        {
+            "name": "FastMSFT",
+            "rolloutInfra": "Test",
+            "tenantId": "72f988bf-86f1-41af-91ab-2d7cd011db47",
+            "stageMap": "Microsoft.Azure.SDP.Standard/*"
+        }
+    ],
+    "stages": [
+        {
+            "Sequence": 1,
+            "name": "Dogfood",
+            "rings": [ "IngestMSFT" ]
+        },
+        { 
+            "Sequence": 2,
+            "name": "Canary",
+            "rings": [ "DevCanary" ]
+        },
+        { 
+            "Sequence": 3,
+            "name": "Pilot",
+            "rings": [ "DevPilot" ]
+        },
+        { 
+            "Sequence": 4,
+            "name": "Heavy",
+            "rings": [ "DevHeavy" ]
+        },
+        { 
+            "Sequence": 5,
+            "name": "FastBuild-Dev",
+            "rings": [ "FastMSFT" ]
+        }
+    ]
+}

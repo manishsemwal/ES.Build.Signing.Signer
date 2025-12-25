@@ -1,0 +1,36 @@
+{
+  "FileWriteScenarios": [
+    {
+      "KeyVaultURLs": [
+        "https://es-signing-test-kv1.vault.azure.net/"
+      ],
+      "Secrets": [
+        {
+          "Name": "Secret1",
+          "RestorePath": "c:\\somepath\\",
+          "FileName": "Secret1.cer"
+        }
+      ]
+    },
+    {
+      "Secrets": [
+        {
+          "Ids": [
+            "https://es-signing-test-kv1.vault.azure.net/Secret2"
+          ],
+          "RestorePath": "c:\\somepath\\",
+          "FileName": "Secret2.cer"
+        }
+      ]
+    }
+  ],
+  "InstallScenarios": [
+    {
+      "KeyVaultURLs": [
+        "https://es-signing-test-kv1.vault.azure.net/"
+      ],
+      "StoreName": "My",
+      "StoreLocation": "CurrentUser"
+    }
+  ]
+}

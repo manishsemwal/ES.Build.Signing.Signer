@@ -1,0 +1,26 @@
+<CertificateInfo>
+  <AlgorithmType>Sha384</AlgorithmType>
+  <Architecture>any</Architecture>
+  <Description>Microsoft Corp Trusted App</Description>
+  <EkuType>TrustedAppUnsecured</EkuType>
+  <Ekus>
+    <EnhancedKeyUsage>
+      <Type>Cs</Type>
+      <Type>TrustedAppUnsecured</Type>
+    </EnhancedKeyUsage>
+  </Ekus>
+  <HashAlgorithm>Sha384</HashAlgorithm>
+  <KeyLength>4096</KeyLength>
+  <ReleaseCertificateDetails>
+    <Root>standard</Root>
+  </ReleaseCertificateDetails>
+  <RootSubjectName>Microsoft Testing Root Certificate Authority 2010</RootSubjectName>
+  <IssuerSubjectName>Microsoft Testing PCA 2024</IssuerSubjectName>
+  <Subject>
+    <CommonName>Microsoft Corporation Trusted Application UnsecureAccess</CommonName>
+    <CountryOrRegion>US</CountryOrRegion>
+    <Location>Redmond</Location>
+    <Origin>Microsoft Corporation</Origin>
+    <State>Washington</State>
+  </Subject>
+</CertificateInfo>

@@ -1,0 +1,150 @@
+# This is the certificate requester generate job
+parameters:
+  - name: akvServiceConnection
+    displayName: "AKV Service Connection"
+    type: string
+
+  - name: akvConnectionId
+    displayName: "AKV Service Connection ID"
+    type: string
+
+  - name: certNameFilter
+    displayName: 'Certificate Filter Regex'
+    type: string
+
+  - name: certificateUtilArtifact
+    displayName: "Artifact Containing ES.Build.Certificates.Migrator"
+    type: string
+  
+  - name: clientId
+    displayName: "Client ID"
+    type: string
+
+  - name: clobber
+    displayName: 'Clobber pending requests'
+    type: boolean
+    default: false
+
+  - name: destinations
+    displayName: 'Destination Key Vault URI(s) (comma separated)'
+    type: string
+
+  - name: friendlyNameSuffix
+    displayName: "Friendly Name Suffix"
+    type: string
+
+  - name: lifetime
+    displayName: "Certificate Lifetime Action %"
+    type: string
+    default: '80'
+
+  - name: source
+    displayName: 'Source Key Vault URI'
+    type: string
+
+  - name: tenantName
+    displayName: "Tenant Name"
+    type: string
+
+jobs:
+- job: ReleaseJob
+  displayName: "🚢 Migrate Certificates"
+  pool:
+    type: release  # read more about custom job types at https://aka.ms/obpipelines/yaml/jobs
+  templateContext:
+    inputs:
+    - input: pipelineArtifact  # Type of the artifact
+      pipeline: "ES.Build.Signing-CI-OneBranch"
+      artifactName: ${{ parameters.certificateUtilArtifact }} # Name of the artifact
+  variables:
+    artifactSuffix: $(System.JobAttempt) # this is used to create a unique name for the artifacts
+    exePath: $(Pipeline.Workspace)\CertificateMigrator\ES.Build.Certificates.Migrator\ES.Build.Certificates.Migrator.exe
+    appSettingsPath: $(Pipeline.Workspace)\CertificateMigrator\ES.Build.Certificates.Migrator\appsettings.json
+  steps:
+    - ${{ each parameter in parameters }}:
+      - ${{ if eq(length(parameter.Value), 0) }}:
+          - task: PowerShell@2
+            displayName: "❌ Invalid required parameter: ${{ parameter.Key }}"
+            inputs:
+              targetType: inline
+              script: |
+                Write-Host "##vso[task.logissue type=error;]Parameter cannot be blank."
+                Write-Host "##vso[task.complete result=Failed;]"
+              errorActionPreference: stop
+              showWarnings: true
+              failOnStderr: true
+
+    - powershell: |
+        Write-Host "📚 ************** Installed software *************"
+        dotnet --list-sdks
+        dotnet --list-runtimes
+        az -v
+        Write-Host "📚 ************** Environment variables *************"
+        Get-ChildItem ENV:
+        Write-Host "🖥️ ************** System information *************"
+        systeminfo
+        Get-CimInstance -ClassName Win32_ComputerSystem | Format-List -Property NumberOfProcessors, NumberOfLogicalProcessors
+      displayName: "📢 Display agent information"
+
+    - task: CmdLine@2
+      displayName: '🔎 List Workspace'
+      inputs:
+        script: |
+          cd /d $(Pipeline.Workspace)
+          dir /b /a /s
+
+    - task: PowerShell@2
+      displayName: '⚙️ Configure AppSettings'
+      inputs:
+        targetType: 'inline'
+        script: |
+          $jsonContent = @"
+          {
+              "AkvRetry": {
+                  "Delay": "00:00:02",
+                  "MaxDelay": "00:00:16",
+                  "MaxRetries": 5,
+                  "Mode": "Exponential"
+              },
+              "Auth": {
+                  "TenantName": "${{parameters.tenantName}}",
+                  "ClientID": "${{parameters.clientId}}",
+                  "ServiceConnectionId": "${{parameters.akvConnectionId}}"
+              }
+          }
+          "@
+
+          Set-Content -Path $(appSettingsPath) -Value $jsonContent
+          cat $(appSettingsPath)
+
+          Write-Host "☁️ ************** Install Az PowerShell Modules required for AzureFileCopy *************"
+
+          Get-PackageProvider -Name NuGet -ForceBootstrap
+          Install-Module -Name Az.Resources -Verbose -Force -AllowClobber
+          Install-Module -Name Az.Storage -Verbose -Force -AllowClobber
+          Uninstall-AzureRm -Verbose
+
+    - task: AzureCLI@2
+      displayName: '🚀 Importing Certificates to AKV'
+      inputs:
+        azureSubscription: ${{ parameters.akvServiceConnection }}
+        scriptType: ps
+        scriptLocation: inlineScript
+        addSpnToEnvironment: true
+        inlineScript: |
+          Set-PSDebug -Trace 1
+          cd $(Pipeline.Workspace)
+
+          $args = "migrate /akv:${{parameters.source}} /s:${{parameters.friendlyNameSuffix}} /l:${{parameters.lifetime}} /clobber:${{parameters.clobber}} /cf:${{parameters.certNameFilter}} /Verbose"
+
+          $myStringList = "${{ parameters.destinations }}"
+          $uris = $myStringList -split ","
+          Write-Output "Parsing Destination Vaults:"
+          foreach ($uri in $uris) {
+            Write-Output ${uri}
+            $args += " /d:${uri}"
+          }
+
+          Invoke-Expression -Command "$(exePath) ${args}"
+      env:
+        SYSTEM_ACCESSTOKEN: $(System.AccessToken)

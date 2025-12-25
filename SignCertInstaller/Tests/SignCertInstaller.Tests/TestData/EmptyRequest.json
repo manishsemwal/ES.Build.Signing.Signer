@@ -1,0 +1,15 @@
+﻿{
+    "Version": "1.0.0",
+    "Owner": "ft_signing_hot",
+    "AreaPath": "OS\\Core\\ES\\BLD-Build\\IDEAS\\Signing",
+    "IncidentTeam": "Windows Build Signing",
+    "InstallScenarios": [
+        {
+            "Name": "UnitTest_RunMainEndToEndNoKeyVaults",
+            "SetCertificateType": "Test",
+            "KeyVaultURLs": [], // no urls should do nothing
+            "StoreName": "ES_Test",
+            "StoreLocation": "CurrentUser"
+        }
+    ]
+}

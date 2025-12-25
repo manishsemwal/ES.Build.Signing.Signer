@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>ES.Build.Signing.SignCertInstaller.Library.Shared</RootNamespace>
+  </PropertyGroup>
+
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Internal.Windows.Tools.Utilities.Certificates" />
+  </ItemGroup>
+
+
+  <ItemGroup>
+    <ProjectReference Include="..\SignCertInstaller.Library.Types\SignCertInstaller.Library.Types.csproj" />
+  </ItemGroup>
+
+</Project>

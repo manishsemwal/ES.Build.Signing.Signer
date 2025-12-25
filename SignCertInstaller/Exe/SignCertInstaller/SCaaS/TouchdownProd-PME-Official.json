@@ -1,0 +1,33 @@
+﻿{
+    "Version": "1.0.1",
+    "Owner": "tdbuilddev",
+    "AreaPath": "OS\\Core\\Global\\Foundations\\Core Language Services\\TouchdownBuild",
+    "IncidentTeam": "Touchdown Build DevOps",
+    "IcMLink": "http://aka.ms/tdbuild/logticket",
+    "DocLink": "https://www.osgwiki.com/wiki/Windows_on_Touchdown_Build",
+    "AzureKeyVaultToCertStore": [
+        {
+            "Name": "Touchdown-Prod-PME",
+            "KeyVaultURLs": [
+                "https://pmetb-kv1.vault.azure.net/",
+                "https://pmetb-kv2.vault.azure.net/",
+                "https://pmetb-kv3.vault.azure.net/",
+                "https://pmetb-kv4.vault.azure.net/"
+            ],
+            "StoreName": "My",
+            "StoreLocation": "CurrentUser",
+            "MatchCriteria": "SubjectName",
+            "LastUpdateUri": "https://public-lastupdate.azurewebsites.net/scaaslastupdate/touchdown-prod.txt",
+            "AuthenticationSettings":
+            {
+              "AllowInteractive": "False",
+              "AuthCertStoreName": "My",
+              "AuthCertStoreLocation": "LocalMachine",
+              "AuthCertSubjectName": "BFSignCertInstaller-TestId.BuildClient.microsoft.com",
+              "ClientID": "eca32f00-fecd-4b80-b4d4-e7264a86b271",
+              "TenantName": "pme",
+              "Type": "Certificate"
+            }
+        }
+    ]
+}

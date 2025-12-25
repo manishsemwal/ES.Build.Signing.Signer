@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) Microsoft Corporation. All rights reserved. -->
+<Dictionary>
+    <Words>
+        <Recognized>
+            <Word Justification = "Signing specific term.">PolicyName</Word>
+            <Word Justification = "Signing specific term.">BinaryId</Word>
+            <Word Justification = "Signing specific term.">CertificateInfo</Word>
+            
+        </Recognized>
+    </Words>
+</Dictionary>

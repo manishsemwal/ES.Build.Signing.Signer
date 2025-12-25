@@ -1,0 +1,12 @@
+[
+  {
+    "CertSubjectName": "UPDATED_AT_RUNTIME",
+    "CertTemplateName": "WINMSAPP2ND",
+    "KeyCode": "dynamic",
+    "OperationCode": "Authenticode_SignTool_FDSHA256",
+    "Parameters": {
+      "OpusInfo": "http://www.microsoft.com/windows",
+      "OpusName": "Microsoft Windows",
+    }
+  },
+]

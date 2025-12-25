@@ -1,0 +1,18 @@
+[
+    {
+        "KeyCode": "CP-500476",
+        "OperationCode": "SigntoolSign",
+        "Parameters": {
+            "PageHash": "/PH",
+            "FileDigest": "/fd \"SHA384\"",
+            "OpusInfo": "http://www.microsoft.com/windows",
+            "OpusName": "Microsoft",
+            "TimeStamp": "/tr \"http://rfc3161.gtm.corp.microsoft.com/TSS/HttpTspServer\" /td sha256"
+        }
+    },
+    {
+        "KeyCode": "CP-500476",
+        "OperationCode": "SigntoolVerify",
+        "Parameters": {}
+    }
+]

@@ -1,0 +1,17 @@
+{
+    "Version": "1.0.0", //Required, default to latest version
+    "AuthenticationType": "AAD_CERT",
+    // App: CSD_Production_ESRPClientID
+    "ClientId": "7d86f455-51de-4fe1-bb5d-dafbb27f9cdc",
+    "AuthCert": {
+        "SubjectName": "7d86f455-51de-4fe1-bb5d-dafbb27f9cdc.microsoft.com",
+        "StoreLocation": "CurrentUser",
+        "StoreName": "My",
+        "SendX5c": true
+    },
+    "RequestSigningCert": {
+        "SubjectName": "7d86f455-51de-4fe1-bb5d-dafbb27f9cdc",
+        "StoreLocation": "CurrentUser",
+        "StoreName": "My"
+    }
+}

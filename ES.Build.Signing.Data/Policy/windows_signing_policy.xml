@@ -1,0 +1,872 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes'?>
+<SigningPolicy>
+    <!--
+    Each SigningScenario section relates to a single type of cert (AKA: PRSID).
+    When the PRSID is needed it is looked up via Eku, Alg, and HashType. The
+    PRSID returned is then returned based on if the build is a Production
+    build and the combination of the aforementioned elements.
+
+    Any PRS ID's referenced in this file are denied if they are explicitly called
+    to prevent overriding the current shipping policy (Production vs Flight).
+    The policy as well as reference to this file can be found in
+    %RazzleToolPath%\builddata\policy\current.xml
+
+    Product root is Microsoft Root Certificate Authority 2010
+    Standard root is Microsoft Root Certificate Authority 2011
+
+    WARNING: Changing the numbers in the file would run the risk of incorrectly signed
+    shipped products. The numbers in here are not supposed to be changed unless there
+    are written agreements from both the Platform Integrity team (alias:pileads) and
+    the Windows Build Engineering team (alias:wpbt).
+
+    -->
+    <SigningScenario Eku="sn20" Alg="sn20" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>72</Production>
+            <Flight>72</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+    <SigningScenario Eku="sn11" Alg="sn11" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>35</Production>
+            <Flight>35</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="cs" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>200</Production>
+            <Flight>900555021500</Flight>
+            <Test>Test_500008</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="cs" Alg="sha2" HashType="file" Root="product" Arch="arm">
+        <PRSID>
+            <Production>248</Production>
+            <Flight>900555021644</Flight>
+            <Test>Test_500008</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="cs" Alg="sha2" HashType="block" Root="product" Arch="any">
+        <PRSID>
+            <Production>136020001</Production>
+            <Flight>900136220004</Flight>
+            <Test>Test_500008</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="3rdParty" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>234</Production>
+            <Flight>900555021539</Flight>
+            <Test>Test_500008</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="cs_wp2" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>disabled</Production>
+            <Flight>disabled</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="wscv_wp" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>623</Production>
+            <Flight>900556021223</Flight>
+            <Test>Test_500008</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="wscv_wp" Alg="sha2" HashType="page" Root="product" Arch="any">
+        <PRSID>
+            <Production>629</Production>
+            <Flight>900556021229</Flight>
+            <Test>Test_500008</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="cs" Alg="sha2" HashType="page" Root="product" Arch="any">
+        <PRSID>
+            <Production>212</Production>
+            <Flight>900555021512</Flight>
+            <Test>Test_500008</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="cs" Alg="sha2" HashType="page" Root="product" Arch="arm">
+        <PRSID>
+            <Production>251</Production>
+            <Flight>900555021647</Flight>
+            <Test>Test_500008</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="wscv" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>136200202</Production>
+            <Flight>900555021502</Flight>
+            <Test>Test_500033</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="wscvp7" Alg="sha2" HashType="block" Root="product" Arch="any">
+        <PRSID>
+            <Production>Production_229879_P7</Production>
+            <Flight>Flight_231093_P7</Flight>
+            <Test>Test_500033_P7</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="revokestlp7" Alg="sha2" HashType="block" Root="product" Arch="any">
+        <PRSID>
+            <Production>Production_230881_P7</Production>
+            <Flight>disabled</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="sbcpsupplementalp7" Alg="sha2" HashType="block" Root="product" Arch="any">
+        <PRSID>
+            <Production>Production_229879_P7_SbcpSuppOid</Production>
+            <Flight>disabled</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="sbvarsp7" Alg="sha2" HashType="block" Root="product" Arch="any">
+        <PRSID>
+            <Production>Production_229961_P7</Production>
+            <Flight>disabled</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="uefiBoot2011" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>Production_229879_File</Production>
+            <Flight>900555021502</Flight>
+            <Test>Test_500033</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="uefiBoot2011" Alg="sha2" HashType="page" Root="product" Arch="any">
+        <PRSID>
+            <Production>Production_229879_Page</Production>
+            <Flight>900555021502</Flight>
+            <Test>Test_500033</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="uefiBoot2011surfacehub" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>Production_232631_File</Production>
+            <Flight>900138310001</Flight>
+            <Test>Test_500033</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="uefiBoot2023" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>Production_500145_File</Production>
+            <Flight>900555021502</Flight>
+            <Test>Test_500033</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="uefiBoot2023" Alg="sha2" HashType="page" Root="product" Arch="any">
+        <PRSID>
+            <Production>Production_500145_Page</Production>
+            <Flight>900555021502</Flight>
+            <Test>Test_500033</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="uefiBoot2023surfacehub" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>Production_232631_File</Production>
+            <Flight>900138310001</Flight>
+            <Test>Test_500033</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="PlatformManifest" Alg="sha2" HashType="block" Root="product" Arch="any">
+        <PRSID>
+            <Production>255021506</Production>
+            <Flight>555021506</Flight>
+            <Test>Test_500033</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <!-- These 2 scenarios are the same as the normal WSCV scenarios but the certs have Microsoft Corporation instead of Microsoft Windows as the publisher -->
+    <SigningScenario Eku="wscv_mscorpsystemapp" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>136240202</Production>
+            <Flight>900136311202</Flight>
+            <Test>Test_500008</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="wscv_mscorpsystemapp" Alg="sha2" HashType="page" Root="product" Arch="any">
+        <PRSID>
+            <Production>136240202</Production>
+            <Flight>900136311202</Flight>
+            <Test>Test_500008</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="sls" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>99</Production>
+            <Flight>99</Flight>
+            <Test>Test_500033</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="pkc" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>10043</Production>
+            <Flight>10043</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="wscv" Alg="sha2" HashType="file" Root="product" Arch="arm">
+        <PRSID>
+            <Production>136200244</Production>
+            <Flight>900555021544</Flight>
+            <Test>Test_500033</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="wscv" Alg="sha2" HashType="page" Root="product" Arch="any">
+        <PRSID>
+            <Production>203</Production>
+            <Flight>900555021503</Flight>
+            <Test>Test_500033</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="wscv" Alg="sha2" HashType="page" Root="product" Arch="arm">
+        <PRSID>
+            <Production>246</Production>
+            <Flight>900555021546</Flight>
+            <Test>Test_500033</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="wscv_socdriver" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>502</Production>
+            <Flight>900555021502</Flight>
+            <Test>Test_500033</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="wscv_socdriver" Alg="sha2" HashType="file" Root="product" Arch="arm">
+        <PRSID>
+            <Production>544</Production>
+            <Flight>900555021544</Flight>
+            <Test>Test_500033</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="wscv_socdriver" Alg="sha2" HashType="page" Root="product" Arch="any">
+        <PRSID>
+            <Production>503</Production>
+            <Flight>900555021503</Flight>
+            <Test>Test_500033</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="wscv_socdriver" Alg="sha2" HashType="page" Root="product" Arch="arm">
+        <PRSID>
+            <Production>546</Production>
+            <Flight>900555021546</Flight>
+            <Test>Test_500033</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="appstore" Alg="sha2" HashType="block" Root="product" Arch="any">
+        <PRSID>
+            <Production>136020001</Production>
+            <Flight>900136220004</Flight>
+            <Test>Test_500008</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <!-- This cert differs with the regular AppStore EKU cert in that it will have Skype Software Sarl
+    in the subject name. PRSS uses the same 136020001 cert id for dynamic subject name.-->
+    <SigningScenario Eku="appstore_skype" Alg="sha2" HashType="block" Root="product" Arch="any">
+        <PRSID>
+            <Production>136020001</Production>
+            <Flight>136220009</Flight>
+            <Test>Test_500035</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="elam" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>207</Production>
+            <Flight>900555021507</Flight>
+            <Test>Test_500039</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <!-- This is used to sign Microsoft owned HAL Extensions -->
+    <SigningScenario Eku="hal" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>215</Production>
+            <Flight>900555021515</Flight>
+            <Test>Test_500042</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <!-- This is used to sign Microsoft owned HAL Extensions -->
+    <SigningScenario Eku="hal_wp" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>624</Production>
+            <Flight>900556021224</Flight>
+            <Test>Test_500042</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <!-- This is used to sign third-party owned HAL Extensions -->
+    <SigningScenario Eku="tphal" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <!-- We don't apply Microsoft production signature on third-party
+                 HAL Extensions. -->
+            <Production>515</Production>
+            <Flight>900555021515</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="whdv" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>208</Production>
+            <Flight>900555021508</Flight>
+            <Test>Test_500037</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="whdv" Alg="sha2" HashType="page" Root="product" Arch="any">
+        <PRSID>
+            <!-- Switch to the "Microsoft Windows Hardware Compatibility Publisher"  -->
+            <Production>235</Production>
+            <Flight>900555021508</Flight>
+            <Test>Test_500037</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="cs" Alg="sha2" HashType="file" Root="standard" Arch="any">
+        <PRSID>
+            <Production>400</Production>
+            <Flight>900555021500</Flight>
+            <Test>Test_500008</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="cs" Alg="sha2" HashType="file" Root="standard" Arch="arm">
+        <PRSID>
+            <Production>444</Production>
+            <Flight>900555021644</Flight>
+            <Test>Test_500008</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="cs" Alg="sha2" HashType="page" Root="standard" Arch="any">
+        <PRSID>
+            <Production>412</Production>
+            <Flight>900555021512</Flight>
+            <Test>Test_500008</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="cs" Alg="sha2" HashType="page" Root="standard" Arch="arm">
+        <PRSID>
+            <Production>447</Production>
+            <Flight>900555021647</Flight>
+            <Test>Test_500008</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="Opc" Alg="sha2" HashType="file" Root="standard" Arch="any">
+        <PRSID>
+            <Production>100040160</Production>
+            <Flight>555021539</Flight>
+            <Test>Test_500008</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="Opc" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>100040160</Production>
+            <Flight>555021539</Flight>
+            <Test>Test_500008</Test>
+        </PRSID>
+    </SigningScenario>    
+
+    <SigningScenario Eku="Nuget" Alg="sha2" HashType="file" Root="standard" Arch="any">
+        <PRSID>
+            <Production>101110102</Production>
+            <Flight>101110102</Flight>
+            <Test>Test_500008</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="Nuget" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>101110102</Production>
+            <Flight>101110102</Flight>
+            <Test>Test_500008</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="kit" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>213</Production>
+            <Flight>900555021513</Flight>
+            <Test>Test_500031</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="kit" Alg="sha2" HashType="page" Root="product" Arch="any">
+        <PRSID>
+            <Production>241</Production>
+            <Flight>900555021541</Flight>
+            <Test>Test_500031</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="wtpac" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>448</Production>
+            <!-- Always sign with production version of the cert to make sure VPN binaries work on chk builds -->
+            <Flight>900555021539</Flight>
+            <Test>Test_500034</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="tcbpp" Alg="sha2" HashType="page" Root="product" Arch="any">
+        <PRSID>
+            <Production>274</Production>
+            <Flight>900555021574</Flight>
+            <Test>Test_500032</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="tcbpp" Alg="sha2" HashType="page" Root="product" Arch="arm">
+        <PRSID>
+            <Production>273</Production>
+            <Flight>900555021573</Flight>
+            <Test>Test_500032</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="wpp" Alg="sha2" HashType="page" Root="product" Arch="any">
+        <PRSID>
+            <Production>276</Production>
+            <Flight>900555021576</Flight>
+            <Test>Test_500032</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="wpp" Alg="sha2" HashType="page" Root="product" Arch="arm">
+        <PRSID>
+            <Production>275</Production>
+            <Flight>900555021575</Flight>
+            <Test>Test_500032</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="tcbppl" Alg="sha2" HashType="page" Root="product" Arch="any">
+        <PRSID>
+            <Production>260</Production>
+            <Flight>900555021560</Flight>
+            <Test>Test_500032</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="tcbppl" Alg="sha2" HashType="page" Root="product" Arch="arm">
+        <PRSID>
+            <Production>261</Production>
+            <Flight>900555021561</Flight>
+            <Test>Test_500032</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="tcb_ppl_cs_wp" Alg="sha2" HashType="page" Root="product" Arch="any">
+        <PRSID>
+            <Production>disabled</Production>
+            <Flight>disabled</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="tcb_pp_cs_wp" Alg="sha2" HashType="page" Root="product" Arch="any">
+        <PRSID>
+            <Production>disabled</Production>
+            <Flight>disabled</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="tcb_ppl_cs_wp" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>disabled</Production>
+            <Flight>disabled</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="tcb_pp_cs_wp" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>disabled</Production>
+            <Flight>disabled</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="amppl" Alg="sha2" HashType="page" Root="product" Arch="any">
+        <PRSID>
+            <Production>257</Production>
+            <Flight>900555021557</Flight>
+            <Test>Test_500008</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="amppl" Alg="sha2" HashType="page" Root="product" Arch="arm">
+        <PRSID>
+            <Production>262</Production>
+            <Flight>900555021562</Flight>
+            <Test>Test_500008</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="wppl" Alg="sha2" HashType="page" Root="product" Arch="arm">
+        <PRSID>
+            <Production>259</Production>
+            <Flight>900555021559</Flight>
+            <Test>Test_500032</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="wppl" Alg="sha2" HashType="page" Root="product" Arch="any">
+        <PRSID>
+            <Production>258</Production>
+            <Flight>900555021558</Flight>
+            <Test>Test_500032</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="ppl_cs_wp" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>disabled</Production>
+            <Flight>disabled</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="appstore_wpb_ms" Alg="sha2" HashType="block" Root="product" Arch="any">
+        <PRSID>
+            <Production>20052</Production>
+            <Flight>900136220004</Flight>
+            <Test>Test_500008</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="appstore_wpb_oem" Alg="sha2" HashType="block" Root="product" Arch="any">
+        <PRSID>
+            <Production>20042</Production>
+            <Flight>900136220006</Flight>
+            <Test>Test_500008</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="appstore_wpb_mktplace" Alg="sha2" HashType="block" Root="product" Arch="any">
+        <PRSID>
+            <Production>20032</Production>
+            <Flight>900136220008</Flight>
+            <Test>Test_500008</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="wss" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>136200202</Production>
+            <Flight>900555021502</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="wss" Alg="sha2" HashType="file" Root="product" Arch="arm">
+        <PRSID>
+            <Production>244</Production>
+            <Flight>900555021544</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <!-- The following two scenarios are "fake" scenarios designed to allow using
+         PRSS SHA2 certs on builds in which the current policy is "Flight" -->
+    <SigningScenario Eku="wss_preprod" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>200</Production>
+            <Flight>disabled</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="wss_preprod" Alg="sha2" HashType="file" Root="product" Arch="arm">
+        <PRSID>
+            <Production>248</Production>
+            <Flight>disabled</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <!-- first party universal app signing scenario-->
+    <SigningScenario Eku="uap_first_party" Alg="sha2" HashType="block" Root="product" Arch="any">
+        <PRSID>
+            <Production>136020001</Production>
+            <Flight>900136220004</Flight>
+            <Test>Test_500008</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <!-- second party universal app signing scenario -->
+    <SigningScenario Eku="uap_second_party" Alg="sha2" HashType="block" Root="product" Arch="any">
+        <PRSID>
+            <Production>136220003</Production>
+            <Flight>900136220006</Flight>
+            <Test>Test_500008</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <!-- third party universal app signing scenario -->
+    <SigningScenario Eku="uap_third_party" Alg="sha2" HashType="block" Root="product" Arch="any">
+        <PRSID>
+            <Production>136220002</Production>
+            <Flight>900136220008</Flight>
+            <Test>Test_500008</Test>
+        </PRSID>
+    </SigningScenario>
+
+  <!-- surface hub signing scenario -->
+  <!--
+      CERT      ID          COP Description
+      138250001 Production  PPI OS binary signer (file hash)
+      138250002 Production  PPI OS binary signer (page hash)
+      138250003 Production  PPI driver signer (file hash)
+      138250004 Production  PPI driver signer (page hash)
+      138250005 Production  PPI SBCP signer
+      138260001 Production  PPI KEK signer
+  -->
+  <!--
+      FL CERT   ID          COP Description
+      138310001 Flight      PPI OS binary signer (file hash)
+      138310002 Flight      PPI OS binary signer (page hash)
+      138310003 Flight      PPI driver signer (file hash)
+      138310004 Flight      PPI driver signer (page hash)
+  -->
+    <SigningScenario Eku="ppi" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>138250001</Production>
+            <Flight>900138310001</Flight>
+            <Test>Test_500033</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <!-- IUM signing scenario -->
+    <SigningScenario Eku="iumtcbpp" Alg="sha2" HashType="page" Root="product" Arch="any">
+        <PRSID>
+            <Production>140200002</Production>
+            <Flight>900140310002</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="iumtcbpp" Alg="sha2" HashType="page" Root="product" Arch="arm">
+        <PRSID>
+            <Production>273</Production>
+            <Flight>900555021573</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="iumpp" Alg="sha2" HashType="page" Root="product" Arch="any">
+        <PRSID>
+            <Production>140200001</Production>
+            <Flight>900140310001</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="iumpp" Alg="sha2" HashType="page" Root="product" Arch="arm">
+        <PRSID>
+            <Production>246</Production>
+            <Flight>900555021546</Flight>
+            <Test>Test_500032</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="clr_ngen" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>216</Production>
+            <Flight>900555021516</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="clr_ngen" Alg="sha2" HashType="page" Root="product" Arch="any">
+        <PRSID>
+            <Production>242</Production>
+            <Flight>900555021516</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="wp_oem" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>227</Production>
+            <Flight>556021227</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="wp_oem" Alg="sha2" HashType="page" Root="product" Arch="any">
+        <PRSID>
+            <Production>228</Production>
+            <Flight>556021227</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="WinCloud" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>248</Production>
+            <Flight>900555021644</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="WscvOob" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>disabled</Production>
+            <Flight>900101240623</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="WscvDevTool" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>disabled</Production>
+            <Flight>900101240624</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="drtm" Alg="ecc" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>755021502</Production>
+            <Flight>955021502</Flight>
+            <Test>Test_500033</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="whql_ev" Alg="sha2" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>141290001</Production>
+            <Flight>141310001</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="whql_ev" Alg="sha2" HashType="page" Root="product" Arch="any">
+        <PRSID>
+            <Production>141290002</Production>
+            <Flight>141310002</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="wscvappstore" Alg="sha2" HashType="File" Root="product" Arch="any">
+        <PRSID>
+            <Production>900556021300</Production>
+            <Flight>900556021301</Flight>
+            <Test>Test_500033</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="azcatalog" Alg="sha2" HashType="File" Root="product" Arch="any">
+        <PRSID>
+            <Production>143360008</Production>
+            <Flight>900143360008</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="osbuildtools" Alg="sha2" HashType="File" Root="product" Arch="any">
+        <PRSID>
+            <!-- these are totally made up ID values.  Other "900" prefixed ids are real PRSS COPS IDs prefixed to allow for esrpclient digest signing -->
+            <Production>900600000001</Production>
+            <Flight>900800000001</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="SBOM" Alg="sha2" HashType="File" Root="product" Arch="any">
+        <PRSID>
+            <Production>901000000001</Production>
+            <Flight>901000000002</Flight>
+            <Test>Test_500033</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <!-- Trusted Apps Policies -->
+    <SigningScenario Eku="TrustedApp" Alg="sha384" HashType="page" Root="standard" Arch="any">
+        <PRSID>
+            <Production>901000000010</Production>
+            <Flight>900557500021</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="TrustedAppUnsecured" Alg="sha384" HashType="page" Root="standard" Arch="any">
+        <PRSID>
+            <Production>901000000011</Production>
+            <Flight>900557500022</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="TrustedAppPrivileged" Alg="sha384" HashType="page" Root="standard" Arch="any">
+        <PRSID>
+            <Production>901000000012</Production>
+            <Flight>900557500023</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="TrustedAppSKExtension" Alg="sha384" HashType="page" Root="standard" Arch="any">
+        <PRSID>
+            <Production>901000000013</Production>
+            <Flight>900557500024</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+
+    <SigningScenario Eku="Mariner" Alg="sha384" HashType="file" Root="product" Arch="any">
+        <PRSID>
+            <Production>Production_500049_File</Production>
+            <Flight>disabled</Flight>
+            <Test>disabled</Test>
+        </PRSID>
+    </SigningScenario>
+</SigningPolicy>

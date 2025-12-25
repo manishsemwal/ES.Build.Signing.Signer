@@ -1,0 +1,61 @@
+{
+    "settings": {
+        "subscription": {
+            "name": "Core-ES-Build-Signing-PME",
+            "id": "bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c"
+        },
+        "accessMode": "Learning"
+    },
+    "Geographies": [
+        {
+            "Name": "United States",
+            "Regions": [
+                {
+                    "Name": "eastus2",
+                    "Settings": {
+                        "resources": [
+                            {
+                                // https://portal.azure.com/#resource/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-im-flight-kv2
+                                "id": "/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-im-flight-kv2"
+                            },
+                            {
+                                // https://portal.azure.com/#resource/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-im-prod-kv2
+                                "id": "/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-im-prod-kv2"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "Name": "eastus",
+                    "Settings": {
+                        "resources": [
+                            {
+                                // https://portal.azure.com/#resource/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-im-test-kv2
+                                "id": "/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-im-test-kv2"
+                            },
+                            {
+                                // https://portal.azure.com/#resource/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket-B/providers/Microsoft.KeyVault/vaults/pmees-im-test-kv2b
+                                "id": "/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket-B/providers/Microsoft.KeyVault/vaults/pmees-im-test-kv2b"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "Name": "centralus",
+                    "Settings": {
+                        "resources": [
+                            {
+                                // https://portal.azure.com/#resource/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-im-test-kv3
+                                "id": "/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket/providers/Microsoft.KeyVault/vaults/pmees-im-test-kv3"
+                            },
+                            {
+                                // https://portal.azure.com/#resource/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket-B/providers/Microsoft.KeyVault/vaults/pmees-im-test-kv3b
+                                "id": "/subscriptions/bf17ef47-0dc1-4f92-8bc7-9cc48d598a4c/resourceGroups/CertificateVaults-InMarket-B/providers/Microsoft.KeyVault/vaults/pmees-im-test-kv3b"
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    ]
+}

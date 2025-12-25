@@ -1,0 +1,13 @@
+[
+    {
+        "KeyCode": "CP-500715",
+        "OperationCode": "SigntoolSign",
+        "Parameters": {
+            "PageHash": "/PH",
+            "FileDigest": "/fd \"SHA384\"",
+            "OpusInfo": "http://www.microsoft.com/windows",
+            "OpusName": "Microsoft Windows",
+            "TimeStamp": "/tr \"http://rfc3161.gtm.corp.microsoft.com/TSS/HttpTspServer\" /td sha256"
+        }
+    }
+]

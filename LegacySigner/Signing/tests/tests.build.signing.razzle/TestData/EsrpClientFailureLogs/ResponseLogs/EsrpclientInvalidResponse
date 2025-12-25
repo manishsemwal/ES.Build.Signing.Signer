@@ -1,0 +1,28 @@
+﻿{
+  "submissionResponses": [
+    {
+      "fileStatusDetail": [
+        {
+          "sourceHash": null,
+          "hashType": "sha256",
+          "destinationHash": null,
+          "certificateThumbprint": null,
+          "destinationLocation": null,
+          "destinationFileSizeInBytes": 0,
+          "sourceLocation": "d:\\os\\obj\\x86fre\\temp\\637b8d59f6e29be15a0f6185fa20fd41\\tnjyfue5.5uh\\25\\wzppj0qw.kvy\\update.cat"
+        }
+      ],
+      "operationId": "30bc50de-498f-456e-aeed-50b28382b25c",
+      "customerCorrelationId": "64e60e53-6eba-8002-fee6-cc093949d801",
+      "statusCode": "inprogress",
+      "errorInfo": {
+        "code": "3136",
+        "details": {
+          "exception": "ESRP client terminated processing because of session timeout"
+        },
+        "innerError": null
+      }
+    }
+  ],
+  "esrpClientSessionGuid": "ca70d86a-5fb5-4f96-8189-f44e8a8c0e22",
+  "version": "1.0.0"

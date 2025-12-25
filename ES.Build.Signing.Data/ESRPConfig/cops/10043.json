@@ -1,0 +1,16 @@
+[
+  {
+    "KeyCode": "CP-242243-Aptool",
+    "OperationCode": "APToolRawSign",
+    "Parameters": {},
+    "ToolName": "sign",
+    "ToolVersion": "1.0"
+  },
+  {
+    "KeyCode": "CP-242243-Aptool",
+    "OperationCode": "APToolRawVerify",
+    "Parameters": {},
+    "ToolName": "sign",
+    "ToolVersion": "1.0"
+  }
+]

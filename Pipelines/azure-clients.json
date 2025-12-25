@@ -1,0 +1,30 @@
+// To enable auto-sign in using Signing-App-Refresher, add the client ID to the appropriate tenant's clients list below
+// and onboard the client to the corresponding ARM service connection used in Signing-App-Refresher.yml
+// (Signing-App-Refresh-PME for PME tenant, Signing-App-Refresh-MSFT for MSFT tenant)
+{
+    "Tenants": [
+        {
+            "id": "975f013f-7f24-47e8-a7d3-abc4752bf346", // PME
+            "clients": [
+                // "1c88d805-2d5a-4575-9ea8-a2da0e2ffd1e", // WindowsBuildSigning-Dev-1
+                "eae4c851-8624-4288-aa6e-8e2f179f0073" // WindowsBuildSigning-Test-1
+                // "f9b08990-6e3e-44c5-923a-cebe3c61b0cf", // WindowsBuildSigning-Flight-1
+                // "ef2139e1-b2bd-4e10-9152-7da2377a93a7", // WindowsBuildSigning-Production-1
+                // "ecfed438-e51c-46e7-bc36-ae31c0178d50", // WindowsBuildSigning-Scan-1
+                // "db1bfcc0-05bd-4ac2-95ab-291ea4ede582", // BuildToolRingsMI (ESRP Sign)
+                // "9d6c97a2-e04e-426e-837b-660bba571312", // TestCertificateRotator-UAMI-PME
+                // "3df4f6f3-62e9-412d-8ad5-69ddd67dfbe7", // CertificateVaults-AdoCI-UAMI
+                // "096b6a94-4d5b-48ec-a22c-8986ad26509d", // OSGToolsSecretsMSI
+                // "0c094bcc-e1e6-4671-a228-baf9e2dfda79" // public-lastupdate-identity
+            ]
+        },
+        {
+            "id": "72f988bf-86f1-41af-91ab-2d7cd011db47", // MSFT
+            "clients": [
+                // "207e4375-abf9-4902-a0a2-dc30660c6b55", // TestCertificateRotator-UAMI
+                // "05ac104a-df48-49ce-a659-e44dde329279", // Ev2-UAMI-Core-ES-Signing-Dev
+                // "5fbf07eb-2423-4269-b6c6-1c7b15a9a275" // RingsBuildXLCacheEvents-MSFT
+            ]
+        }
+    ]
+}
